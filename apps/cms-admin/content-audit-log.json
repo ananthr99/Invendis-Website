@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-11-30T16:29:05.744Z",
+    "userEmail": "ananth.r@invendis.com",
+    "page": "Site Settings",
+    "section": null,
+    "changes": [
+      {
+        "section": "hrEmail",
+        "field": "hrEmail",
+        "after": "hr-communication@invendis.com"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-11-30T12:28:20.160Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Careers",
