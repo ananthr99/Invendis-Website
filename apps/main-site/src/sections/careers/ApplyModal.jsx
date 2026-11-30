@@ -5,6 +5,7 @@ export default function ApplyModal({ job, onClose }) {
 	const fileInputRef = useRef(null);
 	const [fileName, setFileName] = useState("");
 	const [coverNoteLen, setCoverNoteLen] = useState(0);
+	const [fileError, setFileError] = useState("");
 
 	useEffect(() => {
 		const onKey = (e) => { if (e.key === "Escape") onClose(); };
@@ -15,6 +16,15 @@ export default function ApplyModal({ job, onClose }) {
 			document.body.style.overflow = "";
 		};
 	}, [onClose]);
+
+	function handleSubmit(e) {
+		if (!fileInputRef.current?.files?.length) {
+			e.preventDefault();
+			setFileError("Please attach your resume before submitting.");
+			return;
+		}
+		setFileError("");
+	}
 
 	return (
 		<div
@@ -38,6 +48,7 @@ export default function ApplyModal({ job, onClose }) {
 				{/* Scrollable body */}
 				<div style={{ overflowY: "auto", padding: "24px 28px 32px", flex: 1 }}>
 					<form
+						onSubmit={handleSubmit}
 						action="https://formsubmit.co/hr-communication@invendis.com"
 						method="POST"
 						encType="multipart/form-data"
@@ -83,16 +94,19 @@ export default function ApplyModal({ job, onClose }) {
 									name="Resume"
 									type="file"
 									accept=".pdf,.doc,.docx"
-									required
 									style={{ display: "none" }}
-									onChange={e => setFileName(e.target.files[0]?.name ?? "")}
+									onChange={e => {
+										setFileName(e.target.files[0]?.name ?? "");
+										setFileError("");
+									}}
 								/>
 								<button
 									type="button"
 									onClick={() => fileInputRef.current?.click()}
 									style={{
 										display: "inline-flex", alignItems: "center", gap: 8,
-										padding: "9px 16px", border: "1.5px dashed #d1d5db",
+										padding: "9px 16px",
+										border: fileError ? "1.5px dashed #E63946" : "1.5px dashed #d1d5db",
 										borderRadius: 8, background: "#f9fafb", cursor: "pointer",
 										fontSize: 13, color: fileName ? "#111827" : "#6b7280",
 										fontWeight: fileName ? 500 : 400, width: "100%",
@@ -104,6 +118,7 @@ export default function ApplyModal({ job, onClose }) {
 									</svg>
 									{fileName || "Choose file to upload"}
 								</button>
+								{fileError && <p style={{ fontSize: 12, color: "#E63946", margin: "4px 0 0" }}>{fileError}</p>}
 								<p style={{ fontSize: 11, color: "#9ca3af", margin: "4px 0 0" }}>PDF or Word document, max 5 MB</p>
 							</Field>
 						</div>
