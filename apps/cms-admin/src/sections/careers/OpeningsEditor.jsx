@@ -8,7 +8,7 @@ export default function OpeningsEditor({ data, onChange }) {
 		jobs[i] = { ...jobs[i], [field]: val };
 		onChange({ ...d, jobs });
 	}
-	function addJob() { onChange({ ...d, jobs: [...(d.jobs ?? []), { title: "", department: "", location: "", type: "Full-time", link: "" }] }); }
+	function addJob() { onChange({ ...d, jobs: [...(d.jobs ?? []), { title: "", department: "", location: "", type: "Full-time" }] }); }
 	function removeJob(i) { onChange({ ...d, jobs: (d.jobs ?? []).filter((_, j) => j !== i) }); }
 	function moveJob(i, dir) {
 		const j = i + dir;
@@ -74,10 +74,6 @@ export default function OpeningsEditor({ data, onChange }) {
 								<option value="Internship">Internship</option>
 							</select>
 						</div>
-					</div>
-					<div className="admin-field">
-						<label className="admin-label">Apply Link</label>
-						<input className="admin-input" value={job.link ?? ""} onChange={e => updateJob(i, "link", e.target.value)} placeholder="/contact" />
 					</div>
 				</div>
 			))}
