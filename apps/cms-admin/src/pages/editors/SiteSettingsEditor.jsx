@@ -225,6 +225,22 @@ export default function SiteSettingsEditor() {
 						</div>
 					))}
 				</div>
+				<div className="admin-card" style={{ marginTop: 20 }}>
+					<h3 style={{ marginTop: 0 }}>Careers</h3>
+					<div className="admin-field">
+						<label className="admin-label">HR Email (job applications recipient)</label>
+						<input
+							className="admin-input"
+							type="email"
+							value={form.hrEmail ?? ""}
+							onChange={e => set("hrEmail", e.target.value)}
+							placeholder="hr-communication@invendis.com"
+						/>
+						<p style={{ fontSize: 12, color: "var(--admin-muted)", margin: "4px 0 0" }}>
+							Job applications submitted through the careers page will be sent to this address.
+						</p>
+					</div>
+				</div>
 			</div>
 		</div>
 	);
