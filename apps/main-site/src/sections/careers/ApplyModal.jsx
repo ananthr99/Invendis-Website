@@ -86,6 +86,7 @@ export default function ApplyModal({ job, onClose }) {
 						</div>
 					) : (
 						<form onSubmit={handleSubmit}>
+							<input type="hidden" name="FormType" value="application" />
 							<input type="hidden" name="Position" value={job.title} />
 							{job.location && <input type="hidden" name="Location" value={job.location} />}
 							{job.department && <input type="hidden" name="Department" value={job.department} />}
