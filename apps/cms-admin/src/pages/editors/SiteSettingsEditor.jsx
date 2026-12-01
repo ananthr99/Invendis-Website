@@ -157,13 +157,13 @@ export default function SiteSettingsEditor() {
 					<label className="admin-label">Contact Form Recipients Email</label>
 					<input
 						className="admin-input"
-						type="email"
+						type="text"
 						value={form.contactFormEmail ?? ""}
 						onChange={e => set("contactFormEmail", e.target.value)}
-						placeholder="info@invendis.com"
+						placeholder="sales@invendis.com, info@invendis.com"
 					/>
 					<p style={{ fontSize: 12, color: "var(--admin-muted)", margin: "4px 0 0" }}>
-						Contact form submissions will be sent to this address.
+						Separate multiple email addresses with a comma. Each recipient gets an individual email.
 					</p>
 				</div>
 			</div>
@@ -244,13 +244,13 @@ export default function SiteSettingsEditor() {
 						<label className="admin-label">HR Email (job applications recipient)</label>
 						<input
 							className="admin-input"
-							type="email"
+							type="text"
 							value={form.hrEmail ?? ""}
 							onChange={e => set("hrEmail", e.target.value)}
-							placeholder="hr-communication@invendis.com"
+							placeholder="hr-communication@invendis.com, recruiting@invendis.com"
 						/>
 						<p style={{ fontSize: 12, color: "var(--admin-muted)", margin: "4px 0 0" }}>
-							Job applications submitted through the careers page will be sent to this address.
+							Separate multiple email addresses with a comma. Each recipient gets an individual email.
 						</p>
 					</div>
 				</div>
