@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-01T09:25:00.479Z",
+    "userEmail": "ananth.r@invendis.com",
+    "page": "Careers",
+    "section": null,
+    "changes": [
+      {
+        "section": "openings",
+        "field": "jobs",
+        "action": "changed",
+        "label": "#0",
+        "before": {
+          "title": "Sales Manager / Key Account Manager",
+          "department": "Sales",
+          "location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
+          "type": "Full-time",
+          "link": "/contact"
+        },
+        "after": {
+          "title": "Sales Manager / Key Account Manager",
+          "department": "Sales",
+          "location": "Mumbai / Pune / Ahmedabad / Delhi NCR / Bangalore",
+          "type": "Full-time",
+          "link": "/contact"
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-01T09:14:22.148Z",
     "userEmail": "ananth.r@invendis.com",
     "page": "Site Settings",
