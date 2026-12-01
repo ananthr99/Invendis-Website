@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-01T07:56:02.510Z",
+    "userEmail": "ananth.r@invendis.com",
+    "page": "Site Settings",
+    "section": null,
+    "changes": [
+      {
+        "section": "hrEmail",
+        "field": "hrEmail",
+        "before": "hr-communication@invendis.com",
+        "after": "ananth.r@invendis.com"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-01T07:01:37.184Z",
     "userEmail": "ananth.r@invendis.com",
     "page": "Site Settings",
