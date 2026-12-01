@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useContent } from "../../hooks/useContent.js";
 
 function BuildingIcon({ className }) {
 	return (
@@ -77,6 +78,10 @@ export default function ContactBodySection({ data }) {
 	const [fields, setFields] = useState({ name: "", company: "", email: "", message: "", honeypot: "" });
 	const [status, setStatus] = useState("idle"); // "idle" | "sending" | "success" | "error"
 	const additionalFields = form.additionalFields ?? [];
+	
+	const settings = useContent("siteSettings.json");
+	const contactFormEmail = settings?.contactFormEmail ?? "";
+	const WORKER_URL = "https://withered-bar-c6d6.ananth-r.workers.dev";
 
 	function handleChange(key, value) {
 		setFields((f) => ({ ...f, [key]: value }));
@@ -85,29 +90,20 @@ export default function ContactBodySection({ data }) {
 	async function handleSubmit(e) {
 		e.preventDefault();
 		if (fields.honeypot) return;
-
-		const endpoint = import.meta.env.VITE_FORMSPREE_ENDPOINT || "https://formspree.io/f/mgavgdov";
-		
-		if (!endpoint) {
-			setStatus("error");
-			return;
-		}
-
 		setStatus("sending");
 		try {
-			const payload = {
-				name: fields.name,
-				company: fields.company,
-				email: fields.email,
-				message: fields.message,
-				...Object.fromEntries(additionalFields.map((f) => [f.label, fields[f.label] ?? ""])),
-			};
-			const res = await fetch(endpoint, {
-				method: "POST",
-				headers: { "Content-Type": "application/json", Accept: "application/json" },
-				body: JSON.stringify(payload),
-			});
-			if (res.ok) {
+			const fd = new FormData();
+			fd.append("FormType", "contact");
+			fd.append("ContactEmail", contactFormEmail);
+			fd.append("Name", fields.name);
+			fd.append("Company", fields.company);
+			fd.append("Email", fields.email);
+			fd.append("Message", fields.message);
+			additionalFields.forEach(f => fd.append(f.label, fields[f.label] ?? ""));
+
+			const res = await fetch(WORKER_URL, { method: "POST", body: fd });
+			const data = await res.json();
+			if (data.success) {
 				setStatus("success");
 			} else {
 				setStatus("error");

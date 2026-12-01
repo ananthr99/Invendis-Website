@@ -153,6 +153,19 @@ export default function SiteSettingsEditor() {
 					<label className="admin-label">Website (Alt)</label>
 					<input className="admin-input" value={form.contact?.websiteAlt ?? ""} onChange={e => set("contact.websiteAlt", e.target.value)} placeholder="www.silbonetworks.com" />
 				</div>
+				<div className="admin-field">
+					<label className="admin-label">Contact Form Recipients Email</label>
+					<input
+						className="admin-input"
+						type="email"
+						value={form.contactFormEmail ?? ""}
+						onChange={e => set("contactFormEmail", e.target.value)}
+						placeholder="info@invendis.com"
+					/>
+					<p style={{ fontSize: 12, color: "var(--admin-muted)", margin: "4px 0 0" }}>
+						Contact form submissions will be sent to this address.
+					</p>
+				</div>
 			</div>
 
 			<div className="admin-card" style={{ marginBottom: 20 }}>
