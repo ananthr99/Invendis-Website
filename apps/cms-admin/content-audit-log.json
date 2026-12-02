@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-02T10:24:04.646Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "XI 244-2M",
+    "changes": [
+      {
+        "section": "XI 244-2M",
+        "field": "images",
+        "action": "changed",
+        "label": "#0",
+        "before": "/images/product-selector/xi244-2m/24 port switch1.webp",
+        "after": "/images/product-selector/xi244-2m/New 24 port switch.webp"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-02T09:01:22.001Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Product Selector",
