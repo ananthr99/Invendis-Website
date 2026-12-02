@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-02T06:38:01.681Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "PC3XX",
+    "changes": [
+      {
+        "section": "PC3XX",
+        "field": "cat",
+        "before": "Switch",
+        "after": "Other"
+      },
+      {
+        "section": "PC3XX",
+        "field": "desc",
+        "before": "An ultra-compact serial-to-IP gateway on MT7628 with RS485, optional Wi-Fi 4, and a single Fast Ethernet port for bridging field devices to IP networks in DIN-rail enclosures.",
+        "after": "An ultra-compact serial-to-IP Media converter on MT7628 with RS485, optional Wi-Fi 4, and a single Fast Ethernet port for bridging field devices to IP networks in DIN-rail enclosures."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-02T06:20:49.119Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Product Selector",
