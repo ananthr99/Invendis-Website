@@ -595,15 +595,15 @@
     {
       "id": "rdb40",
       "name": "RDB40",
-      "cat": "Gateway",
+      "cat": "Router",
       "order": 30,
-      "desc": "A ceiling-mounted indoor access point on MT7628 with Wi-Fi, BLE 6.0 long-range, and 802.3af PoE IN for indoor asset tracking and smart building sensor aggregation.",
+      "hidden": false,
+      "desc": "A ceiling-mounted indoor access point on MediaTek MT7628 with 2.4 GHz Wi-Fi, integrated BLE 6.0 with long-range FEM, and 802.3af PoE IN. Designed for indoor asset tracking, smart building sensor aggregation, and single-cable Wi-Fi access point deployment.",
       "cellular_gen": "-",
       "wifi": "WiFi5",
       "ports": "",
       "rs485": "-",
       "rs232": "-",
-      "hidden": false,
       "image": "/images/product-selector/rdb40/rdb40.webp",
       "use_cases": [
         "Indoor Asset Tracking & Real-Time Location Services (RTLS)",
