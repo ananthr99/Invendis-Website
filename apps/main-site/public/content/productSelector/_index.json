@@ -804,15 +804,15 @@
     {
       "id": "pc3xx",
       "name": "PC3XX",
-      "cat": "Switch",
+      "cat": "Other",
       "order": 41,
-      "desc": "An ultra-compact serial-to-IP gateway on MT7628 with RS485, optional Wi-Fi 4, and a single Fast Ethernet port for bridging field devices to IP networks in DIN-rail enclosures.",
+      "hidden": false,
+      "desc": "An ultra-compact serial-to-IP Media converter on MT7628 with RS485, optional Wi-Fi 4, and a single Fast Ethernet port for bridging field devices to IP networks in DIN-rail enclosures.",
       "cellular_gen": "-",
       "wifi": "WiFi4",
       "ports": "1",
       "rs485": "Yes",
       "rs232": "-",
-      "hidden": false,
       "image": "/images/product-selector/pc3xx/pc3xx.webp",
       "use_cases": [
         "Energy Meter & Utility Device Integration",
