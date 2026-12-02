@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-02T05:45:47.695Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RUC 65",
+    "changes": [
+      {
+        "section": "RUC 65",
+        "field": "cat",
+        "before": "Gateway",
+        "after": "Router"
+      },
+      {
+        "section": "RUC 65",
+        "field": "desc",
+        "before": "An enterprise-grade fanless 5G gateway on MediaTek MT7981 with AX3000 Wi-Fi 6, dual-SIM, PoE IN, multi-WAN failover, and robust VPN tunneling. Delivers up to 2.2 Gbps Sub-6 cellular speeds for smart buildings, events, and mission-critical routing.",
+        "after": "An enterprise-grade fanless 5G Router on MediaTek MT7981 with AX3000 Wi-Fi 6, dual-SIM, PoE IN, multi-WAN failover, and robust VPN tunneling. Delivers up to 2.2 Gbps Sub-6 cellular speeds for smart buildings, events, and mission-critical routing."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-01T09:25:00.479Z",
     "userEmail": "ananth.r@invendis.com",
     "page": "Careers",
