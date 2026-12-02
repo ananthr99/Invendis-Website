@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-02T06:20:49.119Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RDB40",
+    "changes": [
+      {
+        "section": "RDB40",
+        "field": "cat",
+        "before": "Gateway",
+        "after": "Router"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-02T05:45:47.695Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Product Selector",
