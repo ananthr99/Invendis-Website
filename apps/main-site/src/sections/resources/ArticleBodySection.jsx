@@ -59,7 +59,9 @@ function ContentBlock({ block }) {
 					<div style={{ minWidth: 0 }}>
 						<p style={{ margin: "0 0 2px", fontSize: 14, fontWeight: 600, color: "#1B2A6B" }}>{block.label || block.url}</p>
 						{block.description && <p style={{ margin: "0 0 4px", fontSize: 13, color: "#6b7280" }}>{block.description}</p>}
-						<p style={{ margin: 0, fontSize: 11, color: "#9ca3af", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{block.url}</p>
+						<p style={{ margin: 0, fontSize: 11, color: "#9ca3af" }}>
+							{(() => { try { return new URL(block.url).hostname.replace(/^www\./, ""); } catch { return block.url; } })()}
+						</p>
 					</div>
 				</a>
 			);
