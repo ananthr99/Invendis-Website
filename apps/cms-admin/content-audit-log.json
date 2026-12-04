@@ -1,5 +1,164 @@
 [
   {
+    "timestamp": "2026-12-04T09:02:34.602Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Resources",
+    "section": null,
+    "changes": [
+      {
+        "section": "articles",
+        "field": "items",
+        "action": "added",
+        "label": "article-1796374919605",
+        "after": {
+          "id": "article-1796374919605",
+          "slug": "powering-industrial-networks-with-high-speed-connectivity",
+          "category": "Technical Article",
+          "title": "Powering Industrial Networks with High-Speed Connectivity ",
+          "description": "As industrial networks become increasingly connected, reliable and high-speed communication is essential for modern industrial operations. From remote infrastructure monitoring to industrial IoT deployments, businesses need networking solutions that provide dependable connectivity, high data throughput, and flexible network integration.",
+          "date": "04 Dec 2026",
+          "readTime": "3 min read"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-02T10:24:04.646Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "XI 244-2M",
+    "changes": [
+      {
+        "section": "XI 244-2M",
+        "field": "images",
+        "action": "changed",
+        "label": "#0",
+        "before": "/images/product-selector/xi244-2m/24 port switch1.webp",
+        "after": "/images/product-selector/xi244-2m/New 24 port switch.webp"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-02T09:01:22.001Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "XI 244-2M",
+    "changes": [
+      {
+        "section": "XI 244-2M",
+        "field": "images",
+        "action": "removed",
+        "label": "#1",
+        "before": "/images/product-selector/xi244-2m/24 port switch1.webp"
+      },
+      {
+        "section": "XI 244-2M",
+        "field": "images",
+        "action": "changed",
+        "label": "#0",
+        "before": "/images/product-selector/xi244-2m/xi244-2m.webp",
+        "after": "/images/product-selector/xi244-2m/24 port switch1.webp"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-02T08:59:57.571Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "XI 244-2M",
+    "changes": [
+      {
+        "section": "XI 244-2M",
+        "field": "images",
+        "action": "added",
+        "label": "#1",
+        "after": "/images/product-selector/xi244-2m/24 port switch1.webp"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-02T06:38:01.681Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "PC3XX",
+    "changes": [
+      {
+        "section": "PC3XX",
+        "field": "cat",
+        "before": "Switch",
+        "after": "Other"
+      },
+      {
+        "section": "PC3XX",
+        "field": "desc",
+        "before": "An ultra-compact serial-to-IP gateway on MT7628 with RS485, optional Wi-Fi 4, and a single Fast Ethernet port for bridging field devices to IP networks in DIN-rail enclosures.",
+        "after": "An ultra-compact serial-to-IP Media converter on MT7628 with RS485, optional Wi-Fi 4, and a single Fast Ethernet port for bridging field devices to IP networks in DIN-rail enclosures."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-02T06:20:49.119Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RDB40",
+    "changes": [
+      {
+        "section": "RDB40",
+        "field": "cat",
+        "before": "Gateway",
+        "after": "Router"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-02T05:45:47.695Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RUC 65",
+    "changes": [
+      {
+        "section": "RUC 65",
+        "field": "cat",
+        "before": "Gateway",
+        "after": "Router"
+      },
+      {
+        "section": "RUC 65",
+        "field": "desc",
+        "before": "An enterprise-grade fanless 5G gateway on MediaTek MT7981 with AX3000 Wi-Fi 6, dual-SIM, PoE IN, multi-WAN failover, and robust VPN tunneling. Delivers up to 2.2 Gbps Sub-6 cellular speeds for smart buildings, events, and mission-critical routing.",
+        "after": "An enterprise-grade fanless 5G Router on MediaTek MT7981 with AX3000 Wi-Fi 6, dual-SIM, PoE IN, multi-WAN failover, and robust VPN tunneling. Delivers up to 2.2 Gbps Sub-6 cellular speeds for smart buildings, events, and mission-critical routing."
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T09:25:00.479Z",
+    "userEmail": "ananth.r@invendis.com",
+    "page": "Careers",
+    "section": null,
+    "changes": [
+      {
+        "section": "openings",
+        "field": "jobs",
+        "action": "changed",
+        "label": "#0",
+        "before": {
+          "title": "Sales Manager / Key Account Manager",
+          "department": "Sales",
+          "location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
+          "type": "Full-time",
+          "link": "/contact"
+        },
+        "after": {
+          "title": "Sales Manager / Key Account Manager",
+          "department": "Sales",
+          "location": "Mumbai / Pune / Ahmedabad / Delhi NCR / Bangalore",
+          "type": "Full-time",
+          "link": "/contact"
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-01T09:14:22.148Z",
     "userEmail": "ananth.r@invendis.com",
     "page": "Site Settings",
