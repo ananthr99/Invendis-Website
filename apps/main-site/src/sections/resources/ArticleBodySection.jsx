@@ -43,6 +43,26 @@ function ContentBlock({ block }) {
 					<p style={{ margin: 0, fontSize: 14, color: "#374151", lineHeight: 1.65 }}>{block.text}</p>
 				</div>
 			);
+		case "link":
+			return (
+				<a
+					href={block.url}
+					target="_blank"
+					rel="noopener noreferrer"
+					style={{ display: "flex", alignItems: "flex-start", gap: 14, margin: "1.5rem 0", padding: "14px 18px", border: "1px solid #e2e8f0", borderRadius: 10, background: "#f8fafc", textDecoration: "none", transition: "border-color 0.15s, background 0.15s" }}
+					onMouseEnter={e => { e.currentTarget.style.borderColor = "#1B2A6B"; e.currentTarget.style.background = "#eff6ff"; }}
+					onMouseLeave={e => { e.currentTarget.style.borderColor = "#e2e8f0"; e.currentTarget.style.background = "#f8fafc"; }}
+				>
+					<svg viewBox="0 0 24 24" fill="none" stroke="#1B2A6B" strokeWidth={1.5} style={{ width: 20, height: 20, flexShrink: 0, marginTop: 2 }}>
+						<path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+					</svg>
+					<div style={{ minWidth: 0 }}>
+						<p style={{ margin: "0 0 2px", fontSize: 14, fontWeight: 600, color: "#1B2A6B" }}>{block.label || block.url}</p>
+						{block.description && <p style={{ margin: "0 0 4px", fontSize: 13, color: "#6b7280" }}>{block.description}</p>}
+						<p style={{ margin: 0, fontSize: 11, color: "#9ca3af", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{block.url}</p>
+					</div>
+				</a>
+			);
 		default:
 			return null;
 	}

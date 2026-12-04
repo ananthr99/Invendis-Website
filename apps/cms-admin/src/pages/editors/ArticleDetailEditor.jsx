@@ -18,6 +18,7 @@ const BLOCK_TYPE_LABELS = {
 	numberedList: "Numbered List",
 	image: "Image",
 	callout: "Callout",
+	link: "Link",
 };
 
 function ParagraphEditor({ block, onChange }) {
@@ -164,6 +165,25 @@ function CalloutEditor({ block, onChange }) {
 	);
 }
 
+function LinkEditor({ block, onChange }) {
+    return (
+        <div>
+            <div className="admin-field">
+                <label className="admin-label">URL</label>
+                <input className="admin-input" type="url" value={block.url ?? ""} onChange={e => onChange({ ...block, url: e.target.value })} placeholder="https://www.linkedin.com/posts/..." />
+            </div>
+            <div className="admin-field">
+                <label className="admin-label">Label</label>
+                <input className="admin-input" value={block.label ?? ""} onChange={e => onChange({ ...block, label: e.target.value })} placeholder="Read the full article on LinkedIn" />
+            </div>
+            <div className="admin-field">
+                <label className="admin-label">Description (optional)</label>
+                <input className="admin-input" value={block.description ?? ""} onChange={e => onChange({ ...block, description: e.target.value })} placeholder="Brief note about what this link is" />
+            </div>
+        </div>
+    );
+}
+
 function BlockEditor({ block, onChange, onDelete, onMoveUp, onMoveDown, isFirst, isLast, token }) {
 	function renderInner() {
 		switch (block.type) {
@@ -173,6 +193,7 @@ function BlockEditor({ block, onChange, onDelete, onMoveUp, onMoveDown, isFirst,
 			case "numberedList": return <ListEditor block={block} onChange={onChange} />;
 			case "image": return <ImageBlockEditor block={block} onChange={onChange} token={token} />;
 			case "callout": return <CalloutEditor block={block} onChange={onChange} />;
+			case "link": return <LinkEditor block={block} onChange={onChange} />;
 			default: return <p style={{ color: "var(--admin-muted)", fontSize: 13 }}>Unknown block type: {block.type}</p>;
 		}
 	}
@@ -278,6 +299,7 @@ export default function ArticleDetailEditor() {
 			numberedList: { type: "numberedList", items: [""] },
 			image: { type: "image", src: "", caption: "" },
 			callout: { type: "callout", title: "", text: "" },
+			link: { type: "link", url: "", label: "", description: "" },
 		};
 		setForm(f => ({ ...f, content: [...(f.content ?? []), defaults[type]] }));
 	}
