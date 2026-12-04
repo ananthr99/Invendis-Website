@@ -1,5 +1,101 @@
 [
   {
+    "timestamp": "2026-12-04T09:13:50.045Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Resources",
+    "section": null,
+    "changes": [
+      {
+        "section": "articles",
+        "field": "items",
+        "action": "changed",
+        "label": "article-1796374919605",
+        "before": {
+          "id": "article-1796374919605",
+          "slug": "powering-industrial-networks-with-high-speed-connectivity",
+          "category": "Technical Article",
+          "title": "Powering Industrial Networks with High-Speed Connectivity ",
+          "description": "The SILBO RXS04-2 delivers high-speed connectivity with 4 Gigabit Ethernet ports, dual 10G SFP+ interfaces, and dual 4G LTE modems. Its compact, fanless design makes it ideal for industrial networking applications.",
+          "date": "04 Dec 2026",
+          "readTime": "3 min read"
+        },
+        "after": {
+          "id": "article-1796374919605",
+          "slug": "powering-industrial-networks-with-high-speed-connectivity",
+          "category": "Technical Article",
+          "title": "Powering Industrial Networks with High-Speed Connectivity ",
+          "description": "Modern industrial networks require seamless communication between multiple devices, systems, and remote locations. The SILBO RXS04-2 addresses these demands with high-speed Ethernet, 10G fibre connectivity, and dual 4G LTE interfaces for versatile network integration.",
+          "date": "04 Dec 2026",
+          "readTime": "3 min read"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T09:09:50.936Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Resources",
+    "section": null,
+    "changes": [
+      {
+        "section": "articles",
+        "field": "items",
+        "action": "changed",
+        "label": "article-1796374919605",
+        "before": {
+          "id": "article-1796374919605",
+          "slug": "powering-industrial-networks-with-high-speed-connectivity",
+          "category": "Technical Article",
+          "title": "Powering Industrial Networks with High-Speed Connectivity ",
+          "description": "The SILBO RXS04-2 is a high-performance industrial cellular router powered by the MediaTek MT7988 Quad-Core ARM processor, featuring 4 Gigabit Ethernet ports, 2 × 10G SFP+ ports, and dual 4G LTE modems. Its fanless design, dual active SIM connectivity, and OpenWRT Linux platform make it a versatile solution for high-speed industrial and enterprise networking applications.",
+          "date": "04 Dec 2026",
+          "readTime": "3 min read"
+        },
+        "after": {
+          "id": "article-1796374919605",
+          "slug": "powering-industrial-networks-with-high-speed-connectivity",
+          "category": "Technical Article",
+          "title": "Powering Industrial Networks with High-Speed Connectivity ",
+          "description": "The SILBO RXS04-2 delivers high-speed connectivity with 4 Gigabit Ethernet ports, dual 10G SFP+ interfaces, and dual 4G LTE modems. Its compact, fanless design makes it ideal for industrial networking applications.",
+          "date": "04 Dec 2026",
+          "readTime": "3 min read"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T09:09:13.683Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Resources",
+    "section": null,
+    "changes": [
+      {
+        "section": "articles",
+        "field": "items",
+        "action": "changed",
+        "label": "article-1796374919605",
+        "before": {
+          "id": "article-1796374919605",
+          "slug": "powering-industrial-networks-with-high-speed-connectivity",
+          "category": "Technical Article",
+          "title": "Powering Industrial Networks with High-Speed Connectivity ",
+          "description": "As industrial networks become increasingly connected, reliable and high-speed communication is essential for modern industrial operations. From remote infrastructure monitoring to industrial IoT deployments, businesses need networking solutions that provide dependable connectivity, high data throughput, and flexible network integration.",
+          "date": "04 Dec 2026",
+          "readTime": "3 min read"
+        },
+        "after": {
+          "id": "article-1796374919605",
+          "slug": "powering-industrial-networks-with-high-speed-connectivity",
+          "category": "Technical Article",
+          "title": "Powering Industrial Networks with High-Speed Connectivity ",
+          "description": "The SILBO RXS04-2 is a high-performance industrial cellular router powered by the MediaTek MT7988 Quad-Core ARM processor, featuring 4 Gigabit Ethernet ports, 2 × 10G SFP+ ports, and dual 4G LTE modems. Its fanless design, dual active SIM connectivity, and OpenWRT Linux platform make it a versatile solution for high-speed industrial and enterprise networking applications.",
+          "date": "04 Dec 2026",
+          "readTime": "3 min read"
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-04T09:02:34.602Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Resources",
