@@ -1,5 +1,28 @@
 [
   {
+    "timestamp": "2026-12-04T09:02:34.602Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Resources",
+    "section": null,
+    "changes": [
+      {
+        "section": "articles",
+        "field": "items",
+        "action": "added",
+        "label": "article-1796374919605",
+        "after": {
+          "id": "article-1796374919605",
+          "slug": "powering-industrial-networks-with-high-speed-connectivity",
+          "category": "Technical Article",
+          "title": "Powering Industrial Networks with High-Speed Connectivity ",
+          "description": "As industrial networks become increasingly connected, reliable and high-speed communication is essential for modern industrial operations. From remote infrastructure monitoring to industrial IoT deployments, businesses need networking solutions that provide dependable connectivity, high data throughput, and flexible network integration.",
+          "date": "04 Dec 2026",
+          "readTime": "3 min read"
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-02T10:24:04.646Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Product Selector",
