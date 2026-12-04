@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-12-04T09:19:48.543Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
+    "section": null,
+    "changes": [
+      {
+        "section": "title",
+        "field": "title",
+        "before": "",
+        "after": "Powering Industrial Networks with High-Speed Connectivity "
+      },
+      {
+        "section": "description",
+        "field": "description",
+        "before": "",
+        "after": "Modern industrial networks require seamless communication between multiple devices, systems, and remote locations. The SILBO RXS04-2 addresses these demands with high-speed Ethernet, 10G fibre connectivity, and dual 4G LTE interfaces for versatile network integration."
+      },
+      {
+        "section": "category",
+        "field": "category",
+        "before": "",
+        "after": "Technical Article"
+      },
+      {
+        "section": "date",
+        "field": "date",
+        "before": "",
+        "after": "04 Dec 2026"
+      },
+      {
+        "section": "readTime",
+        "field": "readTime",
+        "before": "",
+        "after": "3 min read"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-04T09:13:50.045Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Resources",
