@@ -227,7 +227,12 @@ export default function ArticleDetailEditor() {
 		setLoading(true);
 		loadPageContent(CONTENT_PATH, token)
 			.then((data) => { setOriginal(data); setForm(data); })
-			.catch((err) => toast(err.message, "err"))
+			.catch(() => {
+				// File doesn't exist yet for a new article — start empty
+				const empty = { title: "", description: "", category: "", slug, date: "", readTime: "", content: [] };
+				setOriginal(empty);
+				setForm(empty);
+			})
 			.finally(() => setLoading(false));
 	}, [token, slug]);
 
