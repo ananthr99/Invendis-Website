@@ -1,5 +1,93 @@
 [
   {
+    "timestamp": "2026-12-04T10:14:40.476Z",
+    "userEmail": "ananth.r@invendis.com",
+    "page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
+    "section": null,
+    "changes": [
+      {
+        "section": "content",
+        "field": "content",
+        "before": [
+          {
+            "type": "paragraph",
+            "text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Introducing the SILBO RXS04-2"
+          },
+          {
+            "type": "paragraph",
+            "text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Key Specifications"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
+              "•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
+              "•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
+              "•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
+              "•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
+              "•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
+              "•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
+            ]
+          },
+          {
+            "type": "link",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530889476999524352",
+            "label": "",
+            "description": ""
+          }
+        ],
+        "after": [
+          {
+            "type": "paragraph",
+            "text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Introducing the SILBO RXS04-2"
+          },
+          {
+            "type": "paragraph",
+            "text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Key Specifications"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
+              "•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
+              "•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
+              "•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
+              "•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
+              "•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
+              "•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
+            ]
+          },
+          {
+            "type": "link",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530889476999524352",
+            "label": "See the product announcement on LinkedIn",
+            "description": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-04T09:49:11.408Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
