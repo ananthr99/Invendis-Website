@@ -360,7 +360,7 @@ export default function ProductForm({ product, isNew, cats, onChange, headerH = 
 							<p className="admin-label">Pending Uploads</p>
 							{(p._pendingDatasheets ?? []).map((ds, i) => (
 								<div key={i} style={{ display: "flex", alignItems: "center", gap: 8, padding: "6px 10px", background: "#f0f4ff", borderRadius: 4, marginBottom: 6, border: "1px dashed var(--admin-primary)" }}>
-									<span style={{ fontSize: 12, flex: 1 }}>{ds.isTopLevel ? "(Top-level)" : ds.partName} — {ds.file.name}</span>
+									<span style={{ fontSize: 12, flex: 1 }}>{ds.isTopLevel ? "(Top-level)" : ds.partName} — {ds.filename}</span>
 									<button onClick={() => removePendingDs(i)} style={{ background: "none", border: "none", cursor: "pointer", color: "var(--admin-red)" }}>✕</button>
 								</div>
 							))}
