@@ -1,5 +1,28 @@
 [
   {
+    "timestamp": "2026-12-11T10:50:03.756Z",
+    "userEmail": "ananth.r@invendis.com",
+    "page": "Product Selector",
+    "section": "RFNXX",
+    "changes": [
+      {
+        "section": "RFNXX",
+        "field": "part_datasheets",
+        "before": {
+          "RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A_Datasheet.pdf",
+          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf"
+        },
+        "after": {
+          "RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A_Datasheet.pdf",
+          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
+          "rfn44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-04T10:14:40.476Z",
     "userEmail": "ananth.r@invendis.com",
     "page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
