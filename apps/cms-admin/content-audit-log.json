@@ -1,5 +1,198 @@
 [
   {
+    "timestamp": "2026-12-15T12:35:29.629Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RXSXX",
+    "changes": [
+      {
+        "section": "RXSXX",
+        "field": "id",
+        "after": "rxsxx"
+      },
+      {
+        "section": "RXSXX",
+        "field": "name",
+        "after": "RXSXX"
+      },
+      {
+        "section": "RXSXX",
+        "field": "cat",
+        "after": "Router"
+      },
+      {
+        "section": "RXSXX",
+        "field": "order",
+        "after": 55
+      },
+      {
+        "section": "RXSXX",
+        "field": "hidden",
+        "after": false
+      },
+      {
+        "section": "RXSXX",
+        "field": "desc",
+        "after": "Reliable 4G LTE connectivity and high-speed network communication for industrial applications."
+      },
+      {
+        "section": "RXSXX",
+        "field": "cpu",
+        "after": "MediaTek MT7988, Quadcore ARM Processor"
+      },
+      {
+        "section": "RXSXX",
+        "field": "ram",
+        "after": "1GB DDR4 RAM"
+      },
+      {
+        "section": "RXSXX",
+        "field": "storage",
+        "after": "128MB NAND Flash"
+      },
+      {
+        "section": "RXSXX",
+        "field": "cell",
+        "after": "Dual M.2 Modem 5G/4G/3G"
+      },
+      {
+        "section": "RXSXX",
+        "field": "cellular_gen",
+        "after": "5G"
+      },
+      {
+        "section": "RXSXX",
+        "field": "wifi",
+        "after": "WiFi6"
+      },
+      {
+        "section": "RXSXX",
+        "field": "rs485",
+        "after": "-"
+      },
+      {
+        "section": "RXSXX",
+        "field": "rs232",
+        "after": "-"
+      },
+      {
+        "section": "RXSXX",
+        "field": "ip",
+        "after": ""
+      },
+      {
+        "section": "RXSXX",
+        "field": "power",
+        "after": "Dual power Source 2PIN Screw Terminal or DC JACK"
+      },
+      {
+        "section": "RXSXX",
+        "field": "ports",
+        "after": "4"
+      },
+      {
+        "section": "RXSXX",
+        "field": "os",
+        "after": "OpenWRT Linux OS"
+      },
+      {
+        "section": "RXSXX",
+        "field": "housing",
+        "after": "Sheet Metal "
+      },
+      {
+        "section": "RXSXX",
+        "field": "dims",
+        "after": "190 x 30 x 120 mm (W x H x D) "
+      },
+      {
+        "section": "RXSXX",
+        "field": "weight",
+        "after": "640 gm "
+      },
+      {
+        "section": "RXSXX",
+        "field": "op_temp",
+        "after": "0~ 50 ˚C"
+      },
+      {
+        "section": "RXSXX",
+        "field": "images",
+        "action": "added",
+        "label": "#0",
+        "after": "/images/product-selector/rxsxx/RXS04 4 port.webp"
+      },
+      {
+        "section": "RXSXX",
+        "field": "use_cases",
+        "action": "added",
+        "label": "#0",
+        "after": "Industrial Automation & Machine Connectivity"
+      },
+      {
+        "section": "RXSXX",
+        "field": "use_cases",
+        "action": "added",
+        "label": "#1",
+        "after": "Smart Utility & Field Operations Connectivity"
+      },
+      {
+        "section": "RXSXX",
+        "field": "datasheet",
+        "after": null
+      },
+      {
+        "section": "RXSXX",
+        "field": "part_datasheets",
+        "after": {}
+      },
+      {
+        "section": "RXSXX",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#0",
+        "after": "rs485"
+      },
+      {
+        "section": "RXSXX",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#1",
+        "after": "rs232"
+      },
+      {
+        "section": "RXSXX",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#2",
+        "after": "ip"
+      },
+      {
+        "section": "RXSXX",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#3",
+        "after": "cpu"
+      },
+      {
+        "section": "RXSXX",
+        "field": "variants",
+        "after": {
+          "headers": [
+            "RXS04-2",
+            ""
+          ],
+          "rows": [
+            [
+              "",
+              ""
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-11T11:00:30.292Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Product Selector",
