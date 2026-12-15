@@ -1044,6 +1044,24 @@
         "Smart ATM & Kiosk Networking",
         "Fleet & Mobile Asset Connectivity"
       ]
+    },
+    {
+      "id": "rxsxx",
+      "name": "RXSXX",
+      "cat": "Router",
+      "order": 55,
+      "hidden": false,
+      "desc": "Reliable 4G LTE connectivity and high-speed network communication for industrial applications.",
+      "cellular_gen": "5G",
+      "wifi": "WiFi6",
+      "ports": "4",
+      "rs485": "-",
+      "rs232": "-",
+      "image": "/images/product-selector/rxsxx/RXS04 4 port.webp",
+      "use_cases": [
+        "Industrial Automation & Machine Connectivity",
+        "Smart Utility & Field Operations Connectivity"
+      ]
     }
   ]
 }
