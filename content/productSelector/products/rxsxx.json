@@ -39,13 +39,17 @@
   "additional_specs": [],
   "variants": {
     "headers": [
-      "RXS04-2",
-      ""
+      "Cellular",
+      "4G/5G",
+      "\tNo. of Modems",
+      "Part Number"
     ],
     "rows": [
       [
-        "",
-        ""
+        "✓",
+        "4G",
+        "2",
+        "RXS04-2"
       ]
     ]
   }
