@@ -1,5 +1,47 @@
 [
   {
+    "timestamp": "2026-12-16T04:55:11.587Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RXSXX",
+    "changes": [
+      {
+        "section": "RXSXX",
+        "field": "variants",
+        "before": {
+          "headers": [
+            "RXS04-2",
+            ""
+          ],
+          "rows": [
+            [
+              "",
+              ""
+            ]
+          ]
+        },
+        "after": {
+          "headers": [
+            "Cellular",
+            "Wi-Fi",
+            "Gen",
+            "No. of Modems",
+            "Part Number"
+          ],
+          "rows": [
+            [
+              "✓",
+              "-",
+              "5G",
+              "2",
+              "RXS04-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-15T12:35:29.629Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Product Selector",
