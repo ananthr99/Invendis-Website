@@ -1057,7 +1057,7 @@
       "ports": "4",
       "rs485": "-",
       "rs232": "-",
-      "image": "/images/product-selector/rxsxx/RXS04 4 port.webp",
+      "image": "/images/product-selector/rxsxx/RXS04.webp",
       "use_cases": [
         "Industrial Automation & Machine Connectivity",
         "Smart Utility & Field Operations Connectivity"
