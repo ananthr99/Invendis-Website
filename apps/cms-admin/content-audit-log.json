@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-16T05:53:32.813Z",
+    "userEmail": "ananth.r@invendis.com",
+    "page": "Product Selector",
+    "section": "RXSXX",
+    "changes": [
+      {
+        "section": "RXSXX",
+        "field": "images",
+        "action": "changed",
+        "label": "#0",
+        "before": "/images/product-selector/rxsxx/RXS04 4 port.webp",
+        "after": "/images/product-selector/rxsxx/RXS04.webp"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-16T04:55:11.587Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Product Selector",
