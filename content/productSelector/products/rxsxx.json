@@ -22,7 +22,7 @@
   "weight": "640 gm ",
   "op_temp": "0~ 50 ˚C",
   "images": [
-    "/images/product-selector/rxsxx/RXS04 4 port.webp"
+    "/images/product-selector/rxsxx/RXS04.webp"
   ],
   "use_cases": [
     "Industrial Automation & Machine Connectivity",
@@ -39,19 +39,13 @@
   "additional_specs": [],
   "variants": {
     "headers": [
-      "Cellular",
-      "Wi-Fi",
-      "Gen",
-      "No. of Modems",
-      "Part Number"
+      "RXS04-2",
+      ""
     ],
     "rows": [
       [
-        "✓",
-        "-",
-        "5G",
-        "2",
-        "RXS04-2"
+        "",
+        ""
       ]
     ]
   }
