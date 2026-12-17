@@ -29,7 +29,9 @@
     "Smart Utility & Field Operations Connectivity"
   ],
   "datasheet": null,
-  "part_datasheets": {},
+  "part_datasheets": {
+    "RXS04-2": "/assets/datasheets/products/rxsxx/RXS04-2.pdf"
+  },
   "hidden_fields": [
     "rs485",
     "rs232",
