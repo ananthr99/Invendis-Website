@@ -1,5 +1,720 @@
 [
   {
+    "timestamp": "2026-12-21T09:55:02.593Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RTXX",
+    "changes": [
+      {
+        "section": "RTXX",
+        "field": "datasheet",
+        "before": null,
+        "after": "/assets/datasheets/products/rtxx/RTXX.pdf"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-21T09:52:13.700Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RTXX",
+    "changes": [
+      {
+        "section": "RTXX",
+        "field": "part_datasheets",
+        "before": {
+          "RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
+          "RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
+          "RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
+          "RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
+          "RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
+          "RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
+          "RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
+          "RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
+          "RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
+          "RT66-2": "contact_us",
+          "RT00": "/assets/datasheets/products/rtxx/RT00.pdf"
+        },
+        "after": {}
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-21T08:55:43.663Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RTXX",
+    "changes": [
+      {
+        "section": "RTXX",
+        "field": "part_datasheets",
+        "before": {
+          "RT00": "/assets/datasheets/products/rtxx/rt00_Datasheet.pdf",
+          "RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
+          "RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
+          "RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
+          "RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
+          "RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
+          "RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
+          "RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
+          "RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
+          "RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
+          "RT66-2": "contact_us"
+        },
+        "after": {
+          "RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
+          "RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
+          "RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
+          "RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
+          "RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
+          "RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
+          "RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
+          "RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
+          "RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
+          "RT66-2": "contact_us",
+          "RT00": "/assets/datasheets/products/rtxx/RT00.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-21T05:53:35.746Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "INV-CI26-XX-DP19R",
+    "changes": [
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cpu",
+        "before": "-",
+        "after": "Intel X7425E/X7433RE/X7835RE/x7809C/i3-N305/N350 Quad Core/Octa Core with 3.9 GHz turbo frequency"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "ram",
+        "before": "-",
+        "after": "Up to 32 GB DDR4 or 64 GB SODIMM DDR5"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "storage",
+        "before": "-",
+        "after": "1 x M.2 (Key-B) Upto 1TB SATA SSD Module. "
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cell",
+        "before": "-",
+        "after": "4G/5G"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cellular_gen",
+        "before": "-",
+        "after": "5G"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "wifi",
+        "before": "-",
+        "after": "WiFi6"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "power",
+        "before": "-",
+        "after": "12 VDC"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "ports",
+        "before": "-",
+        "after": "6"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "os",
+        "before": "-",
+        "after": "OpenWRT,VyOS,Oracle Linux v9.5 or above , Ubuntu 20 and above ,Windows 10 and above "
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "housing",
+        "before": "-",
+        "after": "Sheet metal Enclosure "
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "dims",
+        "before": "-",
+        "after": "484mm X 250mm X 44mm (L X W X H) "
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "op_temp",
+        "before": "-",
+        "after": "0 ~ 50℃ "
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#0",
+        "after": "rs485"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#1",
+        "after": "rs232"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#2",
+        "after": "ip"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#3",
+        "after": "weight"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-21T05:48:44.033Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "INV-CI26-XX-DP19R",
+    "changes": [
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "id",
+        "after": "inv-ci26-xx-dp19r"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "name",
+        "after": "INV-CI26-XX-DP19R"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cat",
+        "after": "Intel Based Devices"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "order",
+        "after": 56
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "hidden",
+        "after": false
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "desc",
+        "after": "A compact, Intel X7425E-powered industrial computer designed for reliable edge computing and industrial automation. It features 6 Ethernet ports, 2 SFP+ Port, optional 4G/5G connectivity, Wi-Fi 6, and flexible storage options for secure, high-performance deployments."
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cpu",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "ram",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "storage",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cell",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cellular_gen",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "wifi",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "rs485",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "rs232",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "ip",
+        "after": ""
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "power",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "ports",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "os",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "housing",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "dims",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "weight",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "op_temp",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "use_cases",
+        "action": "added",
+        "label": "#0",
+        "after": "Multi-Site Enterprise WAN Management"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "use_cases",
+        "action": "added",
+        "label": "#1",
+        "after": " Video Surveillance & Security Networks"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "use_cases",
+        "action": "added",
+        "label": "#2",
+        "after": "Industrial Gateway / Edge Computing"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "datasheet",
+        "after": null
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "part_datasheets",
+        "after": {}
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "variants",
+        "after": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-17T05:25:44.730Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RXSXX",
+    "changes": [
+      {
+        "section": "RXSXX",
+        "field": "part_datasheets",
+        "before": {},
+        "after": {
+          "RXS04-2": "/assets/datasheets/products/rxsxx/RXS04-2.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-16T12:00:47.919Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RXSXX",
+    "changes": [
+      {
+        "section": "RXSXX",
+        "field": "variants",
+        "before": {
+          "headers": [
+            "RXS04-2",
+            ""
+          ],
+          "rows": [
+            [
+              "",
+              ""
+            ]
+          ]
+        },
+        "after": {
+          "headers": [
+            "Cellular",
+            "4G/5G",
+            "\tNo. of Modems",
+            "Part Number"
+          ],
+          "rows": [
+            [
+              "✓",
+              "4G",
+              "2",
+              "RXS04-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-16T05:53:32.813Z",
+    "userEmail": "ananth.r@invendis.com",
+    "page": "Product Selector",
+    "section": "RXSXX",
+    "changes": [
+      {
+        "section": "RXSXX",
+        "field": "images",
+        "action": "changed",
+        "label": "#0",
+        "before": "/images/product-selector/rxsxx/RXS04 4 port.webp",
+        "after": "/images/product-selector/rxsxx/RXS04.webp"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-16T04:55:11.587Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RXSXX",
+    "changes": [
+      {
+        "section": "RXSXX",
+        "field": "variants",
+        "before": {
+          "headers": [
+            "RXS04-2",
+            ""
+          ],
+          "rows": [
+            [
+              "",
+              ""
+            ]
+          ]
+        },
+        "after": {
+          "headers": [
+            "Cellular",
+            "Wi-Fi",
+            "Gen",
+            "No. of Modems",
+            "Part Number"
+          ],
+          "rows": [
+            [
+              "✓",
+              "-",
+              "5G",
+              "2",
+              "RXS04-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-15T12:35:29.629Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RXSXX",
+    "changes": [
+      {
+        "section": "RXSXX",
+        "field": "id",
+        "after": "rxsxx"
+      },
+      {
+        "section": "RXSXX",
+        "field": "name",
+        "after": "RXSXX"
+      },
+      {
+        "section": "RXSXX",
+        "field": "cat",
+        "after": "Router"
+      },
+      {
+        "section": "RXSXX",
+        "field": "order",
+        "after": 55
+      },
+      {
+        "section": "RXSXX",
+        "field": "hidden",
+        "after": false
+      },
+      {
+        "section": "RXSXX",
+        "field": "desc",
+        "after": "Reliable 4G LTE connectivity and high-speed network communication for industrial applications."
+      },
+      {
+        "section": "RXSXX",
+        "field": "cpu",
+        "after": "MediaTek MT7988, Quadcore ARM Processor"
+      },
+      {
+        "section": "RXSXX",
+        "field": "ram",
+        "after": "1GB DDR4 RAM"
+      },
+      {
+        "section": "RXSXX",
+        "field": "storage",
+        "after": "128MB NAND Flash"
+      },
+      {
+        "section": "RXSXX",
+        "field": "cell",
+        "after": "Dual M.2 Modem 5G/4G/3G"
+      },
+      {
+        "section": "RXSXX",
+        "field": "cellular_gen",
+        "after": "5G"
+      },
+      {
+        "section": "RXSXX",
+        "field": "wifi",
+        "after": "WiFi6"
+      },
+      {
+        "section": "RXSXX",
+        "field": "rs485",
+        "after": "-"
+      },
+      {
+        "section": "RXSXX",
+        "field": "rs232",
+        "after": "-"
+      },
+      {
+        "section": "RXSXX",
+        "field": "ip",
+        "after": ""
+      },
+      {
+        "section": "RXSXX",
+        "field": "power",
+        "after": "Dual power Source 2PIN Screw Terminal or DC JACK"
+      },
+      {
+        "section": "RXSXX",
+        "field": "ports",
+        "after": "4"
+      },
+      {
+        "section": "RXSXX",
+        "field": "os",
+        "after": "OpenWRT Linux OS"
+      },
+      {
+        "section": "RXSXX",
+        "field": "housing",
+        "after": "Sheet Metal "
+      },
+      {
+        "section": "RXSXX",
+        "field": "dims",
+        "after": "190 x 30 x 120 mm (W x H x D) "
+      },
+      {
+        "section": "RXSXX",
+        "field": "weight",
+        "after": "640 gm "
+      },
+      {
+        "section": "RXSXX",
+        "field": "op_temp",
+        "after": "0~ 50 ˚C"
+      },
+      {
+        "section": "RXSXX",
+        "field": "images",
+        "action": "added",
+        "label": "#0",
+        "after": "/images/product-selector/rxsxx/RXS04 4 port.webp"
+      },
+      {
+        "section": "RXSXX",
+        "field": "use_cases",
+        "action": "added",
+        "label": "#0",
+        "after": "Industrial Automation & Machine Connectivity"
+      },
+      {
+        "section": "RXSXX",
+        "field": "use_cases",
+        "action": "added",
+        "label": "#1",
+        "after": "Smart Utility & Field Operations Connectivity"
+      },
+      {
+        "section": "RXSXX",
+        "field": "datasheet",
+        "after": null
+      },
+      {
+        "section": "RXSXX",
+        "field": "part_datasheets",
+        "after": {}
+      },
+      {
+        "section": "RXSXX",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#0",
+        "after": "rs485"
+      },
+      {
+        "section": "RXSXX",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#1",
+        "after": "rs232"
+      },
+      {
+        "section": "RXSXX",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#2",
+        "after": "ip"
+      },
+      {
+        "section": "RXSXX",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#3",
+        "after": "cpu"
+      },
+      {
+        "section": "RXSXX",
+        "field": "variants",
+        "after": {
+          "headers": [
+            "RXS04-2",
+            ""
+          ],
+          "rows": [
+            [
+              "",
+              ""
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-11T11:00:30.292Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RFNXX",
+    "changes": [
+      {
+        "section": "RFNXX",
+        "field": "part_datasheets",
+        "before": {
+          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
+          "RFN44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
+        },
+        "after": {
+          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
+          "RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-11T10:53:09.720Z",
+    "userEmail": "ananth.r@invendis.com",
+    "page": "Product Selector",
+    "section": "RFNXX",
+    "changes": [
+      {
+        "section": "RFNXX",
+        "field": "part_datasheets",
+        "before": {
+          "RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A_Datasheet.pdf",
+          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
+          "rfn44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
+        },
+        "after": {
+          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
+          "RFN44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-11T10:50:03.756Z",
+    "userEmail": "ananth.r@invendis.com",
+    "page": "Product Selector",
+    "section": "RFNXX",
+    "changes": [
+      {
+        "section": "RFNXX",
+        "field": "part_datasheets",
+        "before": {
+          "RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A_Datasheet.pdf",
+          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf"
+        },
+        "after": {
+          "RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A_Datasheet.pdf",
+          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
+          "rfn44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-04T10:14:40.476Z",
     "userEmail": "ananth.r@invendis.com",
     "page": "Article: Powering Industrial Networks with High-Speed Connectivity ",

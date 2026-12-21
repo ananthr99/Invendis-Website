@@ -238,13 +238,13 @@
       "name": "RTXX",
       "cat": "Router",
       "order": 11,
-      "desc": "A compact industrial router on MediaTek MT7981 with Wi-Fi 6, dual M.2 modem slots for 5G/4G/3G, and 4 LAN + 1 WAN Gigabit ports in a fanless DIN-rail enclosure.",
+      "hidden": false,
+      "desc": "The RTXX is a compact industrial router featuring MediaTek MT7981 with Wi-Fi 6, dual M.2 modem slots supporting 5G/4G/3G, and OpenWRT Linux. Designed for demanding IoT, industrial automation, and edge networking deployments, it supports dual SIM with 4 LAN and 1 WAN Gigabit Ethernet ports in a fanless DIN-rail sheet-metal enclosure with wide 9–30 VDC input.",
       "cellular_gen": "5G",
       "wifi": "WiFi6",
       "ports": "5",
-      "rs485": "-",
-      "rs232": "-",
-      "hidden": false,
+      "rs485": "No",
+      "rs232": "No",
       "image": "/images/product-selector/rtxx/rtxx.webp",
       "use_cases": [
         "Industrial Automation & Machine Connectivity",
@@ -388,13 +388,13 @@
       "name": "RFNXX",
       "cat": "Gateway",
       "order": 19,
-      "desc": "An industrial gateway on MT7628 with 4G dual-SIM, Wi-Fi 4, RS485, DIO, and IP30 aluminium enclosure for PLC connectivity, telecom site monitoring, and IoT sensor networks.",
+      "hidden": false,
+      "desc": "An industrial-grade gateway on MT7628 with 4G dual-SIM, Wi-Fi 4, RS485, and DIO in a fanless IP30 aluminium enclosure. Designed for industrial panel and PLC connectivity, telecom site monitoring, and IoT sensor network gateways.",
       "cellular_gen": "4G",
       "wifi": "WiFi4",
       "ports": "2",
       "rs485": "Yes",
       "rs232": "-",
-      "hidden": false,
       "image": "/images/product-selector/rfnxx/rfnxx.webp",
       "use_cases": [
         "Industrial Panel & PLC Connectivity",
@@ -1043,6 +1043,43 @@
         "Remote Industrial Equipment Monitoring",
         "Smart ATM & Kiosk Networking",
         "Fleet & Mobile Asset Connectivity"
+      ]
+    },
+    {
+      "id": "rxsxx",
+      "name": "RXSXX",
+      "cat": "Router",
+      "order": 55,
+      "hidden": false,
+      "desc": "Reliable 4G LTE connectivity and high-speed network communication for industrial applications.",
+      "cellular_gen": "5G",
+      "wifi": "WiFi6",
+      "ports": "4",
+      "rs485": "-",
+      "rs232": "-",
+      "image": "/images/product-selector/rxsxx/RXS04.webp",
+      "use_cases": [
+        "Industrial Automation & Machine Connectivity",
+        "Smart Utility & Field Operations Connectivity"
+      ]
+    },
+    {
+      "id": "inv-ci26-xx-dp19r",
+      "name": "INV-CI26-XX-DP19R",
+      "cat": "Intel Based Devices",
+      "order": 56,
+      "hidden": false,
+      "desc": "A compact, Intel X7425E-powered industrial computer designed for reliable edge computing and industrial automation. It features 6 Ethernet ports, 2 SFP+ Port, optional 4G/5G connectivity, Wi-Fi 6, and flexible storage options for secure, high-performance deployments.",
+      "cellular_gen": "5G",
+      "wifi": "WiFi6",
+      "ports": "6",
+      "rs485": "-",
+      "rs232": "-",
+      "image": "",
+      "use_cases": [
+        "Multi-Site Enterprise WAN Management",
+        " Video Surveillance & Security Networks",
+        "Industrial Gateway / Edge Computing"
       ]
     }
   ]

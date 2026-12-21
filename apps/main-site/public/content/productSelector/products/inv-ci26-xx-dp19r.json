@@ -1,0 +1,40 @@
+{
+  "id": "inv-ci26-xx-dp19r",
+  "name": "INV-CI26-XX-DP19R",
+  "cat": "Intel Based Devices",
+  "order": 56,
+  "hidden": false,
+  "desc": "A compact, Intel X7425E-powered industrial computer designed for reliable edge computing and industrial automation. It features 6 Ethernet ports, 2 SFP+ Port, optional 4G/5G connectivity, Wi-Fi 6, and flexible storage options for secure, high-performance deployments.",
+  "cpu": "Intel X7425E/X7433RE/X7835RE/x7809C/i3-N305/N350 Quad Core/Octa Core with 3.9 GHz turbo frequency",
+  "ram": "Up to 32 GB DDR4 or 64 GB SODIMM DDR5",
+  "storage": "1 x M.2 (Key-B) Upto 1TB SATA SSD Module. ",
+  "cell": "4G/5G",
+  "cellular_gen": "5G",
+  "wifi": "WiFi6",
+  "rs485": "-",
+  "rs232": "-",
+  "ip": "",
+  "power": "12 VDC",
+  "ports": "6",
+  "os": "OpenWRT,VyOS,Oracle Linux v9.5 or above , Ubuntu 20 and above ,Windows 10 and above ",
+  "housing": "Sheet metal Enclosure ",
+  "dims": "484mm X 250mm X 44mm (L X W X H) ",
+  "weight": "-",
+  "op_temp": "0 ~ 50℃ ",
+  "images": [],
+  "use_cases": [
+    "Multi-Site Enterprise WAN Management",
+    " Video Surveillance & Security Networks",
+    "Industrial Gateway / Edge Computing"
+  ],
+  "datasheet": null,
+  "part_datasheets": {},
+  "hidden_fields": [
+    "rs485",
+    "rs232",
+    "ip",
+    "weight"
+  ],
+  "additional_specs": [],
+  "variants": null
+}
