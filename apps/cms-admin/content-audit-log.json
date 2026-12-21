@@ -1,5 +1,113 @@
 [
   {
+    "timestamp": "2026-12-21T05:53:35.746Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "INV-CI26-XX-DP19R",
+    "changes": [
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cpu",
+        "before": "-",
+        "after": "Intel X7425E/X7433RE/X7835RE/x7809C/i3-N305/N350 Quad Core/Octa Core with 3.9 GHz turbo frequency"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "ram",
+        "before": "-",
+        "after": "Up to 32 GB DDR4 or 64 GB SODIMM DDR5"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "storage",
+        "before": "-",
+        "after": "1 x M.2 (Key-B) Upto 1TB SATA SSD Module. "
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cell",
+        "before": "-",
+        "after": "4G/5G"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cellular_gen",
+        "before": "-",
+        "after": "5G"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "wifi",
+        "before": "-",
+        "after": "WiFi6"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "power",
+        "before": "-",
+        "after": "12 VDC"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "ports",
+        "before": "-",
+        "after": "6"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "os",
+        "before": "-",
+        "after": "OpenWRT,VyOS,Oracle Linux v9.5 or above , Ubuntu 20 and above ,Windows 10 and above "
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "housing",
+        "before": "-",
+        "after": "Sheet metal Enclosure "
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "dims",
+        "before": "-",
+        "after": "484mm X 250mm X 44mm (L X W X H) "
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "op_temp",
+        "before": "-",
+        "after": "0 ~ 50℃ "
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#0",
+        "after": "rs485"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#1",
+        "after": "rs232"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#2",
+        "after": "ip"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "hidden_fields",
+        "action": "added",
+        "label": "#3",
+        "after": "weight"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-21T05:48:44.033Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Product Selector",
