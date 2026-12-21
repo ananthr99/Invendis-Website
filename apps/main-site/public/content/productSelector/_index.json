@@ -1062,6 +1062,25 @@
         "Industrial Automation & Machine Connectivity",
         "Smart Utility & Field Operations Connectivity"
       ]
+    },
+    {
+      "id": "inv-ci26-xx-dp19r",
+      "name": "INV-CI26-XX-DP19R",
+      "cat": "Intel Based Devices",
+      "order": 56,
+      "hidden": false,
+      "desc": "A compact, Intel X7425E-powered industrial computer designed for reliable edge computing and industrial automation. It features 6 Ethernet ports, 2 SFP+ Port, optional 4G/5G connectivity, Wi-Fi 6, and flexible storage options for secure, high-performance deployments.",
+      "cellular_gen": "-",
+      "wifi": "-",
+      "ports": "-",
+      "rs485": "-",
+      "rs232": "-",
+      "image": "",
+      "use_cases": [
+        "Multi-Site Enterprise WAN Management",
+        " Video Surveillance & Security Networks",
+        "Industrial Gateway / Edge Computing"
+      ]
     }
   ]
 }
