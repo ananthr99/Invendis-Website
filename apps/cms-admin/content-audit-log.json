@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026-12-21T09:55:02.593Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RTXX",
+    "changes": [
+      {
+        "section": "RTXX",
+        "field": "datasheet",
+        "before": null,
+        "after": "/assets/datasheets/products/rtxx/RTXX.pdf"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-21T09:52:13.700Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Product Selector",
