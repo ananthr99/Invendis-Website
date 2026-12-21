@@ -74,7 +74,7 @@ function ImageCarousel({ images, name }) {
 }
 
 function VariantsTable({ variants, part_datasheets }) {
-	const { headers, rows } = variants;
+	const { headers, rows, showDatasheetCol } = variants;
 	return (
 		<div style={{ overflowX: "auto" }}>
 			<table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13, minWidth: 480 }}>
@@ -83,7 +83,9 @@ function VariantsTable({ variants, part_datasheets }) {
 						{headers.map(h => (
 							<th key={h} style={{ padding: "8px 12px", textAlign: "left", fontWeight: 600, color: "#374151", borderBottom: "1px solid #e5e7eb", whiteSpace: "nowrap" }}>{h}</th>
 						))}
-						<th style={{ padding: "8px 12px", textAlign: "left", fontWeight: 600, color: "#374151", borderBottom: "1px solid #e5e7eb" }}>Datasheet</th>
+						{showDatasheetCol && (
+							<th style={{ padding: "8px 12px", textAlign: "left", fontWeight: 600, color: "#374151", borderBottom: "1px solid #e5e7eb" }}>Datasheet</th>
+						)}
 					</tr>
 				</thead>
 				<tbody>
@@ -97,19 +99,21 @@ function VariantsTable({ variants, part_datasheets }) {
 										{cell}
 									</td>
 								))}
-								<td style={{ padding: "8px 12px" }}>
-									{ds === "contact_us"
-										? <span style={{ fontSize: 12, color: "#E63946", fontWeight: 600, display: "inline-flex", alignItems: "center", gap: 4 }}>Contact Us</span>
-										: ds
-											? <a href={ds.startsWith("http") ? ds : `${BASE}${ds}`} target="_blank" rel="noopener noreferrer" style={{ fontSize: 12, color: "#1260A8", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 4 }}>
-												<svg style={{ width: 13, height: 13 }} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5}>
-													<path strokeLinecap="round" strokeLinejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 4v11m0 0l-4-4m4 4l4-4" />
-												</svg>
-												PDF
-											</a>
-											: <span style={{ color: "#9ca3af", fontSize: 12 }}>—</span>
-									}
-								</td>
+								{showDatasheetCol && (
+									<td style={{ padding: "8px 12px" }}>
+										{ds === "contact_us"
+											? <span style={{ fontSize: 12, color: "#E63946", fontWeight: 600 }}>Contact Us</span>
+											: ds
+												? <a href={ds.startsWith("http") ? ds : `${BASE}${ds}`} target="_blank" rel="noopener noreferrer" style={{ fontSize: 12, color: "#1260A8", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 4 }}>
+													<svg style={{ width: 13, height: 13 }} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5}>
+														<path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+													</svg>
+													PDF
+												</a>
+												: <span style={{ fontSize: 12, color: "#9ca3af" }}>—</span>
+										}
+									</td>
+								)}
 							</tr>
 						);
 					})}
@@ -118,6 +122,7 @@ function VariantsTable({ variants, part_datasheets }) {
 		</div>
 	);
 }
+
 
 function injectSchema(id, schema) {
 	let tag = document.querySelector(`script[data-schema="${id}"]`);

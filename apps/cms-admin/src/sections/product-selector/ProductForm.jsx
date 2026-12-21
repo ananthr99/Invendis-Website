@@ -381,6 +381,14 @@ export default function ProductForm({ product, isNew, cats, onChange, headerH = 
 					) : (
 						<div>
 							<div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12 }}>
+								<label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, cursor: "pointer", marginBottom: 16, userSelect: "none" }}>
+									<input
+										type="checkbox"
+										checked={p.variants.showDatasheetCol ?? false}
+										onChange={e => setP(prev => ({ ...prev, variants: { ...prev.variants, showDatasheetCol: e.target.checked } }))}
+									/>
+									Show Datasheet column in variants table
+								</label>
 								<p style={{ fontSize: 12, color: "var(--admin-muted)", margin: 0 }}>
 									The last column is typically "Part Number" — it links rows to part datasheets.
 								</p>
