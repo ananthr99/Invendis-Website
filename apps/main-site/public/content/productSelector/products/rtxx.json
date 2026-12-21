@@ -29,19 +29,7 @@
     "Smart Utility & Field Operations Connectivity"
   ],
   "datasheet": null,
-  "part_datasheets": {
-    "RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
-    "RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
-    "RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
-    "RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
-    "RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
-    "RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
-    "RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
-    "RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
-    "RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
-    "RT66-2": "contact_us",
-    "RT00": "/assets/datasheets/products/rtxx/RT00.pdf"
-  },
+  "part_datasheets": {},
   "hidden": false,
   "hidden_fields": [
     "ip",
