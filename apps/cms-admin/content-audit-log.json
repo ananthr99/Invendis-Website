@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-12-21T08:55:43.663Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "RTXX",
+    "changes": [
+      {
+        "section": "RTXX",
+        "field": "part_datasheets",
+        "before": {
+          "RT00": "/assets/datasheets/products/rtxx/rt00_Datasheet.pdf",
+          "RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
+          "RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
+          "RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
+          "RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
+          "RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
+          "RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
+          "RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
+          "RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
+          "RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
+          "RT66-2": "contact_us"
+        },
+        "after": {
+          "RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
+          "RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
+          "RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
+          "RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
+          "RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
+          "RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
+          "RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
+          "RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
+          "RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
+          "RT66-2": "contact_us",
+          "RT00": "/assets/datasheets/products/rtxx/RT00.pdf"
+        }
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-21T05:53:35.746Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Product Selector",
