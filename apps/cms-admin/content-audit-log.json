@@ -1,5 +1,159 @@
 [
   {
+    "timestamp": "2026-12-21T05:48:44.033Z",
+    "userEmail": "darshan.kr@invendis.com",
+    "page": "Product Selector",
+    "section": "INV-CI26-XX-DP19R",
+    "changes": [
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "id",
+        "after": "inv-ci26-xx-dp19r"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "name",
+        "after": "INV-CI26-XX-DP19R"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cat",
+        "after": "Intel Based Devices"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "order",
+        "after": 56
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "hidden",
+        "after": false
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "desc",
+        "after": "A compact, Intel X7425E-powered industrial computer designed for reliable edge computing and industrial automation. It features 6 Ethernet ports, 2 SFP+ Port, optional 4G/5G connectivity, Wi-Fi 6, and flexible storage options for secure, high-performance deployments."
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cpu",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "ram",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "storage",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cell",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "cellular_gen",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "wifi",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "rs485",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "rs232",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "ip",
+        "after": ""
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "power",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "ports",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "os",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "housing",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "dims",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "weight",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "op_temp",
+        "after": "-"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "use_cases",
+        "action": "added",
+        "label": "#0",
+        "after": "Multi-Site Enterprise WAN Management"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "use_cases",
+        "action": "added",
+        "label": "#1",
+        "after": " Video Surveillance & Security Networks"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "use_cases",
+        "action": "added",
+        "label": "#2",
+        "after": "Industrial Gateway / Edge Computing"
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "datasheet",
+        "after": null
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "part_datasheets",
+        "after": {}
+      },
+      {
+        "section": "INV-CI26-XX-DP19R",
+        "field": "variants",
+        "after": null
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-17T05:25:44.730Z",
     "userEmail": "darshan.kr@invendis.com",
     "page": "Product Selector",
