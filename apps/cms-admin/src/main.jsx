@@ -8,17 +8,17 @@ import ErrorBoundary from "./components/ErrorBoundary.jsx";
 import "./index.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
-  <React.StrictMode>
-    <ErrorBoundary>
-      <AuthProvider>
-        <HashRouter>
-          <AdminProvider>
-            <ErrorBoundary>
-              <App />
-            </ErrorBoundary>
-          </AdminProvider>
-        </HashRouter>
-    </AuthProvider>
-    </ErrorBoundary>
-  </React.StrictMode>
+	<React.StrictMode>
+		<ErrorBoundary>
+			<AuthProvider>
+				<HashRouter>
+					<AdminProvider>
+						<ErrorBoundary>
+							<App />
+						</ErrorBoundary>
+					</AdminProvider>
+				</HashRouter>
+			</AuthProvider>
+		</ErrorBoundary>
+	</React.StrictMode>
 );

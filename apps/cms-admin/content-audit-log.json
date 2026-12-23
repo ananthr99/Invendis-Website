@@ -1,2980 +1,2756 @@
 [
-  {
-    "timestamp": "2026-12-22T06:27:50.494Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "RTSXX",
-    "changes": [
-      {
-        "section": "RTSXX",
-        "field": "datasheet",
-        "before": null,
-        "after": "/assets/datasheets/products/rtsxx/RTSXX.pdf"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-21T09:55:02.593Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "RTXX",
-    "changes": [
-      {
-        "section": "RTXX",
-        "field": "datasheet",
-        "before": null,
-        "after": "/assets/datasheets/products/rtxx/RTXX.pdf"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-21T09:52:13.700Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "RTXX",
-    "changes": [
-      {
-        "section": "RTXX",
-        "field": "part_datasheets",
-        "before": {
-          "RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
-          "RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
-          "RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
-          "RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
-          "RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
-          "RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
-          "RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
-          "RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
-          "RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
-          "RT66-2": "contact_us",
-          "RT00": "/assets/datasheets/products/rtxx/RT00.pdf"
-        },
-        "after": {}
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-21T08:55:43.663Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "RTXX",
-    "changes": [
-      {
-        "section": "RTXX",
-        "field": "part_datasheets",
-        "before": {
-          "RT00": "/assets/datasheets/products/rtxx/rt00_Datasheet.pdf",
-          "RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
-          "RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
-          "RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
-          "RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
-          "RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
-          "RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
-          "RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
-          "RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
-          "RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
-          "RT66-2": "contact_us"
-        },
-        "after": {
-          "RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
-          "RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
-          "RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
-          "RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
-          "RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
-          "RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
-          "RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
-          "RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
-          "RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
-          "RT66-2": "contact_us",
-          "RT00": "/assets/datasheets/products/rtxx/RT00.pdf"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-21T05:53:35.746Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "INV-CI26-XX-DP19R",
-    "changes": [
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "cpu",
-        "before": "-",
-        "after": "Intel X7425E/X7433RE/X7835RE/x7809C/i3-N305/N350 Quad Core/Octa Core with 3.9 GHz turbo frequency"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "ram",
-        "before": "-",
-        "after": "Up to 32 GB DDR4 or 64 GB SODIMM DDR5"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "storage",
-        "before": "-",
-        "after": "1 x M.2 (Key-B) Upto 1TB SATA SSD Module. "
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "cell",
-        "before": "-",
-        "after": "4G/5G"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "cellular_gen",
-        "before": "-",
-        "after": "5G"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "wifi",
-        "before": "-",
-        "after": "WiFi6"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "power",
-        "before": "-",
-        "after": "12 VDC"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "ports",
-        "before": "-",
-        "after": "6"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "os",
-        "before": "-",
-        "after": "OpenWRT,VyOS,Oracle Linux v9.5 or above , Ubuntu 20 and above ,Windows 10 and above "
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "housing",
-        "before": "-",
-        "after": "Sheet metal Enclosure "
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "dims",
-        "before": "-",
-        "after": "484mm X 250mm X 44mm (L X W X H) "
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "op_temp",
-        "before": "-",
-        "after": "0 ~ 50℃ "
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "hidden_fields",
-        "action": "added",
-        "label": "#0",
-        "after": "rs485"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "hidden_fields",
-        "action": "added",
-        "label": "#1",
-        "after": "rs232"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "hidden_fields",
-        "action": "added",
-        "label": "#2",
-        "after": "ip"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "hidden_fields",
-        "action": "added",
-        "label": "#3",
-        "after": "weight"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-21T05:48:44.033Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "INV-CI26-XX-DP19R",
-    "changes": [
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "id",
-        "after": "inv-ci26-xx-dp19r"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "name",
-        "after": "INV-CI26-XX-DP19R"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "cat",
-        "after": "Intel Based Devices"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "order",
-        "after": 56
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "hidden",
-        "after": false
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "desc",
-        "after": "A compact, Intel X7425E-powered industrial computer designed for reliable edge computing and industrial automation. It features 6 Ethernet ports, 2 SFP+ Port, optional 4G/5G connectivity, Wi-Fi 6, and flexible storage options for secure, high-performance deployments."
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "cpu",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "ram",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "storage",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "cell",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "cellular_gen",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "wifi",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "rs485",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "rs232",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "ip",
-        "after": ""
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "power",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "ports",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "os",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "housing",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "dims",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "weight",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "op_temp",
-        "after": "-"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "use_cases",
-        "action": "added",
-        "label": "#0",
-        "after": "Multi-Site Enterprise WAN Management"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "use_cases",
-        "action": "added",
-        "label": "#1",
-        "after": " Video Surveillance & Security Networks"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "use_cases",
-        "action": "added",
-        "label": "#2",
-        "after": "Industrial Gateway / Edge Computing"
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "datasheet",
-        "after": null
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "part_datasheets",
-        "after": {}
-      },
-      {
-        "section": "INV-CI26-XX-DP19R",
-        "field": "variants",
-        "after": null
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-17T05:25:44.730Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "RXSXX",
-    "changes": [
-      {
-        "section": "RXSXX",
-        "field": "part_datasheets",
-        "before": {},
-        "after": {
-          "RXS04-2": "/assets/datasheets/products/rxsxx/RXS04-2.pdf"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-16T12:00:47.919Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "RXSXX",
-    "changes": [
-      {
-        "section": "RXSXX",
-        "field": "variants",
-        "before": {
-          "headers": [
-            "RXS04-2",
-            ""
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ]
-          ]
-        },
-        "after": {
-          "headers": [
-            "Cellular",
-            "4G/5G",
-            "\tNo. of Modems",
-            "Part Number"
-          ],
-          "rows": [
-            [
-              "✓",
-              "4G",
-              "2",
-              "RXS04-2"
-            ]
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-16T05:53:32.813Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "RXSXX",
-    "changes": [
-      {
-        "section": "RXSXX",
-        "field": "images",
-        "action": "changed",
-        "label": "#0",
-        "before": "/images/product-selector/rxsxx/RXS04 4 port.webp",
-        "after": "/images/product-selector/rxsxx/RXS04.webp"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-16T04:55:11.587Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "RXSXX",
-    "changes": [
-      {
-        "section": "RXSXX",
-        "field": "variants",
-        "before": {
-          "headers": [
-            "RXS04-2",
-            ""
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ]
-          ]
-        },
-        "after": {
-          "headers": [
-            "Cellular",
-            "Wi-Fi",
-            "Gen",
-            "No. of Modems",
-            "Part Number"
-          ],
-          "rows": [
-            [
-              "✓",
-              "-",
-              "5G",
-              "2",
-              "RXS04-2"
-            ]
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-15T12:35:29.629Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "RXSXX",
-    "changes": [
-      {
-        "section": "RXSXX",
-        "field": "id",
-        "after": "rxsxx"
-      },
-      {
-        "section": "RXSXX",
-        "field": "name",
-        "after": "RXSXX"
-      },
-      {
-        "section": "RXSXX",
-        "field": "cat",
-        "after": "Router"
-      },
-      {
-        "section": "RXSXX",
-        "field": "order",
-        "after": 55
-      },
-      {
-        "section": "RXSXX",
-        "field": "hidden",
-        "after": false
-      },
-      {
-        "section": "RXSXX",
-        "field": "desc",
-        "after": "Reliable 4G LTE connectivity and high-speed network communication for industrial applications."
-      },
-      {
-        "section": "RXSXX",
-        "field": "cpu",
-        "after": "MediaTek MT7988, Quadcore ARM Processor"
-      },
-      {
-        "section": "RXSXX",
-        "field": "ram",
-        "after": "1GB DDR4 RAM"
-      },
-      {
-        "section": "RXSXX",
-        "field": "storage",
-        "after": "128MB NAND Flash"
-      },
-      {
-        "section": "RXSXX",
-        "field": "cell",
-        "after": "Dual M.2 Modem 5G/4G/3G"
-      },
-      {
-        "section": "RXSXX",
-        "field": "cellular_gen",
-        "after": "5G"
-      },
-      {
-        "section": "RXSXX",
-        "field": "wifi",
-        "after": "WiFi6"
-      },
-      {
-        "section": "RXSXX",
-        "field": "rs485",
-        "after": "-"
-      },
-      {
-        "section": "RXSXX",
-        "field": "rs232",
-        "after": "-"
-      },
-      {
-        "section": "RXSXX",
-        "field": "ip",
-        "after": ""
-      },
-      {
-        "section": "RXSXX",
-        "field": "power",
-        "after": "Dual power Source 2PIN Screw Terminal or DC JACK"
-      },
-      {
-        "section": "RXSXX",
-        "field": "ports",
-        "after": "4"
-      },
-      {
-        "section": "RXSXX",
-        "field": "os",
-        "after": "OpenWRT Linux OS"
-      },
-      {
-        "section": "RXSXX",
-        "field": "housing",
-        "after": "Sheet Metal "
-      },
-      {
-        "section": "RXSXX",
-        "field": "dims",
-        "after": "190 x 30 x 120 mm (W x H x D) "
-      },
-      {
-        "section": "RXSXX",
-        "field": "weight",
-        "after": "640 gm "
-      },
-      {
-        "section": "RXSXX",
-        "field": "op_temp",
-        "after": "0~ 50 ˚C"
-      },
-      {
-        "section": "RXSXX",
-        "field": "images",
-        "action": "added",
-        "label": "#0",
-        "after": "/images/product-selector/rxsxx/RXS04 4 port.webp"
-      },
-      {
-        "section": "RXSXX",
-        "field": "use_cases",
-        "action": "added",
-        "label": "#0",
-        "after": "Industrial Automation & Machine Connectivity"
-      },
-      {
-        "section": "RXSXX",
-        "field": "use_cases",
-        "action": "added",
-        "label": "#1",
-        "after": "Smart Utility & Field Operations Connectivity"
-      },
-      {
-        "section": "RXSXX",
-        "field": "datasheet",
-        "after": null
-      },
-      {
-        "section": "RXSXX",
-        "field": "part_datasheets",
-        "after": {}
-      },
-      {
-        "section": "RXSXX",
-        "field": "hidden_fields",
-        "action": "added",
-        "label": "#0",
-        "after": "rs485"
-      },
-      {
-        "section": "RXSXX",
-        "field": "hidden_fields",
-        "action": "added",
-        "label": "#1",
-        "after": "rs232"
-      },
-      {
-        "section": "RXSXX",
-        "field": "hidden_fields",
-        "action": "added",
-        "label": "#2",
-        "after": "ip"
-      },
-      {
-        "section": "RXSXX",
-        "field": "hidden_fields",
-        "action": "added",
-        "label": "#3",
-        "after": "cpu"
-      },
-      {
-        "section": "RXSXX",
-        "field": "variants",
-        "after": {
-          "headers": [
-            "RXS04-2",
-            ""
-          ],
-          "rows": [
-            [
-              "",
-              ""
-            ]
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-11T11:00:30.292Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "RFNXX",
-    "changes": [
-      {
-        "section": "RFNXX",
-        "field": "part_datasheets",
-        "before": {
-          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
-          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
-          "RFN44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
-        },
-        "after": {
-          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
-          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
-          "RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A.pdf"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-11T10:53:09.720Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "RFNXX",
-    "changes": [
-      {
-        "section": "RFNXX",
-        "field": "part_datasheets",
-        "before": {
-          "RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A_Datasheet.pdf",
-          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
-          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
-          "rfn44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
-        },
-        "after": {
-          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
-          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
-          "RFN44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-11T10:50:03.756Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "RFNXX",
-    "changes": [
-      {
-        "section": "RFNXX",
-        "field": "part_datasheets",
-        "before": {
-          "RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A_Datasheet.pdf",
-          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
-          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf"
-        },
-        "after": {
-          "RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A_Datasheet.pdf",
-          "RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
-          "RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
-          "rfn44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T10:14:40.476Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
-    "section": null,
-    "changes": [
-      {
-        "section": "content",
-        "field": "content",
-        "before": [
-          {
-            "type": "paragraph",
-            "text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": "Introducing the SILBO RXS04-2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": "Key Specifications"
-          },
-          {
-            "type": "bulletList",
-            "items": [
-              "•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
-              "•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
-              "•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
-              "•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
-              "•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
-              "•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
-              "•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
-            ]
-          },
-          {
-            "type": "link",
-            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530889476999524352",
-            "label": "",
-            "description": ""
-          }
-        ],
-        "after": [
-          {
-            "type": "paragraph",
-            "text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": "Introducing the SILBO RXS04-2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": "Key Specifications"
-          },
-          {
-            "type": "bulletList",
-            "items": [
-              "•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
-              "•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
-              "•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
-              "•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
-              "•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
-              "•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
-              "•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
-            ]
-          },
-          {
-            "type": "link",
-            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530889476999524352",
-            "label": "See the product announcement on LinkedIn",
-            "description": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T09:49:11.408Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
-    "section": null,
-    "changes": [
-      {
-        "section": "content",
-        "field": "content",
-        "before": [
-          {
-            "type": "paragraph",
-            "text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": "Introducing the SILBO RXS04-2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": "Key Specifications"
-          },
-          {
-            "type": "bulletList",
-            "items": [
-              "•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
-              "•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
-              "•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
-              "•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
-              "•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
-              "•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
-              "•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
-            ]
-          }
-        ],
-        "after": [
-          {
-            "type": "paragraph",
-            "text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": "Introducing the SILBO RXS04-2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": "Key Specifications"
-          },
-          {
-            "type": "bulletList",
-            "items": [
-              "•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
-              "•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
-              "•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
-              "•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
-              "•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
-              "•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
-              "•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
-            ]
-          },
-          {
-            "type": "link",
-            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530889476999524352",
-            "label": "",
-            "description": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T09:31:10.322Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
-    "section": null,
-    "changes": [
-      {
-        "section": "content",
-        "field": "content",
-        "before": [],
-        "after": [
-          {
-            "type": "paragraph",
-            "text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": "Introducing the SILBO RXS04-2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
-          },
-          {
-            "type": "heading",
-            "level": 2,
-            "text": "Key Specifications"
-          },
-          {
-            "type": "bulletList",
-            "items": [
-              "•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
-              "•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
-              "•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
-              "•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
-              "•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
-              "•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
-              "•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T09:22:59.612Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
-    "section": null,
-    "changes": [
-      {
-        "section": "description",
-        "field": "description",
-        "before": "Modern industrial networks require seamless communication between multiple devices, systems, and remote locations. The SILBO RXS04-2 addresses these demands with high-speed Ethernet, 10G fibre connectivity, and dual 4G LTE interfaces for versatile network integration.",
-        "after": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T09:22:42.740Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Resources",
-    "section": null,
-    "changes": [
-      {
-        "section": "articles",
-        "field": "items",
-        "action": "changed",
-        "label": "article-1796374919605",
-        "before": {
-          "id": "article-1796374919605",
-          "slug": "powering-industrial-networks-with-high-speed-connectivity",
-          "category": "Technical Article",
-          "title": "Powering Industrial Networks with High-Speed Connectivity ",
-          "description": "Modern industrial networks require seamless communication between multiple devices, systems, and remote locations. The SILBO RXS04-2 addresses these demands with high-speed Ethernet, 10G fibre connectivity, and dual 4G LTE interfaces for versatile network integration.",
-          "date": "04 Dec 2026",
-          "readTime": "3 min read"
-        },
-        "after": {
-          "id": "article-1796374919605",
-          "slug": "powering-industrial-networks-with-high-speed-connectivity",
-          "category": "Technical Article",
-          "title": "Powering Industrial Networks with High-Speed Connectivity ",
-          "description": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications.",
-          "date": "04 Dec 2026",
-          "readTime": "3 min read"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T09:19:48.543Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
-    "section": null,
-    "changes": [
-      {
-        "section": "title",
-        "field": "title",
-        "before": "",
-        "after": "Powering Industrial Networks with High-Speed Connectivity "
-      },
-      {
-        "section": "description",
-        "field": "description",
-        "before": "",
-        "after": "Modern industrial networks require seamless communication between multiple devices, systems, and remote locations. The SILBO RXS04-2 addresses these demands with high-speed Ethernet, 10G fibre connectivity, and dual 4G LTE interfaces for versatile network integration."
-      },
-      {
-        "section": "category",
-        "field": "category",
-        "before": "",
-        "after": "Technical Article"
-      },
-      {
-        "section": "date",
-        "field": "date",
-        "before": "",
-        "after": "04 Dec 2026"
-      },
-      {
-        "section": "readTime",
-        "field": "readTime",
-        "before": "",
-        "after": "3 min read"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T09:13:50.045Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Resources",
-    "section": null,
-    "changes": [
-      {
-        "section": "articles",
-        "field": "items",
-        "action": "changed",
-        "label": "article-1796374919605",
-        "before": {
-          "id": "article-1796374919605",
-          "slug": "powering-industrial-networks-with-high-speed-connectivity",
-          "category": "Technical Article",
-          "title": "Powering Industrial Networks with High-Speed Connectivity ",
-          "description": "The SILBO RXS04-2 delivers high-speed connectivity with 4 Gigabit Ethernet ports, dual 10G SFP+ interfaces, and dual 4G LTE modems. Its compact, fanless design makes it ideal for industrial networking applications.",
-          "date": "04 Dec 2026",
-          "readTime": "3 min read"
-        },
-        "after": {
-          "id": "article-1796374919605",
-          "slug": "powering-industrial-networks-with-high-speed-connectivity",
-          "category": "Technical Article",
-          "title": "Powering Industrial Networks with High-Speed Connectivity ",
-          "description": "Modern industrial networks require seamless communication between multiple devices, systems, and remote locations. The SILBO RXS04-2 addresses these demands with high-speed Ethernet, 10G fibre connectivity, and dual 4G LTE interfaces for versatile network integration.",
-          "date": "04 Dec 2026",
-          "readTime": "3 min read"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T09:09:50.936Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Resources",
-    "section": null,
-    "changes": [
-      {
-        "section": "articles",
-        "field": "items",
-        "action": "changed",
-        "label": "article-1796374919605",
-        "before": {
-          "id": "article-1796374919605",
-          "slug": "powering-industrial-networks-with-high-speed-connectivity",
-          "category": "Technical Article",
-          "title": "Powering Industrial Networks with High-Speed Connectivity ",
-          "description": "The SILBO RXS04-2 is a high-performance industrial cellular router powered by the MediaTek MT7988 Quad-Core ARM processor, featuring 4 Gigabit Ethernet ports, 2 × 10G SFP+ ports, and dual 4G LTE modems. Its fanless design, dual active SIM connectivity, and OpenWRT Linux platform make it a versatile solution for high-speed industrial and enterprise networking applications.",
-          "date": "04 Dec 2026",
-          "readTime": "3 min read"
-        },
-        "after": {
-          "id": "article-1796374919605",
-          "slug": "powering-industrial-networks-with-high-speed-connectivity",
-          "category": "Technical Article",
-          "title": "Powering Industrial Networks with High-Speed Connectivity ",
-          "description": "The SILBO RXS04-2 delivers high-speed connectivity with 4 Gigabit Ethernet ports, dual 10G SFP+ interfaces, and dual 4G LTE modems. Its compact, fanless design makes it ideal for industrial networking applications.",
-          "date": "04 Dec 2026",
-          "readTime": "3 min read"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T09:09:13.683Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Resources",
-    "section": null,
-    "changes": [
-      {
-        "section": "articles",
-        "field": "items",
-        "action": "changed",
-        "label": "article-1796374919605",
-        "before": {
-          "id": "article-1796374919605",
-          "slug": "powering-industrial-networks-with-high-speed-connectivity",
-          "category": "Technical Article",
-          "title": "Powering Industrial Networks with High-Speed Connectivity ",
-          "description": "As industrial networks become increasingly connected, reliable and high-speed communication is essential for modern industrial operations. From remote infrastructure monitoring to industrial IoT deployments, businesses need networking solutions that provide dependable connectivity, high data throughput, and flexible network integration.",
-          "date": "04 Dec 2026",
-          "readTime": "3 min read"
-        },
-        "after": {
-          "id": "article-1796374919605",
-          "slug": "powering-industrial-networks-with-high-speed-connectivity",
-          "category": "Technical Article",
-          "title": "Powering Industrial Networks with High-Speed Connectivity ",
-          "description": "The SILBO RXS04-2 is a high-performance industrial cellular router powered by the MediaTek MT7988 Quad-Core ARM processor, featuring 4 Gigabit Ethernet ports, 2 × 10G SFP+ ports, and dual 4G LTE modems. Its fanless design, dual active SIM connectivity, and OpenWRT Linux platform make it a versatile solution for high-speed industrial and enterprise networking applications.",
-          "date": "04 Dec 2026",
-          "readTime": "3 min read"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T09:02:34.602Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Resources",
-    "section": null,
-    "changes": [
-      {
-        "section": "articles",
-        "field": "items",
-        "action": "added",
-        "label": "article-1796374919605",
-        "after": {
-          "id": "article-1796374919605",
-          "slug": "powering-industrial-networks-with-high-speed-connectivity",
-          "category": "Technical Article",
-          "title": "Powering Industrial Networks with High-Speed Connectivity ",
-          "description": "As industrial networks become increasingly connected, reliable and high-speed communication is essential for modern industrial operations. From remote infrastructure monitoring to industrial IoT deployments, businesses need networking solutions that provide dependable connectivity, high data throughput, and flexible network integration.",
-          "date": "04 Dec 2026",
-          "readTime": "3 min read"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-02T10:24:04.646Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "XI 244-2M",
-    "changes": [
-      {
-        "section": "XI 244-2M",
-        "field": "images",
-        "action": "changed",
-        "label": "#0",
-        "before": "/images/product-selector/xi244-2m/24 port switch1.webp",
-        "after": "/images/product-selector/xi244-2m/New 24 port switch.webp"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-02T09:01:22.001Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "XI 244-2M",
-    "changes": [
-      {
-        "section": "XI 244-2M",
-        "field": "images",
-        "action": "removed",
-        "label": "#1",
-        "before": "/images/product-selector/xi244-2m/24 port switch1.webp"
-      },
-      {
-        "section": "XI 244-2M",
-        "field": "images",
-        "action": "changed",
-        "label": "#0",
-        "before": "/images/product-selector/xi244-2m/xi244-2m.webp",
-        "after": "/images/product-selector/xi244-2m/24 port switch1.webp"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-02T08:59:57.571Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "XI 244-2M",
-    "changes": [
-      {
-        "section": "XI 244-2M",
-        "field": "images",
-        "action": "added",
-        "label": "#1",
-        "after": "/images/product-selector/xi244-2m/24 port switch1.webp"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-02T06:38:01.681Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "PC3XX",
-    "changes": [
-      {
-        "section": "PC3XX",
-        "field": "cat",
-        "before": "Switch",
-        "after": "Other"
-      },
-      {
-        "section": "PC3XX",
-        "field": "desc",
-        "before": "An ultra-compact serial-to-IP gateway on MT7628 with RS485, optional Wi-Fi 4, and a single Fast Ethernet port for bridging field devices to IP networks in DIN-rail enclosures.",
-        "after": "An ultra-compact serial-to-IP Media converter on MT7628 with RS485, optional Wi-Fi 4, and a single Fast Ethernet port for bridging field devices to IP networks in DIN-rail enclosures."
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-02T06:20:49.119Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "RDB40",
-    "changes": [
-      {
-        "section": "RDB40",
-        "field": "cat",
-        "before": "Gateway",
-        "after": "Router"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-02T05:45:47.695Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Product Selector",
-    "section": "RUC 65",
-    "changes": [
-      {
-        "section": "RUC 65",
-        "field": "cat",
-        "before": "Gateway",
-        "after": "Router"
-      },
-      {
-        "section": "RUC 65",
-        "field": "desc",
-        "before": "An enterprise-grade fanless 5G gateway on MediaTek MT7981 with AX3000 Wi-Fi 6, dual-SIM, PoE IN, multi-WAN failover, and robust VPN tunneling. Delivers up to 2.2 Gbps Sub-6 cellular speeds for smart buildings, events, and mission-critical routing.",
-        "after": "An enterprise-grade fanless 5G Router on MediaTek MT7981 with AX3000 Wi-Fi 6, dual-SIM, PoE IN, multi-WAN failover, and robust VPN tunneling. Delivers up to 2.2 Gbps Sub-6 cellular speeds for smart buildings, events, and mission-critical routing."
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:25:00.479Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Careers",
-    "section": null,
-    "changes": [
-      {
-        "section": "openings",
-        "field": "jobs",
-        "action": "changed",
-        "label": "#0",
-        "before": {
-          "title": "Sales Manager / Key Account Manager",
-          "department": "Sales",
-          "location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
-          "type": "Full-time",
-          "link": "/contact"
-        },
-        "after": {
-          "title": "Sales Manager / Key Account Manager",
-          "department": "Sales",
-          "location": "Mumbai / Pune / Ahmedabad / Delhi NCR / Bangalore",
-          "type": "Full-time",
-          "link": "/contact"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:14:22.148Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Site Settings",
-    "section": null,
-    "changes": [
-      {
-        "section": "contactFormEmail",
-        "field": "contactFormEmail",
-        "before": "sales@invendis.com",
-        "after": "sales@invendis.com, ananth.r@invendis.com"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:09:29.858Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Site Settings",
-    "section": null,
-    "changes": [
-      {
-        "section": "hrEmail",
-        "field": "hrEmail",
-        "before": "ananth.r@invendis.com",
-        "after": "hr-communication@invendis.com"
-      },
-      {
-        "section": "contactFormEmail",
-        "field": "contactFormEmail",
-        "before": "ananth.r@invendis.com",
-        "after": "sales@invendis.com"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T07:56:02.510Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Site Settings",
-    "section": null,
-    "changes": [
-      {
-        "section": "hrEmail",
-        "field": "hrEmail",
-        "before": "hr-communication@invendis.com",
-        "after": "ananth.r@invendis.com"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T07:01:37.184Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Site Settings",
-    "section": null,
-    "changes": [
-      {
-        "section": "contactFormEmail",
-        "field": "contactFormEmail",
-        "after": "ananth.r@invendis.com"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-30T16:29:05.744Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Site Settings",
-    "section": null,
-    "changes": [
-      {
-        "section": "hrEmail",
-        "field": "hrEmail",
-        "after": "hr-communication@invendis.com"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-30T12:28:20.160Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Careers",
-    "section": null,
-    "changes": [
-      {
-        "section": "openings",
-        "field": "jobs",
-        "action": "changed",
-        "label": "#0",
-        "before": {
-          "title": "Sales Manager / Key Account Manager",
-          "department": "Sales",
-          "location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
-          "type": "Full-time",
-          "link": ""
-        },
-        "after": {
-          "title": "Sales Manager / Key Account Manager",
-          "department": "Sales",
-          "location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
-          "type": "Full-time",
-          "link": "/contact"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-30T12:28:02.105Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Careers",
-    "section": null,
-    "changes": [
-      {
-        "section": "openings",
-        "field": "jobs",
-        "action": "changed",
-        "label": "#0",
-        "before": {
-          "title": "Sales Manager / Key Account Manager",
-          "department": "Sales",
-          "location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
-          "type": "Full-time",
-          "link": " hr-communication@invendis.com"
-        },
-        "after": {
-          "title": "Sales Manager / Key Account Manager",
-          "department": "Sales",
-          "location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
-          "type": "Full-time",
-          "link": ""
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-30T12:20:37.189Z",
-    "userEmail": "darshan.kr@invendis.com",
-    "page": "Careers",
-    "section": null,
-    "changes": [
-      {
-        "section": "openings",
-        "field": "jobs",
-        "action": "added",
-        "label": "#0",
-        "after": {
-          "title": "Sales Manager / Key Account Manager",
-          "department": "Sales",
-          "location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
-          "type": "Full-time",
-          "link": " hr-communication@invendis.com"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-24T11:06:27.944Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Gallery",
-    "section": null,
-    "changes": [
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "changed",
-        "label": "item-1795495911724",
-        "before": {
-          "id": "item-1795495911724",
-          "category": "Expos & Trade Shows",
-          "title": "Bangalore Tech Summit",
-          "description": "Embedded World event at Bangalore Tech Summit Nov 17-19",
-          "image": ""
-        },
-        "after": {
-          "id": "item-1795495911724",
-          "category": "Expos & Trade Shows",
-          "title": "Embedded World India 2026",
-          "description": "Invendis participated in the Embedded World exhibition at Bengaluru Tech Summit 2026, held from 17–19 November 2026 in Bengaluru, Karnataka. The event brought together innovators and industry leaders in embedded technologies, electronics, and digital solutions, providing an opportunity to showcase Invendis' edge computing, embedded systems, and intelligent IoT solutions for emerging industrial and connectivity applications.",
-          "image": "/images/gallery/gallery/EmbeddedWorld-2026.webp"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-24T04:53:07.631Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Gallery",
-    "section": null,
-    "changes": [
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "added",
-        "label": "item-1795495911724",
-        "after": {
-          "id": "item-1795495911724",
-          "category": "Expos & Trade Shows",
-          "title": "Bangalore Tech Summit",
-          "description": "Embedded World event at Bangalore Tech Summit Nov 17-19",
-          "image": ""
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-23T08:05:51.196Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Site Settings",
-    "section": null,
-    "changes": [
-      {
-        "section": "contact",
-        "field": "websiteAlt",
-        "before": "www.silbonetworks.com",
-        "after": ""
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-23T07:07:35.300Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Products",
-    "section": null,
-    "changes": [
-      {
-        "section": "designPartners",
-        "field": "partners",
-        "action": "changed",
-        "label": "#0",
-        "before": {
-          "name": "Intel",
-          "logo": []
-        },
-        "after": {
-          "name": "Intel",
-          "logo": [
-            "/images/products/design-partners/intel.webp"
-          ]
-        }
-      },
-      {
-        "section": "designPartners",
-        "field": "partners",
-        "action": "changed",
-        "label": "#1",
-        "before": {
-          "name": "MediaTek",
-          "logo": []
-        },
-        "after": {
-          "name": "MediaTek",
-          "logo": [
-            "/images/products/design-partners/mediatek.webp"
-          ]
-        }
-      },
-      {
-        "section": "designPartners",
-        "field": "partners",
-        "action": "changed",
-        "label": "#2",
-        "before": {
-          "name": "Qualcomm",
-          "logo": []
-        },
-        "after": {
-          "name": "Qualcomm",
-          "logo": [
-            "/images/products/design-partners/qualcomm.webp"
-          ]
-        }
-      },
-      {
-        "section": "designPartners",
-        "field": "partners",
-        "action": "changed",
-        "label": "#3",
-        "before": {
-          "name": "Realtek",
-          "logo": []
-        },
-        "after": {
-          "name": "Realtek",
-          "logo": [
-            "/images/products/design-partners/realtek.webp"
-          ]
-        }
-      },
-      {
-        "section": "designPartners",
-        "field": "partners",
-        "action": "changed",
-        "label": "#4",
-        "before": {
-          "name": "Renesas",
-          "logo": []
-        },
-        "after": {
-          "name": "Renesas",
-          "logo": [
-            "/images/products/design-partners/renesas.webp"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-19T09:02:52.036Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "INV-CEA-XX",
-    "changes": [
-      {
-        "section": "INV-CEA-XX",
-        "field": "storage",
-        "before": "Up to 512 GB SSD and 64 GB eMMC",
-        "after": "512 GB  M.2 SATA SSD"
-      },
-      {
-        "section": "INV-CEA-XX",
-        "field": "cell",
-        "before": "Dual M.2 Modem 5G/4G/3G",
-        "after": "Dual M.2 Modem 5G/4G"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-19T09:00:31.545Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "INV-CE-XX",
-    "changes": [
-      {
-        "section": "INV-CE-XX",
-        "field": "storage",
-        "before": "Up to 512 GB SSD and up to 64 GB eMMC",
-        "after": "64 GB (optional)"
-      },
-      {
-        "section": "INV-CE-XX",
-        "field": "cell",
-        "before": "4G/5G",
-        "after": "M.2 4G/5G"
-      },
-      {
-        "section": "INV-CE-XX",
-        "field": "wifi",
-        "before": "WiFi6",
-        "after": "WiFi6  (optional DBDC support) "
-      },
-      {
-        "section": "INV-CE-XX",
-        "field": "additional_specs",
-        "action": "changed",
-        "label": "#0",
-        "before": {
-          "k": "Ethernet Ports",
-          "v": "Gigabit Ethernet (RTL8111H) / 2.5 GbE"
-        },
-        "after": {
-          "k": "Ethernet Ports",
-          "v": "Gigabit Ethernet (RTL8111H)"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-19T08:56:22.148Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "INV-CD-XX",
-    "changes": [
-      {
-        "section": "INV-CD-XX",
-        "field": "ram",
-        "before": "Up to 32 GB DDR4 or 64 GB SODIMM DDR5",
-        "after": "Up to 32 GB DDR4 or 64 GB  DDR 5 SODIMM"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-19T08:55:55.488Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "INV-CD-XX",
-    "changes": [
-      {
-        "section": "INV-CD-XX",
-        "field": "additional_specs",
-        "action": "changed",
-        "label": "#4",
-        "before": {
-          "k": "PCIe",
-          "v": "2 (for AI Accelerator / NVMe)"
-        },
-        "after": {
-          "k": "PCIe",
-          "v": "m.2 Key M for AI Accelerator or NVME"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-19T08:47:08.210Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "ROXX",
-    "changes": [
-      {
-        "section": "ROXX",
-        "field": "part_datasheets",
-        "before": {
-          "RO65": "/assets/datasheets/products/roxx/ro65_Datasheet.pdf",
-          "RO65-2": "/assets/datasheets/products/roxx/ro65-2_Datasheet.pdf",
-          "RO65-1": "/assets/datasheets/products/roxx/ro65-1_Datasheet.pdf",
-          "RO64-2": "/assets/datasheets/products/roxx/ro64-2_Datasheet.pdf",
-          "RO64-1": "/assets/datasheets/products/roxx/ro64-1_Datasheet.pdf"
-        },
-        "after": {
-          "RO65-2": "/assets/datasheets/products/roxx/ro65-2_Datasheet.pdf",
-          "RO65-1": "/assets/datasheets/products/roxx/ro65-1_Datasheet.pdf",
-          "RO64-2": "/assets/datasheets/products/roxx/ro64-2_Datasheet.pdf",
-          "RO64-1": "/assets/datasheets/products/roxx/ro64-1_Datasheet.pdf",
-          "RO60": "/assets/datasheets/products/roxx/ro65_Datasheet.pdf"
-        }
-      },
-      {
-        "section": "ROXX",
-        "field": "variants",
-        "before": {
-          "headers": [
-            "Cellular",
-            "Wi-Fi",
-            "4G/5G",
-            "No. of Modems",
-            "Part Number"
-          ],
-          "rows": [
-            [
-              "✓",
-              "Wi-Fi 6",
-              "5G",
-              "Dual",
-              "RO65-2"
-            ],
-            [
-              "✓",
-              "Wi-Fi 6",
-              "5G",
-              "Single",
-              "RO65-1"
-            ],
-            [
-              "—",
-              "Wi-Fi 6",
-              "5G",
-              "—",
-              "RO65"
-            ],
-            [
-              "✓",
-              "Wi-Fi 6",
-              "4G",
-              "Dual",
-              "RO64-2"
-            ],
-            [
-              "✓",
-              "Wi-Fi 6",
-              "4G",
-              "Single",
-              "RO64-1"
-            ]
-          ]
-        },
-        "after": {
-          "headers": [
-            "Cellular",
-            "Wi-Fi",
-            "4G/5G",
-            "No. of Modems",
-            "Part Number"
-          ],
-          "rows": [
-            [
-              "✓",
-              "Wi-Fi 6",
-              "5G",
-              "Dual",
-              "RO65-2"
-            ],
-            [
-              "✓",
-              "Wi-Fi 6",
-              "5G",
-              "Single",
-              "RO65-1"
-            ],
-            [
-              "—",
-              "Wi-Fi 6",
-              "—",
-              "—",
-              "RO60"
-            ],
-            [
-              "✓",
-              "Wi-Fi 6",
-              "4G",
-              "Dual",
-              "RO64-2"
-            ],
-            [
-              "✓",
-              "Wi-Fi 6",
-              "4G",
-              "Single",
-              "RO64-1"
-            ]
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-09T04:46:07.853Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Gallery",
-    "section": null,
-    "changes": [
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "changed",
-        "label": "item-1791453738571",
-        "before": {
-          "id": "item-1791453738571",
-          "category": "Expos & Trade Shows",
-          "title": "India Mobile Congress 2026",
-          "description": "Invendis participated in the India Mobile Congress 2026 from 7-10 October 2026, held at Yashobhoomi Convention Center, Dwarka, New Delhi. It was also the shuttle sponsor for the event ",
-          "image": "/images/gallery/items/India Mobile Congress, Yashobhoomi, Dwarka, New Delhi"
-        },
-        "after": {
-          "id": "item-1791453738571",
-          "category": "Expos & Trade Shows",
-          "title": "India Mobile Congress 2026",
-          "description": "Invendis participated in India Mobile Congress (IMC) 2026, held from 7–10 October 2026 at the Yashobhoomi Convention Centre, Dwarka, New Delhi. The event highlighted advancements in telecommunications and digital infrastructure, providing an opportunity to present our technology solutions designed to support next-generation connectivity, intelligent networks, and IoT applications.",
-          "image": "/images/gallery/gallery/IMC_Delhi_2026.webp"
-        }
-      },
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "changed",
-        "label": "connected-britain-2026",
-        "before": {
-          "id": "connected-britain-2026",
-          "category": "Expos & Trade Shows",
-          "title": "Connected Britain 2026",
-          "description": "Invendis attended the recent Connected Britain Event 2026 from 9–10th September 2026 and was honoured to showcase Intel based Edge Compute devices and explain about the product portfolio.",
-          "image": "/images/gallery/gallery/connected-britain-2026.webp"
-        },
-        "after": {
-          "id": "connected-britain-2026",
-          "category": "Expos & Trade Shows",
-          "title": "Connected Britain 2026",
-          "description": "Invendis participated in Connected Britain 2026, held from 9–10 September 2026. We showcased our Intel-based Edge Computing devices and presented our comprehensive product portfolio, demonstrating how our solutions enable reliable connectivity, efficient data processing, and intelligent edge deployments across diverse industries.",
-          "image": "/images/gallery/gallery/connected-britain-2026.webp"
-        }
-      },
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "changed",
-        "label": "intel-isb-connect-2026",
-        "before": {
-          "id": "intel-isb-connect-2026",
-          "category": "Events",
-          "title": "Intel ISB Connect 2026",
-          "description": "Showcase of the latest Intel Edge Devices at the Taj Hotel, Bengaluru, on 13th August 2026.",
-          "image": "/images/gallery/gallery/intel-isb-connect-2026.webp"
-        },
-        "after": {
-          "id": "intel-isb-connect-2026",
-          "category": "Events",
-          "title": "Intel ISB Connect 2026",
-          "description": "Invendis showcased its latest Intel-based Edge Computing devices at the Taj Hotel, Bengaluru, on 13 August 2026. The showcase focused on the capabilities, performance, and versatility of our edge computing solutions, demonstrating their potential for industrial automation, AI-driven applications, and real-time data processing.",
-          "image": "/images/gallery/gallery/intel-isb-connect-2026.webp"
-        }
-      },
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "changed",
-        "label": "automation-expo-2026",
-        "before": {
-          "id": "automation-expo-2026",
-          "category": "Expos & Trade Shows",
-          "title": "Automation Expo 2026",
-          "description": "Invendis participated in the Industrial Automation Expo 2026, one of India's largest events for automation related technology from 22nd–25th July 2026.",
-          "image": "/images/gallery/gallery/automation-expo-2026.webp"
-        },
-        "after": {
-          "id": "automation-expo-2026",
-          "category": "Expos & Trade Shows",
-          "title": "Automation Expo 2026",
-          "description": "Invendis participated in Industrial Automation Expo 2026, held from 22–25 July 2026, one of India's major exhibitions dedicated to industrial automation technologies. Our participation highlighted the role of intelligent monitoring, industrial IoT, and connected systems in improving operational efficiency, enabling remote asset management, and advancing industrial digitalization.",
-          "image": "/images/gallery/gallery/automation-expo-2026.webp"
-        }
-      },
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "changed",
-        "label": "elasia-2026",
-        "before": {
-          "id": "elasia-2026",
-          "category": "Expos & Trade Shows",
-          "title": "ElAsia 2026",
-          "description": "Invendis participated in ElAsia from May 14–17, 2026.",
-          "image": "/images/gallery/gallery/elasia-2026.webp"
-        },
-        "after": {
-          "id": "elasia-2026",
-          "category": "Expos & Trade Shows",
-          "title": "ElAsia 2026",
-          "description": "Invendis participated in ElAsia 2026, held from 14–17 May 2026. The exhibition brought together innovations in electrical engineering, power systems, and industrial technologies. Our participation highlighted our solutions for smart energy management, remote monitoring, and industrial connectivity, emphasizing their role in enabling efficient, reliable, and intelligent infrastructure.",
-          "image": "/images/gallery/gallery/elasia-2026.webp"
-        }
-      },
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "changed",
-        "label": "embedded-world-2026",
-        "before": {
-          "id": "embedded-world-2026",
-          "category": "Expos & Trade Shows",
-          "title": "Embedded World Germany 2026",
-          "description": "Took part in Embedded World Germany, the only trade show dedicated to the latest embedded technology, from 10–12 March 2026.",
-          "image": "/images/gallery/gallery/embedded-world-germany-2026.webp"
-        },
-        "after": {
-          "id": "embedded-world-2026",
-          "category": "Expos & Trade Shows",
-          "title": "Embedded World Germany 2026",
-          "description": "Invendis participated in Embedded World 2026, held from 10–12 March 2026 in Nuremberg, Germany. As a leading international exhibition dedicated to embedded systems and technologies, the event provided a platform to showcase our advanced embedded computing solutions, highlighting their capabilities in edge computing, industrial IoT, and intelligent automation applications.",
-          "image": "/images/gallery/gallery/embedded-world-germany-2026.webp"
-        }
-      },
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "changed",
-        "label": "intel-alderlake-award",
-        "before": {
-          "id": "intel-alderlake-award",
-          "category": "Awards",
-          "title": "Intel Alderlake Award",
-          "description": "Invendis received an award for designing the Alderlake Power-On Board in a record 3 days under the Make in India initiative, in March 2026.",
-          "image": "/images/gallery/gallery/intel-alderlake-award.webp"
-        },
-        "after": {
-          "id": "intel-alderlake-award",
-          "category": "Awards",
-          "title": "Intel Alderlake Award",
-          "description": "In March 2026, Invendis received an award for successfully designing an Intel Alder Lake Power-On Board in a record time of just three days under the Make in India initiative. This achievement reflects our engineering expertise, rapid prototyping capabilities, and commitment to indigenous technology development, reinforcing our focus on innovation and excellence in embedded hardware design.",
-          "image": "/images/gallery/gallery/intel-alderlake-award.webp"
-        }
-      },
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "changed",
-        "label": "coins-partner-awards-2025",
-        "before": {
-          "id": "coins-partner-awards-2025",
-          "category": "Awards",
-          "title": "Coins Partner Awards 2025",
-          "description": "Invendis received the business excellence award at the Coins IT Partner Summit 5.0, held from 15–17 December 2025 in Goa.",
-          "image": "/images/gallery/gallery/coins-partner-awards-2026.webp"
-        },
-        "after": {
-          "id": "coins-partner-awards-2025",
-          "category": "Awards",
-          "title": "Coins Partner Awards 2025",
-          "description": "Invendis was honoured with the Business Excellence Award at the Coins IT Partner Summit 5.0, held from 15–17 December 2025 in Goa. This recognition marks a significant milestone for Invendis, reflecting our commitment to delivering innovative technology solutions, maintaining strong business partnerships, and consistently driving excellence in the IT and technology industry.",
-          "image": "/images/gallery/gallery/coins-partner-awards-2026.webp"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-08T10:43:32.152Z",
-    "userEmail": "ananya.chengta@invendis.com",
-    "page": "Gallery",
-    "section": null,
-    "changes": [
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "changed",
-        "label": "item-1791453738571",
-        "before": {
-          "id": "item-1791453738571",
-          "category": "Expos & Trade Shows",
-          "title": "India Mobile Congress 2026",
-          "description": "Invendis participated in the India Mobile Congress 2026 from 7-10 October 2026, held in Yashobhoomi Convention Center, Dwarka, New Delhi. It was also the shuttle sponsor for the event ",
-          "image": "/images/gallery/items/India Mobile Congress, Yashobhoomi, Dwarka, New Delhi"
-        },
-        "after": {
-          "id": "item-1791453738571",
-          "category": "Expos & Trade Shows",
-          "title": "India Mobile Congress 2026",
-          "description": "Invendis participated in the India Mobile Congress 2026 from 7-10 October 2026, held at Yashobhoomi Convention Center, Dwarka, New Delhi. It was also the shuttle sponsor for the event ",
-          "image": "/images/gallery/items/India Mobile Congress, Yashobhoomi, Dwarka, New Delhi"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-08T10:05:50.348Z",
-    "userEmail": "ananya.chengta@invendis.com",
-    "page": "Gallery",
-    "section": null,
-    "changes": [
-      {
-        "section": "photoGallery",
-        "field": "items",
-        "action": "added",
-        "label": "item-1791453738571",
-        "after": {
-          "id": "item-1791453738571",
-          "category": "Expos & Trade Shows",
-          "title": "India Mobile Congress 2026",
-          "description": "Invendis participated in the India Mobile Congress 2026 from 7-10 October 2026, held in Yashobhoomi Convention Center, Dwarka, New Delhi. It was also the shuttle sponsor for the event ",
-          "image": "/images/gallery/items/India Mobile Congress, Yashobhoomi, Dwarka, New Delhi"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-06T12:58:01.494Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Site Settings",
-    "section": null,
-    "changes": [
-      {
-        "section": "whatsapp",
-        "field": "whatsapp",
-        "before": "+916351509463",
-        "after": "+91 6361509463"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-06T11:53:49.781Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "XC80-1",
-    "changes": [
-      {
-        "section": "XC80-1",
-        "field": "images",
-        "action": "changed",
-        "label": "#0",
-        "before": "/images/product-selector/xc80/xc80.webp",
-        "after": "/images/product-selector/xc80/xc-80-1.webp"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-05T11:10:56.576Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Case Studies",
-    "section": null,
-    "changes": [
-      {
-        "section": "hero",
-        "field": "subtitle",
-        "before": "Real-world deployments, measurable outcomes, and technical insights from 18+ years of IIoT innovation across 26 countries.",
-        "after": "Real-world deployments, measurable outcomes, and technical insights from 18+ years of IIoT innovation across 32+ countries."
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-05T11:10:45.940Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Case Studies",
-    "section": null,
-    "changes": [
-      {
-        "section": "hero",
-        "field": "subtitle",
-        "before": "Real-world deployments, measurable outcomes, and technical insights from 17+ years of IIoT innovation across 26 countries.",
-        "after": "Real-world deployments, measurable outcomes, and technical insights from 18+ years of IIoT innovation across 26 countries."
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-05T07:13:21.717Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Company",
-    "section": null,
-    "changes": [
-      {
-        "section": "leadership",
-        "field": "subtitle",
-        "before": "The people behind Invendis's 17+ years of IIoT innovation — engineers, strategists, and operators committed to delivering world-class solutions.",
-        "after": "The people behind Invendis's 18+ years of IIoT innovation — engineers, strategists, and operators committed to delivering world-class solutions."
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-05T06:35:16.459Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Contact",
-    "section": null,
-    "changes": [
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#26",
-        "after": "VNM"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#27",
-        "after": "AFG"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#28",
-        "after": "GIN"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#29",
-        "after": "RWA"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#30",
-        "after": "SDN"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#31",
-        "after": "ZMB"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-05T06:31:41.682Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Company",
-    "section": null,
-    "changes": [
-      {
-        "section": "journey",
-        "field": "title",
-        "before": "17+ Years of IIoT Innovation",
-        "after": "18+ Years of IIoT Innovation"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-05T06:22:26.812Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Sectors",
-    "section": null,
-    "changes": [
-      {
-        "section": "verticals",
-        "field": "items",
-        "action": "changed",
-        "label": "#4",
-        "before": {
-          "key": "esg",
-          "image": [
-            "/images/sectors/esg/card/card1.webp",
-            "/images/sectors/esg/card/card2.webp"
-          ],
-          "name": "ESG & Sustainability for Solar Applications",
-          "description": "ESG reporting and sustainability analytics built directly on real-time energy data. Track carbon footprint, renewable energy credits, and compliance metrics automatically — no manual data entry.",
-          "tags": [
-            "Carbon Tracking",
-            "ESG Reporting",
-            "Renewable Credits",
-            "Sustainability Analytics",
-            "Compliance"
-          ],
-          "clients": [
-            "Solar operators",
-            "Tower companies",
-            "ESG-focused enterprises"
-          ]
-        },
-        "after": {
-          "key": "esg",
-          "image": [
-            "/images/sectors/esg/card/card2.webp",
-            "/images/sectors/esg/card/esgcard1.webp"
-          ],
-          "name": "ESG & Sustainability for Solar Applications",
-          "description": "ESG reporting and sustainability analytics built directly on real-time energy data. Track carbon footprint, renewable energy credits, and compliance metrics automatically — no manual data entry.",
-          "tags": [
-            "Carbon Tracking",
-            "ESG Reporting",
-            "Renewable Credits",
-            "Sustainability Analytics",
-            "Compliance"
-          ],
-          "clients": [
-            "Solar operators",
-            "Tower companies",
-            "ESG-focused enterprises"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-05T05:22:06.376Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Sectors",
-    "section": null,
-    "changes": [
-      {
-        "section": "verticals",
-        "field": "items",
-        "action": "changed",
-        "label": "#3",
-        "before": {
-          "key": "energy",
-          "image": [
-            "/images/sectors/energy/card/card2.webp",
-            "/images/sectors/energy/card/energycard1.webp",
-            "/images/sectors/energy/card/energycard2.webp"
-          ],
-          "name": "Smart Energy & Utilities",
-          "description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
-          "tags": [
-            "Smart Metering",
-            "Utility Billing",
-            "Consumption Analytics",
-            "AMI / AMR",
-            "Grid Monitoring"
-          ],
-          "clients": [
-            "MicroScan",
-            "Savanna Fibre",
-            "Municipal utilities"
-          ]
-        },
-        "after": {
-          "key": "energy",
-          "image": [
-            "/images/sectors/energy/card/energycard1.webp",
-            "/images/sectors/energy/card/energycard2.webp"
-          ],
-          "name": "Smart Energy & Utilities",
-          "description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
-          "tags": [
-            "Smart Metering",
-            "Utility Billing",
-            "Consumption Analytics",
-            "AMI / AMR",
-            "Grid Monitoring"
-          ],
-          "clients": [
-            "MicroScan",
-            "Savanna Fibre",
-            "Municipal utilities"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-05T05:21:55.382Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Sectors",
-    "section": null,
-    "changes": [
-      {
-        "section": "verticals",
-        "field": "items",
-        "action": "changed",
-        "label": "#3",
-        "before": {
-          "key": "energy",
-          "image": [
-            "/images/sectors/energy/card/card1.webp",
-            "/images/sectors/energy/card/card2.webp",
-            "/images/sectors/energy/card/energycard1.webp"
-          ],
-          "name": "Smart Energy & Utilities",
-          "description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
-          "tags": [
-            "Smart Metering",
-            "Utility Billing",
-            "Consumption Analytics",
-            "AMI / AMR",
-            "Grid Monitoring"
-          ],
-          "clients": [
-            "MicroScan",
-            "Savanna Fibre",
-            "Municipal utilities"
-          ]
-        },
-        "after": {
-          "key": "energy",
-          "image": [
-            "/images/sectors/energy/card/card2.webp",
-            "/images/sectors/energy/card/energycard1.webp",
-            "/images/sectors/energy/card/energycard2.webp"
-          ],
-          "name": "Smart Energy & Utilities",
-          "description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
-          "tags": [
-            "Smart Metering",
-            "Utility Billing",
-            "Consumption Analytics",
-            "AMI / AMR",
-            "Grid Monitoring"
-          ],
-          "clients": [
-            "MicroScan",
-            "Savanna Fibre",
-            "Municipal utilities"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-05T05:21:17.033Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Sectors",
-    "section": null,
-    "changes": [
-      {
-        "section": "verticals",
-        "field": "items",
-        "action": "changed",
-        "label": "#3",
-        "before": {
-          "key": "energy",
-          "image": [
-            "/images/sectors/energy/card/card1.webp",
-            "/images/sectors/energy/card/card2.webp"
-          ],
-          "name": "Smart Energy & Utilities",
-          "description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
-          "tags": [
-            "Smart Metering",
-            "Utility Billing",
-            "Consumption Analytics",
-            "AMI / AMR",
-            "Grid Monitoring"
-          ],
-          "clients": [
-            "MicroScan",
-            "Savanna Fibre",
-            "Municipal utilities"
-          ]
-        },
-        "after": {
-          "key": "energy",
-          "image": [
-            "/images/sectors/energy/card/card1.webp",
-            "/images/sectors/energy/card/card2.webp",
-            "/images/sectors/energy/card/energycard1.webp"
-          ],
-          "name": "Smart Energy & Utilities",
-          "description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
-          "tags": [
-            "Smart Metering",
-            "Utility Billing",
-            "Consumption Analytics",
-            "AMI / AMR",
-            "Grid Monitoring"
-          ],
-          "clients": [
-            "MicroScan",
-            "Savanna Fibre",
-            "Municipal utilities"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-04T11:28:57.191Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Company",
-    "section": null,
-    "changes": [
-      {
-        "section": "leadership",
-        "field": "members",
-        "action": "changed",
-        "label": "#4",
-        "before": {
-          "name": "Ravishankar S",
-          "role": "Assistant Vice President",
-          "initials": "RS",
-          "color": "#0891b2",
-          "linkedin": "https://www.linkedin.com/in/ravi-shankar-31441431/",
-          "image": ""
-        },
-        "after": {
-          "name": "Ravi Shankar S",
-          "role": "Assistant Vice President",
-          "initials": "RS",
-          "color": "#0891b2",
-          "linkedin": "https://www.linkedin.com/in/ravi-shankar-31441431/",
-          "image": ""
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-04T10:18:25.608Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Home",
-    "section": null,
-    "changes": [
-      {
-        "section": "cta",
-        "field": "secondaryBtn",
-        "before": {
-          "label": "See All Products",
-          "href": "/products"
-        },
-        "after": {
-          "label": "See All Products",
-          "href": "/products/product-selector"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-01T10:40:37.773Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Home",
-    "section": null,
-    "changes": [
-      {
-        "section": "hero",
-        "field": "cta",
-        "before": {
-          "label": "Browse products →",
-          "href": "/products/product-selector"
-        },
-        "after": {
-          "label": "Browse Products →",
-          "href": "/products/product-selector"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-01T10:38:06.344Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "SILBO",
-    "section": null,
-    "changes": [
-      {
-        "section": "hero",
-        "field": "primaryBtn",
-        "before": {
-          "label": "Browse All Products →",
-          "href": "/products"
-        },
-        "after": {
-          "label": "Browse All Products →",
-          "href": "/products/product-selector"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-01T10:37:38.009Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Home",
-    "section": null,
-    "changes": [
-      {
-        "section": "hero",
-        "field": "cta",
-        "before": {
-          "label": "Browse products →",
-          "href": "/products"
-        },
-        "after": {
-          "label": "Browse products →",
-          "href": "/products/product-selector"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-01T10:35:18.142Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Home",
-    "section": null,
-    "changes": [
-      {
-        "section": "topBar",
-        "field": "cta",
-        "before": {
-          "label": "Browse Products →",
-          "href": "/products"
-        },
-        "after": {
-          "label": "Browse Products →",
-          "href": "/products/product-selector"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-01T06:23:57.412Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "Mini UPS",
-    "changes": [
-      {
-        "section": "Mini UPS",
-        "field": "hidden",
-        "before": true,
-        "after": false
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-01T06:21:22.417Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "Mini UPS",
-    "changes": [
-      {
-        "section": "Mini UPS",
-        "field": "hidden",
-        "before": false,
-        "after": true
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-10-01T06:18:18.711Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Product Selector",
-    "section": "ID04-B",
-    "changes": [
-      {
-        "section": "ID04-B",
-        "field": "order",
-        "before": 60,
-        "after": 54
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-27T15:45:42.008Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Company",
-    "section": null,
-    "changes": [
-      {
-        "section": "hero",
-        "field": "stats",
-        "action": "changed",
-        "label": "Team Members",
-        "before": {
-          "value": "250+",
-          "label": "Team Members"
-        },
-        "after": {
-          "value": "160+",
-          "label": "Team Members"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-27T15:44:05.957Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Gallery",
-    "section": null,
-    "changes": [
-      {
-        "section": "hero",
-        "field": "image",
-        "before": "/images/gallery/hero/hero.png",
-        "after": "/images/gallery/hero/hero-gallery.png"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-27T15:43:38.229Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Company",
-    "section": null,
-    "changes": [
-      {
-        "section": "hero",
-        "field": "image",
-        "before": "/images/company/hero/hero.png",
-        "after": "/images/company/hero/hero-company.png"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-26T17:32:40.198Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Case Studies",
-    "section": null,
-    "changes": [
-      {
-        "section": "hero",
-        "field": "image",
-        "before": "",
-        "after": "/images/case-studies/hero/hero.png"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-24T17:52:28.263Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Contact",
-    "section": null,
-    "changes": [
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#20",
-        "after": "TZA"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#21",
-        "after": "KEN"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#22",
-        "after": "MYS"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#23",
-        "after": "QAT"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#24",
-        "after": "OMN"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "added",
-        "label": "#25",
-        "after": "NER"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-24T17:46:53.916Z",
-    "userEmail": "ananth.r@invendis.com",
-    "page": "Contact",
-    "section": null,
-    "changes": [
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#20",
-        "before": "SLE"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#21",
-        "before": "GMB"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#22",
-        "before": "BFA"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#23",
-        "before": "MLI"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#24",
-        "before": "NER"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#25",
-        "before": "TCD"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#26",
-        "before": "SOM"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#27",
-        "before": "DJI"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#28",
-        "before": "ERI"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#29",
-        "before": "SAU"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#30",
-        "before": "ARE"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#31",
-        "before": "QAT"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#32",
-        "before": "KWT"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#33",
-        "before": "BHR"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#34",
-        "before": "OMN"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#35",
-        "before": "JOR"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#36",
-        "before": "BGD"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#37",
-        "before": "LKA"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#38",
-        "before": "PAK"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "removed",
-        "label": "#39",
-        "before": "IND"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#0",
-        "before": "NGA",
-        "after": "IND"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#1",
-        "before": "GHA",
-        "after": "USA"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#2",
-        "before": "KEN",
-        "after": "COL"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#3",
-        "before": "ETH",
-        "after": "GHA"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#4",
-        "before": "TZA",
-        "after": "NGA"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#5",
-        "before": "UGA",
-        "after": "ZWE"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#6",
-        "before": "ZAF",
-        "after": "BFA"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#7",
-        "before": "EGY",
-        "after": "CMR"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#8",
-        "before": "MAR",
-        "after": "UGA"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#9",
-        "before": "TUN",
-        "after": "BGD"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#10",
-        "before": "SEN",
-        "after": "MMR"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#11",
-        "before": "CIV",
-        "after": "ZAF"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#12",
-        "before": "CMR",
-        "after": "SSD"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#13",
-        "before": "ZMB",
-        "after": "PHL"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#14",
-        "before": "MOZ",
-        "after": "MWI"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#15",
-        "before": "MWI",
-        "after": "COD"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#16",
-        "before": "SDN",
-        "after": "IDN"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#17",
-        "before": "AGO",
-        "after": "LKA"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#18",
-        "before": "GAB",
-        "after": "SAU"
-      },
-      {
-        "section": "globalPresence",
-        "field": "countriesServed",
-        "action": "changed",
-        "label": "#19",
-        "before": "ZWE",
-        "after": "ARE"
-      }
-    ]
-  }
+	{
+		"timestamp": "2026-12-22T06:27:50.494Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RTSXX",
+		"changes": [
+			{
+				"section": "RTSXX",
+				"field": "datasheet",
+				"before": null,
+				"after": "/assets/datasheets/products/rtsxx/RTSXX.pdf"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-21T09:55:02.593Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RTXX",
+		"changes": [
+			{
+				"section": "RTXX",
+				"field": "datasheet",
+				"before": null,
+				"after": "/assets/datasheets/products/rtxx/RTXX.pdf"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-21T09:52:13.700Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RTXX",
+		"changes": [
+			{
+				"section": "RTXX",
+				"field": "part_datasheets",
+				"before": {
+					"RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
+					"RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
+					"RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
+					"RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
+					"RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
+					"RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
+					"RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
+					"RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
+					"RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
+					"RT66-2": "contact_us",
+					"RT00": "/assets/datasheets/products/rtxx/RT00.pdf"
+				},
+				"after": {}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-21T08:55:43.663Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RTXX",
+		"changes": [
+			{
+				"section": "RTXX",
+				"field": "part_datasheets",
+				"before": {
+					"RT00": "/assets/datasheets/products/rtxx/rt00_Datasheet.pdf",
+					"RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
+					"RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
+					"RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
+					"RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
+					"RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
+					"RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
+					"RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
+					"RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
+					"RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
+					"RT66-2": "contact_us"
+				},
+				"after": {
+					"RT04-1": "/assets/datasheets/products/rtxx/rt04-1_Datasheet.pdf",
+					"RT04-2": "/assets/datasheets/products/rtxx/rt04-2_Datasheet.pdf",
+					"RT05-1": "/assets/datasheets/products/rtxx/rt05-1_Datasheet.pdf",
+					"RT05-2": "/assets/datasheets/products/rtxx/rt05-2_Datasheet.pdf",
+					"RT60": "/assets/datasheets/products/rtxx/rt60_Datasheet.pdf",
+					"RT64-1": "/assets/datasheets/products/rtxx/rt64-1_Datasheet.pdf",
+					"RT64-2": "/assets/datasheets/products/rtxx/rt64-2_Datasheet.pdf",
+					"RT65-1": "/assets/datasheets/products/rtxx/rt65-1_Datasheet.pdf",
+					"RT65-2": "/assets/datasheets/products/rtxx/rt65-2_Datasheet.pdf",
+					"RT66-2": "contact_us",
+					"RT00": "/assets/datasheets/products/rtxx/RT00.pdf"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-21T05:53:35.746Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "INV-CI26-XX-DP19R",
+		"changes": [
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "cpu",
+				"before": "-",
+				"after": "Intel X7425E/X7433RE/X7835RE/x7809C/i3-N305/N350 Quad Core/Octa Core with 3.9 GHz turbo frequency"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "ram",
+				"before": "-",
+				"after": "Up to 32 GB DDR4 or 64 GB SODIMM DDR5"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "storage",
+				"before": "-",
+				"after": "1 x M.2 (Key-B) Upto 1TB SATA SSD Module. "
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "cell",
+				"before": "-",
+				"after": "4G/5G"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "cellular_gen",
+				"before": "-",
+				"after": "5G"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "wifi",
+				"before": "-",
+				"after": "WiFi6"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "power",
+				"before": "-",
+				"after": "12 VDC"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "ports",
+				"before": "-",
+				"after": "6"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "os",
+				"before": "-",
+				"after": "OpenWRT,VyOS,Oracle Linux v9.5 or above , Ubuntu 20 and above ,Windows 10 and above "
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "housing",
+				"before": "-",
+				"after": "Sheet metal Enclosure "
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "dims",
+				"before": "-",
+				"after": "484mm X 250mm X 44mm (L X W X H) "
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "op_temp",
+				"before": "-",
+				"after": "0 ~ 50℃ "
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "hidden_fields",
+				"action": "added",
+				"label": "#0",
+				"after": "rs485"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "hidden_fields",
+				"action": "added",
+				"label": "#1",
+				"after": "rs232"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "hidden_fields",
+				"action": "added",
+				"label": "#2",
+				"after": "ip"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "hidden_fields",
+				"action": "added",
+				"label": "#3",
+				"after": "weight"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-21T05:48:44.033Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "INV-CI26-XX-DP19R",
+		"changes": [
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "id",
+				"after": "inv-ci26-xx-dp19r"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "name",
+				"after": "INV-CI26-XX-DP19R"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "cat",
+				"after": "Intel Based Devices"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "order",
+				"after": 56
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "hidden",
+				"after": false
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "desc",
+				"after": "A compact, Intel X7425E-powered industrial computer designed for reliable edge computing and industrial automation. It features 6 Ethernet ports, 2 SFP+ Port, optional 4G/5G connectivity, Wi-Fi 6, and flexible storage options for secure, high-performance deployments."
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "cpu",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "ram",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "storage",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "cell",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "cellular_gen",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "wifi",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "rs485",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "rs232",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "ip",
+				"after": ""
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "power",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "ports",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "os",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "housing",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "dims",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "weight",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "op_temp",
+				"after": "-"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "use_cases",
+				"action": "added",
+				"label": "#0",
+				"after": "Multi-Site Enterprise WAN Management"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "use_cases",
+				"action": "added",
+				"label": "#1",
+				"after": " Video Surveillance & Security Networks"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "use_cases",
+				"action": "added",
+				"label": "#2",
+				"after": "Industrial Gateway / Edge Computing"
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "datasheet",
+				"after": null
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "part_datasheets",
+				"after": {}
+			},
+			{
+				"section": "INV-CI26-XX-DP19R",
+				"field": "variants",
+				"after": null
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-17T05:25:44.730Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RXSXX",
+		"changes": [
+			{
+				"section": "RXSXX",
+				"field": "part_datasheets",
+				"before": {},
+				"after": {
+					"RXS04-2": "/assets/datasheets/products/rxsxx/RXS04-2.pdf"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-16T12:00:47.919Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RXSXX",
+		"changes": [
+			{
+				"section": "RXSXX",
+				"field": "variants",
+				"before": {
+					"headers": ["RXS04-2", ""],
+					"rows": [["", ""]]
+				},
+				"after": {
+					"headers": ["Cellular", "4G/5G", "\tNo. of Modems", "Part Number"],
+					"rows": [["✓", "4G", "2", "RXS04-2"]]
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-16T05:53:32.813Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "RXSXX",
+		"changes": [
+			{
+				"section": "RXSXX",
+				"field": "images",
+				"action": "changed",
+				"label": "#0",
+				"before": "/images/product-selector/rxsxx/RXS04 4 port.webp",
+				"after": "/images/product-selector/rxsxx/RXS04.webp"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-16T04:55:11.587Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RXSXX",
+		"changes": [
+			{
+				"section": "RXSXX",
+				"field": "variants",
+				"before": {
+					"headers": ["RXS04-2", ""],
+					"rows": [["", ""]]
+				},
+				"after": {
+					"headers": ["Cellular", "Wi-Fi", "Gen", "No. of Modems", "Part Number"],
+					"rows": [["✓", "-", "5G", "2", "RXS04-2"]]
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-15T12:35:29.629Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RXSXX",
+		"changes": [
+			{
+				"section": "RXSXX",
+				"field": "id",
+				"after": "rxsxx"
+			},
+			{
+				"section": "RXSXX",
+				"field": "name",
+				"after": "RXSXX"
+			},
+			{
+				"section": "RXSXX",
+				"field": "cat",
+				"after": "Router"
+			},
+			{
+				"section": "RXSXX",
+				"field": "order",
+				"after": 55
+			},
+			{
+				"section": "RXSXX",
+				"field": "hidden",
+				"after": false
+			},
+			{
+				"section": "RXSXX",
+				"field": "desc",
+				"after": "Reliable 4G LTE connectivity and high-speed network communication for industrial applications."
+			},
+			{
+				"section": "RXSXX",
+				"field": "cpu",
+				"after": "MediaTek MT7988, Quadcore ARM Processor"
+			},
+			{
+				"section": "RXSXX",
+				"field": "ram",
+				"after": "1GB DDR4 RAM"
+			},
+			{
+				"section": "RXSXX",
+				"field": "storage",
+				"after": "128MB NAND Flash"
+			},
+			{
+				"section": "RXSXX",
+				"field": "cell",
+				"after": "Dual M.2 Modem 5G/4G/3G"
+			},
+			{
+				"section": "RXSXX",
+				"field": "cellular_gen",
+				"after": "5G"
+			},
+			{
+				"section": "RXSXX",
+				"field": "wifi",
+				"after": "WiFi6"
+			},
+			{
+				"section": "RXSXX",
+				"field": "rs485",
+				"after": "-"
+			},
+			{
+				"section": "RXSXX",
+				"field": "rs232",
+				"after": "-"
+			},
+			{
+				"section": "RXSXX",
+				"field": "ip",
+				"after": ""
+			},
+			{
+				"section": "RXSXX",
+				"field": "power",
+				"after": "Dual power Source 2PIN Screw Terminal or DC JACK"
+			},
+			{
+				"section": "RXSXX",
+				"field": "ports",
+				"after": "4"
+			},
+			{
+				"section": "RXSXX",
+				"field": "os",
+				"after": "OpenWRT Linux OS"
+			},
+			{
+				"section": "RXSXX",
+				"field": "housing",
+				"after": "Sheet Metal "
+			},
+			{
+				"section": "RXSXX",
+				"field": "dims",
+				"after": "190 x 30 x 120 mm (W x H x D) "
+			},
+			{
+				"section": "RXSXX",
+				"field": "weight",
+				"after": "640 gm "
+			},
+			{
+				"section": "RXSXX",
+				"field": "op_temp",
+				"after": "0~ 50 ˚C"
+			},
+			{
+				"section": "RXSXX",
+				"field": "images",
+				"action": "added",
+				"label": "#0",
+				"after": "/images/product-selector/rxsxx/RXS04 4 port.webp"
+			},
+			{
+				"section": "RXSXX",
+				"field": "use_cases",
+				"action": "added",
+				"label": "#0",
+				"after": "Industrial Automation & Machine Connectivity"
+			},
+			{
+				"section": "RXSXX",
+				"field": "use_cases",
+				"action": "added",
+				"label": "#1",
+				"after": "Smart Utility & Field Operations Connectivity"
+			},
+			{
+				"section": "RXSXX",
+				"field": "datasheet",
+				"after": null
+			},
+			{
+				"section": "RXSXX",
+				"field": "part_datasheets",
+				"after": {}
+			},
+			{
+				"section": "RXSXX",
+				"field": "hidden_fields",
+				"action": "added",
+				"label": "#0",
+				"after": "rs485"
+			},
+			{
+				"section": "RXSXX",
+				"field": "hidden_fields",
+				"action": "added",
+				"label": "#1",
+				"after": "rs232"
+			},
+			{
+				"section": "RXSXX",
+				"field": "hidden_fields",
+				"action": "added",
+				"label": "#2",
+				"after": "ip"
+			},
+			{
+				"section": "RXSXX",
+				"field": "hidden_fields",
+				"action": "added",
+				"label": "#3",
+				"after": "cpu"
+			},
+			{
+				"section": "RXSXX",
+				"field": "variants",
+				"after": {
+					"headers": ["RXS04-2", ""],
+					"rows": [["", ""]]
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-11T11:00:30.292Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RFNXX",
+		"changes": [
+			{
+				"section": "RFNXX",
+				"field": "part_datasheets",
+				"before": {
+					"RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+					"RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
+					"RFN44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
+				},
+				"after": {
+					"RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+					"RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
+					"RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A.pdf"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-11T10:53:09.720Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "RFNXX",
+		"changes": [
+			{
+				"section": "RFNXX",
+				"field": "part_datasheets",
+				"before": {
+					"RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A_Datasheet.pdf",
+					"RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+					"RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
+					"rfn44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
+				},
+				"after": {
+					"RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+					"RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
+					"RFN44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-11T10:50:03.756Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "RFNXX",
+		"changes": [
+			{
+				"section": "RFNXX",
+				"field": "part_datasheets",
+				"before": {
+					"RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A_Datasheet.pdf",
+					"RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+					"RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf"
+				},
+				"after": {
+					"RFN44-A": "/assets/datasheets/products/rfnxx/RFN44-A_Datasheet.pdf",
+					"RFN44-B (RS485)": "/assets/datasheets/products/rfnxx/RFN44-B_Datasheet.pdf",
+					"RFN44-C (1x DI, 1x DO)": "/assets/datasheets/products/rfnxx/RFN44-C_Datasheet.pdf",
+					"rfn44-A": "/assets/datasheets/products/rfnxx/RFNXX_Catalogue.pdf"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-04T10:14:40.476Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
+		"section": null,
+		"changes": [
+			{
+				"section": "content",
+				"field": "content",
+				"before": [
+					{
+						"type": "paragraph",
+						"text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
+					},
+					{
+						"type": "heading",
+						"level": 2,
+						"text": "Introducing the SILBO RXS04-2"
+					},
+					{
+						"type": "paragraph",
+						"text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
+					},
+					{
+						"type": "heading",
+						"level": 2,
+						"text": "Key Specifications"
+					},
+					{
+						"type": "bulletList",
+						"items": [
+							"•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
+							"•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
+							"•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
+							"•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
+							"•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
+							"•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
+							"•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
+						]
+					},
+					{
+						"type": "link",
+						"url": "https://www.linkedin.com/feed/update/urn:li:activity:7530889476999524352",
+						"label": "",
+						"description": ""
+					}
+				],
+				"after": [
+					{
+						"type": "paragraph",
+						"text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
+					},
+					{
+						"type": "heading",
+						"level": 2,
+						"text": "Introducing the SILBO RXS04-2"
+					},
+					{
+						"type": "paragraph",
+						"text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
+					},
+					{
+						"type": "heading",
+						"level": 2,
+						"text": "Key Specifications"
+					},
+					{
+						"type": "bulletList",
+						"items": [
+							"•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
+							"•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
+							"•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
+							"•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
+							"•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
+							"•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
+							"•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
+						]
+					},
+					{
+						"type": "link",
+						"url": "https://www.linkedin.com/feed/update/urn:li:activity:7530889476999524352",
+						"label": "See the product announcement on LinkedIn",
+						"description": ""
+					}
+				]
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-04T09:49:11.408Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
+		"section": null,
+		"changes": [
+			{
+				"section": "content",
+				"field": "content",
+				"before": [
+					{
+						"type": "paragraph",
+						"text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
+					},
+					{
+						"type": "heading",
+						"level": 2,
+						"text": "Introducing the SILBO RXS04-2"
+					},
+					{
+						"type": "paragraph",
+						"text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
+					},
+					{
+						"type": "heading",
+						"level": 2,
+						"text": "Key Specifications"
+					},
+					{
+						"type": "bulletList",
+						"items": [
+							"•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
+							"•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
+							"•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
+							"•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
+							"•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
+							"•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
+							"•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
+						]
+					}
+				],
+				"after": [
+					{
+						"type": "paragraph",
+						"text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
+					},
+					{
+						"type": "heading",
+						"level": 2,
+						"text": "Introducing the SILBO RXS04-2"
+					},
+					{
+						"type": "paragraph",
+						"text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
+					},
+					{
+						"type": "heading",
+						"level": 2,
+						"text": "Key Specifications"
+					},
+					{
+						"type": "bulletList",
+						"items": [
+							"•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
+							"•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
+							"•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
+							"•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
+							"•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
+							"•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
+							"•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
+						]
+					},
+					{
+						"type": "link",
+						"url": "https://www.linkedin.com/feed/update/urn:li:activity:7530889476999524352",
+						"label": "",
+						"description": ""
+					}
+				]
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-04T09:31:10.322Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
+		"section": null,
+		"changes": [
+			{
+				"section": "content",
+				"field": "content",
+				"before": [],
+				"after": [
+					{
+						"type": "paragraph",
+						"text": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
+					},
+					{
+						"type": "heading",
+						"level": 2,
+						"text": "Introducing the SILBO RXS04-2"
+					},
+					{
+						"type": "paragraph",
+						"text": "Invendis presents the SILBO RXS04-2, a powerful industrial cellular router designed to support demanding networking and connectivity applications. Powered by the MediaTek MT7988 Quad-Core ARM processor, the RXS04-2 combines Gigabit Ethernet connectivity, high-speed 10G SFP+ interfaces, and dual 4G LTE connectivity in a compact, fanless design."
+					},
+					{
+						"type": "heading",
+						"level": 2,
+						"text": "Key Specifications"
+					},
+					{
+						"type": "bulletList",
+						"items": [
+							"•\tMediaTek MT7988 Processor – Quad-Core ARM processing platform for efficient network operations.",
+							"•\t4 × Gigabit Ethernet Ports – 10/100/1000 Mbps LAN/WAN connectivity for high-speed wired networking.",
+							"•\t2 × 10G SFP+ Ports – High-bandwidth fibre connectivity for demanding network infrastructure.",
+							"•\tDual Active SIM Slots – 2 × Nano SIM interfaces supporting active-active configuration.",
+							"•\t1GB DDR4 RAM & 128MB NAND Flash – Integrated memory and storage.",
+							"•\tUSB Connectivity – 1 × USB 3.0 / USB 2.0 host interface.",
+							"•\tFanless Design – Compact sheet-metal enclosure with no cooling fan."
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-04T09:22:59.612Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
+		"section": null,
+		"changes": [
+			{
+				"section": "description",
+				"field": "description",
+				"before": "Modern industrial networks require seamless communication between multiple devices, systems, and remote locations. The SILBO RXS04-2 addresses these demands with high-speed Ethernet, 10G fibre connectivity, and dual 4G LTE interfaces for versatile network integration.",
+				"after": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications."
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-04T09:22:42.740Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Resources",
+		"section": null,
+		"changes": [
+			{
+				"section": "articles",
+				"field": "items",
+				"action": "changed",
+				"label": "article-1796374919605",
+				"before": {
+					"id": "article-1796374919605",
+					"slug": "powering-industrial-networks-with-high-speed-connectivity",
+					"category": "Technical Article",
+					"title": "Powering Industrial Networks with High-Speed Connectivity ",
+					"description": "Modern industrial networks require seamless communication between multiple devices, systems, and remote locations. The SILBO RXS04-2 addresses these demands with high-speed Ethernet, 10G fibre connectivity, and dual 4G LTE interfaces for versatile network integration.",
+					"date": "04 Dec 2026",
+					"readTime": "3 min read"
+				},
+				"after": {
+					"id": "article-1796374919605",
+					"slug": "powering-industrial-networks-with-high-speed-connectivity",
+					"category": "Technical Article",
+					"title": "Powering Industrial Networks with High-Speed Connectivity ",
+					"description": "Industrial connectivity plays a vital role in enabling seamless communication across modern network infrastructures. As data transmission requirements continue to evolve, reliable networking solutions are essential for maintaining efficient communication, network stability, and uninterrupted connectivity across diverse applications.",
+					"date": "04 Dec 2026",
+					"readTime": "3 min read"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-04T09:19:48.543Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Article: Powering Industrial Networks with High-Speed Connectivity ",
+		"section": null,
+		"changes": [
+			{
+				"section": "title",
+				"field": "title",
+				"before": "",
+				"after": "Powering Industrial Networks with High-Speed Connectivity "
+			},
+			{
+				"section": "description",
+				"field": "description",
+				"before": "",
+				"after": "Modern industrial networks require seamless communication between multiple devices, systems, and remote locations. The SILBO RXS04-2 addresses these demands with high-speed Ethernet, 10G fibre connectivity, and dual 4G LTE interfaces for versatile network integration."
+			},
+			{
+				"section": "category",
+				"field": "category",
+				"before": "",
+				"after": "Technical Article"
+			},
+			{
+				"section": "date",
+				"field": "date",
+				"before": "",
+				"after": "04 Dec 2026"
+			},
+			{
+				"section": "readTime",
+				"field": "readTime",
+				"before": "",
+				"after": "3 min read"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-04T09:13:50.045Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Resources",
+		"section": null,
+		"changes": [
+			{
+				"section": "articles",
+				"field": "items",
+				"action": "changed",
+				"label": "article-1796374919605",
+				"before": {
+					"id": "article-1796374919605",
+					"slug": "powering-industrial-networks-with-high-speed-connectivity",
+					"category": "Technical Article",
+					"title": "Powering Industrial Networks with High-Speed Connectivity ",
+					"description": "The SILBO RXS04-2 delivers high-speed connectivity with 4 Gigabit Ethernet ports, dual 10G SFP+ interfaces, and dual 4G LTE modems. Its compact, fanless design makes it ideal for industrial networking applications.",
+					"date": "04 Dec 2026",
+					"readTime": "3 min read"
+				},
+				"after": {
+					"id": "article-1796374919605",
+					"slug": "powering-industrial-networks-with-high-speed-connectivity",
+					"category": "Technical Article",
+					"title": "Powering Industrial Networks with High-Speed Connectivity ",
+					"description": "Modern industrial networks require seamless communication between multiple devices, systems, and remote locations. The SILBO RXS04-2 addresses these demands with high-speed Ethernet, 10G fibre connectivity, and dual 4G LTE interfaces for versatile network integration.",
+					"date": "04 Dec 2026",
+					"readTime": "3 min read"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-04T09:09:50.936Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Resources",
+		"section": null,
+		"changes": [
+			{
+				"section": "articles",
+				"field": "items",
+				"action": "changed",
+				"label": "article-1796374919605",
+				"before": {
+					"id": "article-1796374919605",
+					"slug": "powering-industrial-networks-with-high-speed-connectivity",
+					"category": "Technical Article",
+					"title": "Powering Industrial Networks with High-Speed Connectivity ",
+					"description": "The SILBO RXS04-2 is a high-performance industrial cellular router powered by the MediaTek MT7988 Quad-Core ARM processor, featuring 4 Gigabit Ethernet ports, 2 × 10G SFP+ ports, and dual 4G LTE modems. Its fanless design, dual active SIM connectivity, and OpenWRT Linux platform make it a versatile solution for high-speed industrial and enterprise networking applications.",
+					"date": "04 Dec 2026",
+					"readTime": "3 min read"
+				},
+				"after": {
+					"id": "article-1796374919605",
+					"slug": "powering-industrial-networks-with-high-speed-connectivity",
+					"category": "Technical Article",
+					"title": "Powering Industrial Networks with High-Speed Connectivity ",
+					"description": "The SILBO RXS04-2 delivers high-speed connectivity with 4 Gigabit Ethernet ports, dual 10G SFP+ interfaces, and dual 4G LTE modems. Its compact, fanless design makes it ideal for industrial networking applications.",
+					"date": "04 Dec 2026",
+					"readTime": "3 min read"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-04T09:09:13.683Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Resources",
+		"section": null,
+		"changes": [
+			{
+				"section": "articles",
+				"field": "items",
+				"action": "changed",
+				"label": "article-1796374919605",
+				"before": {
+					"id": "article-1796374919605",
+					"slug": "powering-industrial-networks-with-high-speed-connectivity",
+					"category": "Technical Article",
+					"title": "Powering Industrial Networks with High-Speed Connectivity ",
+					"description": "As industrial networks become increasingly connected, reliable and high-speed communication is essential for modern industrial operations. From remote infrastructure monitoring to industrial IoT deployments, businesses need networking solutions that provide dependable connectivity, high data throughput, and flexible network integration.",
+					"date": "04 Dec 2026",
+					"readTime": "3 min read"
+				},
+				"after": {
+					"id": "article-1796374919605",
+					"slug": "powering-industrial-networks-with-high-speed-connectivity",
+					"category": "Technical Article",
+					"title": "Powering Industrial Networks with High-Speed Connectivity ",
+					"description": "The SILBO RXS04-2 is a high-performance industrial cellular router powered by the MediaTek MT7988 Quad-Core ARM processor, featuring 4 Gigabit Ethernet ports, 2 × 10G SFP+ ports, and dual 4G LTE modems. Its fanless design, dual active SIM connectivity, and OpenWRT Linux platform make it a versatile solution for high-speed industrial and enterprise networking applications.",
+					"date": "04 Dec 2026",
+					"readTime": "3 min read"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-04T09:02:34.602Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Resources",
+		"section": null,
+		"changes": [
+			{
+				"section": "articles",
+				"field": "items",
+				"action": "added",
+				"label": "article-1796374919605",
+				"after": {
+					"id": "article-1796374919605",
+					"slug": "powering-industrial-networks-with-high-speed-connectivity",
+					"category": "Technical Article",
+					"title": "Powering Industrial Networks with High-Speed Connectivity ",
+					"description": "As industrial networks become increasingly connected, reliable and high-speed communication is essential for modern industrial operations. From remote infrastructure monitoring to industrial IoT deployments, businesses need networking solutions that provide dependable connectivity, high data throughput, and flexible network integration.",
+					"date": "04 Dec 2026",
+					"readTime": "3 min read"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-02T10:24:04.646Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "XI 244-2M",
+		"changes": [
+			{
+				"section": "XI 244-2M",
+				"field": "images",
+				"action": "changed",
+				"label": "#0",
+				"before": "/images/product-selector/xi244-2m/24 port switch1.webp",
+				"after": "/images/product-selector/xi244-2m/New 24 port switch.webp"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-02T09:01:22.001Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "XI 244-2M",
+		"changes": [
+			{
+				"section": "XI 244-2M",
+				"field": "images",
+				"action": "removed",
+				"label": "#1",
+				"before": "/images/product-selector/xi244-2m/24 port switch1.webp"
+			},
+			{
+				"section": "XI 244-2M",
+				"field": "images",
+				"action": "changed",
+				"label": "#0",
+				"before": "/images/product-selector/xi244-2m/xi244-2m.webp",
+				"after": "/images/product-selector/xi244-2m/24 port switch1.webp"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-02T08:59:57.571Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "XI 244-2M",
+		"changes": [
+			{
+				"section": "XI 244-2M",
+				"field": "images",
+				"action": "added",
+				"label": "#1",
+				"after": "/images/product-selector/xi244-2m/24 port switch1.webp"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-02T06:38:01.681Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "PC3XX",
+		"changes": [
+			{
+				"section": "PC3XX",
+				"field": "cat",
+				"before": "Switch",
+				"after": "Other"
+			},
+			{
+				"section": "PC3XX",
+				"field": "desc",
+				"before": "An ultra-compact serial-to-IP gateway on MT7628 with RS485, optional Wi-Fi 4, and a single Fast Ethernet port for bridging field devices to IP networks in DIN-rail enclosures.",
+				"after": "An ultra-compact serial-to-IP Media converter on MT7628 with RS485, optional Wi-Fi 4, and a single Fast Ethernet port for bridging field devices to IP networks in DIN-rail enclosures."
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-02T06:20:49.119Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RDB40",
+		"changes": [
+			{
+				"section": "RDB40",
+				"field": "cat",
+				"before": "Gateway",
+				"after": "Router"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-02T05:45:47.695Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RUC 65",
+		"changes": [
+			{
+				"section": "RUC 65",
+				"field": "cat",
+				"before": "Gateway",
+				"after": "Router"
+			},
+			{
+				"section": "RUC 65",
+				"field": "desc",
+				"before": "An enterprise-grade fanless 5G gateway on MediaTek MT7981 with AX3000 Wi-Fi 6, dual-SIM, PoE IN, multi-WAN failover, and robust VPN tunneling. Delivers up to 2.2 Gbps Sub-6 cellular speeds for smart buildings, events, and mission-critical routing.",
+				"after": "An enterprise-grade fanless 5G Router on MediaTek MT7981 with AX3000 Wi-Fi 6, dual-SIM, PoE IN, multi-WAN failover, and robust VPN tunneling. Delivers up to 2.2 Gbps Sub-6 cellular speeds for smart buildings, events, and mission-critical routing."
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-01T09:25:00.479Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Careers",
+		"section": null,
+		"changes": [
+			{
+				"section": "openings",
+				"field": "jobs",
+				"action": "changed",
+				"label": "#0",
+				"before": {
+					"title": "Sales Manager / Key Account Manager",
+					"department": "Sales",
+					"location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
+					"type": "Full-time",
+					"link": "/contact"
+				},
+				"after": {
+					"title": "Sales Manager / Key Account Manager",
+					"department": "Sales",
+					"location": "Mumbai / Pune / Ahmedabad / Delhi NCR / Bangalore",
+					"type": "Full-time",
+					"link": "/contact"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-01T09:14:22.148Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Site Settings",
+		"section": null,
+		"changes": [
+			{
+				"section": "contactFormEmail",
+				"field": "contactFormEmail",
+				"before": "sales@invendis.com",
+				"after": "sales@invendis.com, ananth.r@invendis.com"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-01T09:09:29.858Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Site Settings",
+		"section": null,
+		"changes": [
+			{
+				"section": "hrEmail",
+				"field": "hrEmail",
+				"before": "ananth.r@invendis.com",
+				"after": "hr-communication@invendis.com"
+			},
+			{
+				"section": "contactFormEmail",
+				"field": "contactFormEmail",
+				"before": "ananth.r@invendis.com",
+				"after": "sales@invendis.com"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-01T07:56:02.510Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Site Settings",
+		"section": null,
+		"changes": [
+			{
+				"section": "hrEmail",
+				"field": "hrEmail",
+				"before": "hr-communication@invendis.com",
+				"after": "ananth.r@invendis.com"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-12-01T07:01:37.184Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Site Settings",
+		"section": null,
+		"changes": [
+			{
+				"section": "contactFormEmail",
+				"field": "contactFormEmail",
+				"after": "ananth.r@invendis.com"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-11-30T16:29:05.744Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Site Settings",
+		"section": null,
+		"changes": [
+			{
+				"section": "hrEmail",
+				"field": "hrEmail",
+				"after": "hr-communication@invendis.com"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-11-30T12:28:20.160Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Careers",
+		"section": null,
+		"changes": [
+			{
+				"section": "openings",
+				"field": "jobs",
+				"action": "changed",
+				"label": "#0",
+				"before": {
+					"title": "Sales Manager / Key Account Manager",
+					"department": "Sales",
+					"location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
+					"type": "Full-time",
+					"link": ""
+				},
+				"after": {
+					"title": "Sales Manager / Key Account Manager",
+					"department": "Sales",
+					"location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
+					"type": "Full-time",
+					"link": "/contact"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-11-30T12:28:02.105Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Careers",
+		"section": null,
+		"changes": [
+			{
+				"section": "openings",
+				"field": "jobs",
+				"action": "changed",
+				"label": "#0",
+				"before": {
+					"title": "Sales Manager / Key Account Manager",
+					"department": "Sales",
+					"location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
+					"type": "Full-time",
+					"link": " hr-communication@invendis.com"
+				},
+				"after": {
+					"title": "Sales Manager / Key Account Manager",
+					"department": "Sales",
+					"location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
+					"type": "Full-time",
+					"link": ""
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-11-30T12:20:37.189Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Careers",
+		"section": null,
+		"changes": [
+			{
+				"section": "openings",
+				"field": "jobs",
+				"action": "added",
+				"label": "#0",
+				"after": {
+					"title": "Sales Manager / Key Account Manager",
+					"department": "Sales",
+					"location": "Mumbai / Pune / Ahmedabad | Delhi NCR | Bangalore",
+					"type": "Full-time",
+					"link": " hr-communication@invendis.com"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-11-24T11:06:27.944Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Gallery",
+		"section": null,
+		"changes": [
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "changed",
+				"label": "item-1795495911724",
+				"before": {
+					"id": "item-1795495911724",
+					"category": "Expos & Trade Shows",
+					"title": "Bangalore Tech Summit",
+					"description": "Embedded World event at Bangalore Tech Summit Nov 17-19",
+					"image": ""
+				},
+				"after": {
+					"id": "item-1795495911724",
+					"category": "Expos & Trade Shows",
+					"title": "Embedded World India 2026",
+					"description": "Invendis participated in the Embedded World exhibition at Bengaluru Tech Summit 2026, held from 17–19 November 2026 in Bengaluru, Karnataka. The event brought together innovators and industry leaders in embedded technologies, electronics, and digital solutions, providing an opportunity to showcase Invendis' edge computing, embedded systems, and intelligent IoT solutions for emerging industrial and connectivity applications.",
+					"image": "/images/gallery/gallery/EmbeddedWorld-2026.webp"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-11-24T04:53:07.631Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Gallery",
+		"section": null,
+		"changes": [
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "added",
+				"label": "item-1795495911724",
+				"after": {
+					"id": "item-1795495911724",
+					"category": "Expos & Trade Shows",
+					"title": "Bangalore Tech Summit",
+					"description": "Embedded World event at Bangalore Tech Summit Nov 17-19",
+					"image": ""
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-23T08:05:51.196Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Site Settings",
+		"section": null,
+		"changes": [
+			{
+				"section": "contact",
+				"field": "websiteAlt",
+				"before": "www.silbonetworks.com",
+				"after": ""
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-23T07:07:35.300Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Products",
+		"section": null,
+		"changes": [
+			{
+				"section": "designPartners",
+				"field": "partners",
+				"action": "changed",
+				"label": "#0",
+				"before": {
+					"name": "Intel",
+					"logo": []
+				},
+				"after": {
+					"name": "Intel",
+					"logo": ["/images/products/design-partners/intel.webp"]
+				}
+			},
+			{
+				"section": "designPartners",
+				"field": "partners",
+				"action": "changed",
+				"label": "#1",
+				"before": {
+					"name": "MediaTek",
+					"logo": []
+				},
+				"after": {
+					"name": "MediaTek",
+					"logo": ["/images/products/design-partners/mediatek.webp"]
+				}
+			},
+			{
+				"section": "designPartners",
+				"field": "partners",
+				"action": "changed",
+				"label": "#2",
+				"before": {
+					"name": "Qualcomm",
+					"logo": []
+				},
+				"after": {
+					"name": "Qualcomm",
+					"logo": ["/images/products/design-partners/qualcomm.webp"]
+				}
+			},
+			{
+				"section": "designPartners",
+				"field": "partners",
+				"action": "changed",
+				"label": "#3",
+				"before": {
+					"name": "Realtek",
+					"logo": []
+				},
+				"after": {
+					"name": "Realtek",
+					"logo": ["/images/products/design-partners/realtek.webp"]
+				}
+			},
+			{
+				"section": "designPartners",
+				"field": "partners",
+				"action": "changed",
+				"label": "#4",
+				"before": {
+					"name": "Renesas",
+					"logo": []
+				},
+				"after": {
+					"name": "Renesas",
+					"logo": ["/images/products/design-partners/renesas.webp"]
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-19T09:02:52.036Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "INV-CEA-XX",
+		"changes": [
+			{
+				"section": "INV-CEA-XX",
+				"field": "storage",
+				"before": "Up to 512 GB SSD and 64 GB eMMC",
+				"after": "512 GB  M.2 SATA SSD"
+			},
+			{
+				"section": "INV-CEA-XX",
+				"field": "cell",
+				"before": "Dual M.2 Modem 5G/4G/3G",
+				"after": "Dual M.2 Modem 5G/4G"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-19T09:00:31.545Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "INV-CE-XX",
+		"changes": [
+			{
+				"section": "INV-CE-XX",
+				"field": "storage",
+				"before": "Up to 512 GB SSD and up to 64 GB eMMC",
+				"after": "64 GB (optional)"
+			},
+			{
+				"section": "INV-CE-XX",
+				"field": "cell",
+				"before": "4G/5G",
+				"after": "M.2 4G/5G"
+			},
+			{
+				"section": "INV-CE-XX",
+				"field": "wifi",
+				"before": "WiFi6",
+				"after": "WiFi6  (optional DBDC support) "
+			},
+			{
+				"section": "INV-CE-XX",
+				"field": "additional_specs",
+				"action": "changed",
+				"label": "#0",
+				"before": {
+					"k": "Ethernet Ports",
+					"v": "Gigabit Ethernet (RTL8111H) / 2.5 GbE"
+				},
+				"after": {
+					"k": "Ethernet Ports",
+					"v": "Gigabit Ethernet (RTL8111H)"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-19T08:56:22.148Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "INV-CD-XX",
+		"changes": [
+			{
+				"section": "INV-CD-XX",
+				"field": "ram",
+				"before": "Up to 32 GB DDR4 or 64 GB SODIMM DDR5",
+				"after": "Up to 32 GB DDR4 or 64 GB  DDR 5 SODIMM"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-19T08:55:55.488Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "INV-CD-XX",
+		"changes": [
+			{
+				"section": "INV-CD-XX",
+				"field": "additional_specs",
+				"action": "changed",
+				"label": "#4",
+				"before": {
+					"k": "PCIe",
+					"v": "2 (for AI Accelerator / NVMe)"
+				},
+				"after": {
+					"k": "PCIe",
+					"v": "m.2 Key M for AI Accelerator or NVME"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-19T08:47:08.210Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "ROXX",
+		"changes": [
+			{
+				"section": "ROXX",
+				"field": "part_datasheets",
+				"before": {
+					"RO65": "/assets/datasheets/products/roxx/ro65_Datasheet.pdf",
+					"RO65-2": "/assets/datasheets/products/roxx/ro65-2_Datasheet.pdf",
+					"RO65-1": "/assets/datasheets/products/roxx/ro65-1_Datasheet.pdf",
+					"RO64-2": "/assets/datasheets/products/roxx/ro64-2_Datasheet.pdf",
+					"RO64-1": "/assets/datasheets/products/roxx/ro64-1_Datasheet.pdf"
+				},
+				"after": {
+					"RO65-2": "/assets/datasheets/products/roxx/ro65-2_Datasheet.pdf",
+					"RO65-1": "/assets/datasheets/products/roxx/ro65-1_Datasheet.pdf",
+					"RO64-2": "/assets/datasheets/products/roxx/ro64-2_Datasheet.pdf",
+					"RO64-1": "/assets/datasheets/products/roxx/ro64-1_Datasheet.pdf",
+					"RO60": "/assets/datasheets/products/roxx/ro65_Datasheet.pdf"
+				}
+			},
+			{
+				"section": "ROXX",
+				"field": "variants",
+				"before": {
+					"headers": ["Cellular", "Wi-Fi", "4G/5G", "No. of Modems", "Part Number"],
+					"rows": [
+						["✓", "Wi-Fi 6", "5G", "Dual", "RO65-2"],
+						["✓", "Wi-Fi 6", "5G", "Single", "RO65-1"],
+						["—", "Wi-Fi 6", "5G", "—", "RO65"],
+						["✓", "Wi-Fi 6", "4G", "Dual", "RO64-2"],
+						["✓", "Wi-Fi 6", "4G", "Single", "RO64-1"]
+					]
+				},
+				"after": {
+					"headers": ["Cellular", "Wi-Fi", "4G/5G", "No. of Modems", "Part Number"],
+					"rows": [
+						["✓", "Wi-Fi 6", "5G", "Dual", "RO65-2"],
+						["✓", "Wi-Fi 6", "5G", "Single", "RO65-1"],
+						["—", "Wi-Fi 6", "—", "—", "RO60"],
+						["✓", "Wi-Fi 6", "4G", "Dual", "RO64-2"],
+						["✓", "Wi-Fi 6", "4G", "Single", "RO64-1"]
+					]
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-09T04:46:07.853Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Gallery",
+		"section": null,
+		"changes": [
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "changed",
+				"label": "item-1791453738571",
+				"before": {
+					"id": "item-1791453738571",
+					"category": "Expos & Trade Shows",
+					"title": "India Mobile Congress 2026",
+					"description": "Invendis participated in the India Mobile Congress 2026 from 7-10 October 2026, held at Yashobhoomi Convention Center, Dwarka, New Delhi. It was also the shuttle sponsor for the event ",
+					"image": "/images/gallery/items/India Mobile Congress, Yashobhoomi, Dwarka, New Delhi"
+				},
+				"after": {
+					"id": "item-1791453738571",
+					"category": "Expos & Trade Shows",
+					"title": "India Mobile Congress 2026",
+					"description": "Invendis participated in India Mobile Congress (IMC) 2026, held from 7–10 October 2026 at the Yashobhoomi Convention Centre, Dwarka, New Delhi. The event highlighted advancements in telecommunications and digital infrastructure, providing an opportunity to present our technology solutions designed to support next-generation connectivity, intelligent networks, and IoT applications.",
+					"image": "/images/gallery/gallery/IMC_Delhi_2026.webp"
+				}
+			},
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "changed",
+				"label": "connected-britain-2026",
+				"before": {
+					"id": "connected-britain-2026",
+					"category": "Expos & Trade Shows",
+					"title": "Connected Britain 2026",
+					"description": "Invendis attended the recent Connected Britain Event 2026 from 9–10th September 2026 and was honoured to showcase Intel based Edge Compute devices and explain about the product portfolio.",
+					"image": "/images/gallery/gallery/connected-britain-2026.webp"
+				},
+				"after": {
+					"id": "connected-britain-2026",
+					"category": "Expos & Trade Shows",
+					"title": "Connected Britain 2026",
+					"description": "Invendis participated in Connected Britain 2026, held from 9–10 September 2026. We showcased our Intel-based Edge Computing devices and presented our comprehensive product portfolio, demonstrating how our solutions enable reliable connectivity, efficient data processing, and intelligent edge deployments across diverse industries.",
+					"image": "/images/gallery/gallery/connected-britain-2026.webp"
+				}
+			},
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "changed",
+				"label": "intel-isb-connect-2026",
+				"before": {
+					"id": "intel-isb-connect-2026",
+					"category": "Events",
+					"title": "Intel ISB Connect 2026",
+					"description": "Showcase of the latest Intel Edge Devices at the Taj Hotel, Bengaluru, on 13th August 2026.",
+					"image": "/images/gallery/gallery/intel-isb-connect-2026.webp"
+				},
+				"after": {
+					"id": "intel-isb-connect-2026",
+					"category": "Events",
+					"title": "Intel ISB Connect 2026",
+					"description": "Invendis showcased its latest Intel-based Edge Computing devices at the Taj Hotel, Bengaluru, on 13 August 2026. The showcase focused on the capabilities, performance, and versatility of our edge computing solutions, demonstrating their potential for industrial automation, AI-driven applications, and real-time data processing.",
+					"image": "/images/gallery/gallery/intel-isb-connect-2026.webp"
+				}
+			},
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "changed",
+				"label": "automation-expo-2026",
+				"before": {
+					"id": "automation-expo-2026",
+					"category": "Expos & Trade Shows",
+					"title": "Automation Expo 2026",
+					"description": "Invendis participated in the Industrial Automation Expo 2026, one of India's largest events for automation related technology from 22nd–25th July 2026.",
+					"image": "/images/gallery/gallery/automation-expo-2026.webp"
+				},
+				"after": {
+					"id": "automation-expo-2026",
+					"category": "Expos & Trade Shows",
+					"title": "Automation Expo 2026",
+					"description": "Invendis participated in Industrial Automation Expo 2026, held from 22–25 July 2026, one of India's major exhibitions dedicated to industrial automation technologies. Our participation highlighted the role of intelligent monitoring, industrial IoT, and connected systems in improving operational efficiency, enabling remote asset management, and advancing industrial digitalization.",
+					"image": "/images/gallery/gallery/automation-expo-2026.webp"
+				}
+			},
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "changed",
+				"label": "elasia-2026",
+				"before": {
+					"id": "elasia-2026",
+					"category": "Expos & Trade Shows",
+					"title": "ElAsia 2026",
+					"description": "Invendis participated in ElAsia from May 14–17, 2026.",
+					"image": "/images/gallery/gallery/elasia-2026.webp"
+				},
+				"after": {
+					"id": "elasia-2026",
+					"category": "Expos & Trade Shows",
+					"title": "ElAsia 2026",
+					"description": "Invendis participated in ElAsia 2026, held from 14–17 May 2026. The exhibition brought together innovations in electrical engineering, power systems, and industrial technologies. Our participation highlighted our solutions for smart energy management, remote monitoring, and industrial connectivity, emphasizing their role in enabling efficient, reliable, and intelligent infrastructure.",
+					"image": "/images/gallery/gallery/elasia-2026.webp"
+				}
+			},
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "changed",
+				"label": "embedded-world-2026",
+				"before": {
+					"id": "embedded-world-2026",
+					"category": "Expos & Trade Shows",
+					"title": "Embedded World Germany 2026",
+					"description": "Took part in Embedded World Germany, the only trade show dedicated to the latest embedded technology, from 10–12 March 2026.",
+					"image": "/images/gallery/gallery/embedded-world-germany-2026.webp"
+				},
+				"after": {
+					"id": "embedded-world-2026",
+					"category": "Expos & Trade Shows",
+					"title": "Embedded World Germany 2026",
+					"description": "Invendis participated in Embedded World 2026, held from 10–12 March 2026 in Nuremberg, Germany. As a leading international exhibition dedicated to embedded systems and technologies, the event provided a platform to showcase our advanced embedded computing solutions, highlighting their capabilities in edge computing, industrial IoT, and intelligent automation applications.",
+					"image": "/images/gallery/gallery/embedded-world-germany-2026.webp"
+				}
+			},
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "changed",
+				"label": "intel-alderlake-award",
+				"before": {
+					"id": "intel-alderlake-award",
+					"category": "Awards",
+					"title": "Intel Alderlake Award",
+					"description": "Invendis received an award for designing the Alderlake Power-On Board in a record 3 days under the Make in India initiative, in March 2026.",
+					"image": "/images/gallery/gallery/intel-alderlake-award.webp"
+				},
+				"after": {
+					"id": "intel-alderlake-award",
+					"category": "Awards",
+					"title": "Intel Alderlake Award",
+					"description": "In March 2026, Invendis received an award for successfully designing an Intel Alder Lake Power-On Board in a record time of just three days under the Make in India initiative. This achievement reflects our engineering expertise, rapid prototyping capabilities, and commitment to indigenous technology development, reinforcing our focus on innovation and excellence in embedded hardware design.",
+					"image": "/images/gallery/gallery/intel-alderlake-award.webp"
+				}
+			},
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "changed",
+				"label": "coins-partner-awards-2025",
+				"before": {
+					"id": "coins-partner-awards-2025",
+					"category": "Awards",
+					"title": "Coins Partner Awards 2025",
+					"description": "Invendis received the business excellence award at the Coins IT Partner Summit 5.0, held from 15–17 December 2025 in Goa.",
+					"image": "/images/gallery/gallery/coins-partner-awards-2026.webp"
+				},
+				"after": {
+					"id": "coins-partner-awards-2025",
+					"category": "Awards",
+					"title": "Coins Partner Awards 2025",
+					"description": "Invendis was honoured with the Business Excellence Award at the Coins IT Partner Summit 5.0, held from 15–17 December 2025 in Goa. This recognition marks a significant milestone for Invendis, reflecting our commitment to delivering innovative technology solutions, maintaining strong business partnerships, and consistently driving excellence in the IT and technology industry.",
+					"image": "/images/gallery/gallery/coins-partner-awards-2026.webp"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-08T10:43:32.152Z",
+		"userEmail": "ananya.chengta@invendis.com",
+		"page": "Gallery",
+		"section": null,
+		"changes": [
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "changed",
+				"label": "item-1791453738571",
+				"before": {
+					"id": "item-1791453738571",
+					"category": "Expos & Trade Shows",
+					"title": "India Mobile Congress 2026",
+					"description": "Invendis participated in the India Mobile Congress 2026 from 7-10 October 2026, held in Yashobhoomi Convention Center, Dwarka, New Delhi. It was also the shuttle sponsor for the event ",
+					"image": "/images/gallery/items/India Mobile Congress, Yashobhoomi, Dwarka, New Delhi"
+				},
+				"after": {
+					"id": "item-1791453738571",
+					"category": "Expos & Trade Shows",
+					"title": "India Mobile Congress 2026",
+					"description": "Invendis participated in the India Mobile Congress 2026 from 7-10 October 2026, held at Yashobhoomi Convention Center, Dwarka, New Delhi. It was also the shuttle sponsor for the event ",
+					"image": "/images/gallery/items/India Mobile Congress, Yashobhoomi, Dwarka, New Delhi"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-08T10:05:50.348Z",
+		"userEmail": "ananya.chengta@invendis.com",
+		"page": "Gallery",
+		"section": null,
+		"changes": [
+			{
+				"section": "photoGallery",
+				"field": "items",
+				"action": "added",
+				"label": "item-1791453738571",
+				"after": {
+					"id": "item-1791453738571",
+					"category": "Expos & Trade Shows",
+					"title": "India Mobile Congress 2026",
+					"description": "Invendis participated in the India Mobile Congress 2026 from 7-10 October 2026, held in Yashobhoomi Convention Center, Dwarka, New Delhi. It was also the shuttle sponsor for the event ",
+					"image": "/images/gallery/items/India Mobile Congress, Yashobhoomi, Dwarka, New Delhi"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-06T12:58:01.494Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Site Settings",
+		"section": null,
+		"changes": [
+			{
+				"section": "whatsapp",
+				"field": "whatsapp",
+				"before": "+916351509463",
+				"after": "+91 6361509463"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-06T11:53:49.781Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "XC80-1",
+		"changes": [
+			{
+				"section": "XC80-1",
+				"field": "images",
+				"action": "changed",
+				"label": "#0",
+				"before": "/images/product-selector/xc80/xc80.webp",
+				"after": "/images/product-selector/xc80/xc-80-1.webp"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-05T11:10:56.576Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Case Studies",
+		"section": null,
+		"changes": [
+			{
+				"section": "hero",
+				"field": "subtitle",
+				"before": "Real-world deployments, measurable outcomes, and technical insights from 18+ years of IIoT innovation across 26 countries.",
+				"after": "Real-world deployments, measurable outcomes, and technical insights from 18+ years of IIoT innovation across 32+ countries."
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-05T11:10:45.940Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Case Studies",
+		"section": null,
+		"changes": [
+			{
+				"section": "hero",
+				"field": "subtitle",
+				"before": "Real-world deployments, measurable outcomes, and technical insights from 17+ years of IIoT innovation across 26 countries.",
+				"after": "Real-world deployments, measurable outcomes, and technical insights from 18+ years of IIoT innovation across 26 countries."
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-05T07:13:21.717Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Company",
+		"section": null,
+		"changes": [
+			{
+				"section": "leadership",
+				"field": "subtitle",
+				"before": "The people behind Invendis's 17+ years of IIoT innovation — engineers, strategists, and operators committed to delivering world-class solutions.",
+				"after": "The people behind Invendis's 18+ years of IIoT innovation — engineers, strategists, and operators committed to delivering world-class solutions."
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-05T06:35:16.459Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Contact",
+		"section": null,
+		"changes": [
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#26",
+				"after": "VNM"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#27",
+				"after": "AFG"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#28",
+				"after": "GIN"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#29",
+				"after": "RWA"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#30",
+				"after": "SDN"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#31",
+				"after": "ZMB"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-05T06:31:41.682Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Company",
+		"section": null,
+		"changes": [
+			{
+				"section": "journey",
+				"field": "title",
+				"before": "17+ Years of IIoT Innovation",
+				"after": "18+ Years of IIoT Innovation"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-05T06:22:26.812Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Sectors",
+		"section": null,
+		"changes": [
+			{
+				"section": "verticals",
+				"field": "items",
+				"action": "changed",
+				"label": "#4",
+				"before": {
+					"key": "esg",
+					"image": ["/images/sectors/esg/card/card1.webp", "/images/sectors/esg/card/card2.webp"],
+					"name": "ESG & Sustainability for Solar Applications",
+					"description": "ESG reporting and sustainability analytics built directly on real-time energy data. Track carbon footprint, renewable energy credits, and compliance metrics automatically — no manual data entry.",
+					"tags": ["Carbon Tracking", "ESG Reporting", "Renewable Credits", "Sustainability Analytics", "Compliance"],
+					"clients": ["Solar operators", "Tower companies", "ESG-focused enterprises"]
+				},
+				"after": {
+					"key": "esg",
+					"image": ["/images/sectors/esg/card/card2.webp", "/images/sectors/esg/card/esgcard1.webp"],
+					"name": "ESG & Sustainability for Solar Applications",
+					"description": "ESG reporting and sustainability analytics built directly on real-time energy data. Track carbon footprint, renewable energy credits, and compliance metrics automatically — no manual data entry.",
+					"tags": ["Carbon Tracking", "ESG Reporting", "Renewable Credits", "Sustainability Analytics", "Compliance"],
+					"clients": ["Solar operators", "Tower companies", "ESG-focused enterprises"]
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-05T05:22:06.376Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Sectors",
+		"section": null,
+		"changes": [
+			{
+				"section": "verticals",
+				"field": "items",
+				"action": "changed",
+				"label": "#3",
+				"before": {
+					"key": "energy",
+					"image": [
+						"/images/sectors/energy/card/card2.webp",
+						"/images/sectors/energy/card/energycard1.webp",
+						"/images/sectors/energy/card/energycard2.webp"
+					],
+					"name": "Smart Energy & Utilities",
+					"description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
+					"tags": ["Smart Metering", "Utility Billing", "Consumption Analytics", "AMI / AMR", "Grid Monitoring"],
+					"clients": ["MicroScan", "Savanna Fibre", "Municipal utilities"]
+				},
+				"after": {
+					"key": "energy",
+					"image": ["/images/sectors/energy/card/energycard1.webp", "/images/sectors/energy/card/energycard2.webp"],
+					"name": "Smart Energy & Utilities",
+					"description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
+					"tags": ["Smart Metering", "Utility Billing", "Consumption Analytics", "AMI / AMR", "Grid Monitoring"],
+					"clients": ["MicroScan", "Savanna Fibre", "Municipal utilities"]
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-05T05:21:55.382Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Sectors",
+		"section": null,
+		"changes": [
+			{
+				"section": "verticals",
+				"field": "items",
+				"action": "changed",
+				"label": "#3",
+				"before": {
+					"key": "energy",
+					"image": [
+						"/images/sectors/energy/card/card1.webp",
+						"/images/sectors/energy/card/card2.webp",
+						"/images/sectors/energy/card/energycard1.webp"
+					],
+					"name": "Smart Energy & Utilities",
+					"description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
+					"tags": ["Smart Metering", "Utility Billing", "Consumption Analytics", "AMI / AMR", "Grid Monitoring"],
+					"clients": ["MicroScan", "Savanna Fibre", "Municipal utilities"]
+				},
+				"after": {
+					"key": "energy",
+					"image": [
+						"/images/sectors/energy/card/card2.webp",
+						"/images/sectors/energy/card/energycard1.webp",
+						"/images/sectors/energy/card/energycard2.webp"
+					],
+					"name": "Smart Energy & Utilities",
+					"description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
+					"tags": ["Smart Metering", "Utility Billing", "Consumption Analytics", "AMI / AMR", "Grid Monitoring"],
+					"clients": ["MicroScan", "Savanna Fibre", "Municipal utilities"]
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-05T05:21:17.033Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Sectors",
+		"section": null,
+		"changes": [
+			{
+				"section": "verticals",
+				"field": "items",
+				"action": "changed",
+				"label": "#3",
+				"before": {
+					"key": "energy",
+					"image": ["/images/sectors/energy/card/card1.webp", "/images/sectors/energy/card/card2.webp"],
+					"name": "Smart Energy & Utilities",
+					"description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
+					"tags": ["Smart Metering", "Utility Billing", "Consumption Analytics", "AMI / AMR", "Grid Monitoring"],
+					"clients": ["MicroScan", "Savanna Fibre", "Municipal utilities"]
+				},
+				"after": {
+					"key": "energy",
+					"image": [
+						"/images/sectors/energy/card/card1.webp",
+						"/images/sectors/energy/card/card2.webp",
+						"/images/sectors/energy/card/energycard1.webp"
+					],
+					"name": "Smart Energy & Utilities",
+					"description": "Tariff-grade smart meters and IoT-enabled utility management. Automated billing, consumption analytics, and regulatory compliance for utilities, municipalities, and industrial consumers.",
+					"tags": ["Smart Metering", "Utility Billing", "Consumption Analytics", "AMI / AMR", "Grid Monitoring"],
+					"clients": ["MicroScan", "Savanna Fibre", "Municipal utilities"]
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-04T11:28:57.191Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Company",
+		"section": null,
+		"changes": [
+			{
+				"section": "leadership",
+				"field": "members",
+				"action": "changed",
+				"label": "#4",
+				"before": {
+					"name": "Ravishankar S",
+					"role": "Assistant Vice President",
+					"initials": "RS",
+					"color": "#0891b2",
+					"linkedin": "https://www.linkedin.com/in/ravi-shankar-31441431/",
+					"image": ""
+				},
+				"after": {
+					"name": "Ravi Shankar S",
+					"role": "Assistant Vice President",
+					"initials": "RS",
+					"color": "#0891b2",
+					"linkedin": "https://www.linkedin.com/in/ravi-shankar-31441431/",
+					"image": ""
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-04T10:18:25.608Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Home",
+		"section": null,
+		"changes": [
+			{
+				"section": "cta",
+				"field": "secondaryBtn",
+				"before": {
+					"label": "See All Products",
+					"href": "/products"
+				},
+				"after": {
+					"label": "See All Products",
+					"href": "/products/product-selector"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-01T10:40:37.773Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Home",
+		"section": null,
+		"changes": [
+			{
+				"section": "hero",
+				"field": "cta",
+				"before": {
+					"label": "Browse products →",
+					"href": "/products/product-selector"
+				},
+				"after": {
+					"label": "Browse Products →",
+					"href": "/products/product-selector"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-01T10:38:06.344Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "SILBO",
+		"section": null,
+		"changes": [
+			{
+				"section": "hero",
+				"field": "primaryBtn",
+				"before": {
+					"label": "Browse All Products →",
+					"href": "/products"
+				},
+				"after": {
+					"label": "Browse All Products →",
+					"href": "/products/product-selector"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-01T10:37:38.009Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Home",
+		"section": null,
+		"changes": [
+			{
+				"section": "hero",
+				"field": "cta",
+				"before": {
+					"label": "Browse products →",
+					"href": "/products"
+				},
+				"after": {
+					"label": "Browse products →",
+					"href": "/products/product-selector"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-01T10:35:18.142Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Home",
+		"section": null,
+		"changes": [
+			{
+				"section": "topBar",
+				"field": "cta",
+				"before": {
+					"label": "Browse Products →",
+					"href": "/products"
+				},
+				"after": {
+					"label": "Browse Products →",
+					"href": "/products/product-selector"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-01T06:23:57.412Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "Mini UPS",
+		"changes": [
+			{
+				"section": "Mini UPS",
+				"field": "hidden",
+				"before": true,
+				"after": false
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-01T06:21:22.417Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "Mini UPS",
+		"changes": [
+			{
+				"section": "Mini UPS",
+				"field": "hidden",
+				"before": false,
+				"after": true
+			}
+		]
+	},
+	{
+		"timestamp": "2026-10-01T06:18:18.711Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "ID04-B",
+		"changes": [
+			{
+				"section": "ID04-B",
+				"field": "order",
+				"before": 60,
+				"after": 54
+			}
+		]
+	},
+	{
+		"timestamp": "2026-09-27T15:45:42.008Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Company",
+		"section": null,
+		"changes": [
+			{
+				"section": "hero",
+				"field": "stats",
+				"action": "changed",
+				"label": "Team Members",
+				"before": {
+					"value": "250+",
+					"label": "Team Members"
+				},
+				"after": {
+					"value": "160+",
+					"label": "Team Members"
+				}
+			}
+		]
+	},
+	{
+		"timestamp": "2026-09-27T15:44:05.957Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Gallery",
+		"section": null,
+		"changes": [
+			{
+				"section": "hero",
+				"field": "image",
+				"before": "/images/gallery/hero/hero.png",
+				"after": "/images/gallery/hero/hero-gallery.png"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-09-27T15:43:38.229Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Company",
+		"section": null,
+		"changes": [
+			{
+				"section": "hero",
+				"field": "image",
+				"before": "/images/company/hero/hero.png",
+				"after": "/images/company/hero/hero-company.png"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-09-26T17:32:40.198Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Case Studies",
+		"section": null,
+		"changes": [
+			{
+				"section": "hero",
+				"field": "image",
+				"before": "",
+				"after": "/images/case-studies/hero/hero.png"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-09-24T17:52:28.263Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Contact",
+		"section": null,
+		"changes": [
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#20",
+				"after": "TZA"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#21",
+				"after": "KEN"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#22",
+				"after": "MYS"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#23",
+				"after": "QAT"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#24",
+				"after": "OMN"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "added",
+				"label": "#25",
+				"after": "NER"
+			}
+		]
+	},
+	{
+		"timestamp": "2026-09-24T17:46:53.916Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Contact",
+		"section": null,
+		"changes": [
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#20",
+				"before": "SLE"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#21",
+				"before": "GMB"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#22",
+				"before": "BFA"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#23",
+				"before": "MLI"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#24",
+				"before": "NER"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#25",
+				"before": "TCD"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#26",
+				"before": "SOM"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#27",
+				"before": "DJI"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#28",
+				"before": "ERI"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#29",
+				"before": "SAU"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#30",
+				"before": "ARE"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#31",
+				"before": "QAT"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#32",
+				"before": "KWT"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#33",
+				"before": "BHR"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#34",
+				"before": "OMN"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#35",
+				"before": "JOR"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#36",
+				"before": "BGD"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#37",
+				"before": "LKA"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#38",
+				"before": "PAK"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "removed",
+				"label": "#39",
+				"before": "IND"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#0",
+				"before": "NGA",
+				"after": "IND"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#1",
+				"before": "GHA",
+				"after": "USA"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#2",
+				"before": "KEN",
+				"after": "COL"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#3",
+				"before": "ETH",
+				"after": "GHA"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#4",
+				"before": "TZA",
+				"after": "NGA"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#5",
+				"before": "UGA",
+				"after": "ZWE"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#6",
+				"before": "ZAF",
+				"after": "BFA"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#7",
+				"before": "EGY",
+				"after": "CMR"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#8",
+				"before": "MAR",
+				"after": "UGA"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#9",
+				"before": "TUN",
+				"after": "BGD"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#10",
+				"before": "SEN",
+				"after": "MMR"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#11",
+				"before": "CIV",
+				"after": "ZAF"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#12",
+				"before": "CMR",
+				"after": "SSD"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#13",
+				"before": "ZMB",
+				"after": "PHL"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#14",
+				"before": "MOZ",
+				"after": "MWI"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#15",
+				"before": "MWI",
+				"after": "COD"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#16",
+				"before": "SDN",
+				"after": "IDN"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#17",
+				"before": "AGO",
+				"after": "LKA"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#18",
+				"before": "GAB",
+				"after": "SAU"
+			},
+			{
+				"section": "globalPresence",
+				"field": "countriesServed",
+				"action": "changed",
+				"label": "#19",
+				"before": "ZWE",
+				"after": "ARE"
+			}
+		]
+	}
 ]

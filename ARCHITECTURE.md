@@ -98,3 +98,4 @@ structured-form editors in the CMS admin. There is no longer any page
 that falls back to raw JSON editing. PlaceholderEditor.jsx remains in
 the codebase as a safety net for pages added in the future before their
 editor is built, but it is not wired to any active route.
+```

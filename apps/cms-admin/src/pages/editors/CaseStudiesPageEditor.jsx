@@ -1,6 +1,10 @@
 import { useState, useEffect, useLayoutEffect, useRef } from "react";
 import { useAdmin } from "../../context/AdminContext.jsx";
-import { CASE_STUDIES_SECTION_EDITORS, SECTION_LABELS, ALL_SECTION_KEYS } from "../../sections/case-studies/registry.js";
+import {
+	CASE_STUDIES_SECTION_EDITORS,
+	SECTION_LABELS,
+	ALL_SECTION_KEYS,
+} from "../../sections/case-studies/registry.js";
 import { loadPageContent, savePageContent, uploadImage } from "../../utils/savePageContent.js";
 
 const CONTENT_PATH = "pages/caseStudies.json";
@@ -29,7 +33,10 @@ export default function CaseStudiesPageEditor() {
 		loadedTokenRef.current = token;
 		setLoading(true);
 		loadPageContent(CONTENT_PATH, token)
-			.then((data) => { setOriginal(data); setForm(data); })
+			.then((data) => {
+				setOriginal(data);
+				setForm(data);
+			})
 			.catch((err) => toast(err.message, "err"))
 			.finally(() => setLoading(false));
 	}, [token]);
@@ -59,11 +66,28 @@ export default function CaseStudiesPageEditor() {
 			const heroPending = saveForm.hero?._pendingUpload;
 			if (heroPending) {
 				toast("Uploading hero image…", "ok");
-				await uploadImage(`images/case-studies/hero/${heroPending.filename}`, heroPending.base64, { token, message: "CMS: upload case studies hero image" });
-				saveForm = { ...saveForm, hero: { ...saveForm.hero, image: `/images/case-studies/hero/${heroPending.filename}`, _pendingUpload: undefined } };
+				await uploadImage(`images/case-studies/hero/${heroPending.filename}`, heroPending.base64, {
+					token,
+					message: "CMS: upload case studies hero image",
+				});
+				saveForm = {
+					...saveForm,
+					hero: {
+						...saveForm.hero,
+						image: `/images/case-studies/hero/${heroPending.filename}`,
+						_pendingUpload: undefined,
+					},
+				};
 			}
 
-			await savePageContent({ token, contentPath: CONTENT_PATH, before: original, after: saveForm, page: "Case Studies", userEmail });
+			await savePageContent({
+				token,
+				contentPath: CONTENT_PATH,
+				before: original,
+				after: saveForm,
+				page: "Case Studies",
+				userEmail,
+			});
 			setOriginal(saveForm);
 			setForm(saveForm);
 			setDirty(false);
@@ -79,7 +103,19 @@ export default function CaseStudiesPageEditor() {
 
 	return (
 		<div>
-			<div ref={headerRef} style={{ position: "fixed", top: 56, left: 220, right: 0, zIndex: 50, background: "var(--admin-bg)", padding: "16px 40px 0", boxShadow: "0 2px 8px rgba(0,0,0,0.07)" }}>
+			<div
+				ref={headerRef}
+				style={{
+					position: "fixed",
+					top: 56,
+					left: 220,
+					right: 0,
+					zIndex: 50,
+					background: "var(--admin-bg)",
+					padding: "16px 40px 0",
+					boxShadow: "0 2px 8px rgba(0,0,0,0.07)",
+				}}
+			>
 				<div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 12 }}>
 					<h2 style={{ margin: 0 }}>Case Studies</h2>
 					<button className="admin-btn admin-btn--primary" onClick={handleSave} disabled={saving}>
@@ -91,7 +127,19 @@ export default function CaseStudiesPageEditor() {
 						<button
 							key={key}
 							onClick={() => setActiveTab(key)}
-							style={{ padding: "8px 16px", border: "none", background: "none", cursor: "pointer", fontSize: 13.5, fontWeight: activeTab === key ? 700 : 400, color: activeTab === key ? "var(--admin-blue)" : "var(--admin-muted)", borderBottom: activeTab === key ? "2px solid var(--admin-blue)" : "2px solid transparent", marginBottom: -2, transition: "color 0.15s", fontFamily: "inherit" }}
+							style={{
+								padding: "8px 16px",
+								border: "none",
+								background: "none",
+								cursor: "pointer",
+								fontSize: 13.5,
+								fontWeight: activeTab === key ? 700 : 400,
+								color: activeTab === key ? "var(--admin-blue)" : "var(--admin-muted)",
+								borderBottom: activeTab === key ? "2px solid var(--admin-blue)" : "2px solid transparent",
+								marginBottom: -2,
+								transition: "color 0.15s",
+								fontFamily: "inherit",
+							}}
 						>
 							{SECTION_LABELS[key]}
 						</button>
@@ -103,9 +151,7 @@ export default function CaseStudiesPageEditor() {
 				<div style={{ marginBottom: 20, paddingBottom: 16, borderBottom: "1px solid var(--admin-border)" }}>
 					<h3 style={{ margin: 0 }}>{SECTION_LABELS[activeTab]}</h3>
 				</div>
-				{ActiveEditor && (
-					<ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />
-				)}
+				{ActiveEditor && <ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />}
 			</div>
 		</div>
 	);

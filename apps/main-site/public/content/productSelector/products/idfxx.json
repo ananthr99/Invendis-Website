@@ -20,9 +20,7 @@
 	"dims": "110 x 44 x 94 mm (W x H x D)",
 	"weight": "500 gm",
 	"op_temp": "-20 ~ 60°C",
-	"images": [
-		"/images/product-selector/idfxx/idfxx.webp"
-	],
+	"images": ["/images/product-selector/idfxx/idfxx.webp"],
 	"use_cases": [
 		"Telecom Tower Connectivity",
 		"Smart Utility & Street Cabinet Networking",
@@ -40,7 +38,10 @@
 	"hidden": false,
 	"hidden_fields": ["ip", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Gigabit Ethernet" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Gigabit Ethernet"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "Gen", "No. of Modems", "Part Number"],

@@ -20,20 +20,17 @@
 	"dims": "185 x 110 x 30 mm (W x H x D)",
 	"weight": "750 gm (approx.)",
 	"op_temp": "-10 ~ 75°C",
-	"images": [
-		"/images/product-selector/bcpm/bcpm.webp"
-	],
-	"use_cases": [
-		"Branch-Level Energy Monitoring",
-		"Data Centre & Facility Load Profiling",
-		"Energy Cost Allocation"
-	],
+	"images": ["/images/product-selector/bcpm/bcpm.webp"],
+	"use_cases": ["Branch-Level Energy Monitoring", "Data Centre & Facility Load Profiling", "Energy Cost Allocation"],
 	"datasheet": "/assets/datasheets/products/bcpm/BCPM_Datasheet.pdf",
 	"part_datasheets": {},
 	"hidden": false,
 	"hidden_fields": ["cell", "cellular_gen", "wifi", "cpu", "ram", "storage", "ip", "ports", "os", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "RS485 Ports", "v": "1" }
+		{
+			"k": "RS485 Ports",
+			"v": "1"
+		}
 	],
 	"variants": null
 }

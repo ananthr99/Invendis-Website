@@ -20,27 +20,22 @@
 	"dims": "-",
 	"weight": "-",
 	"op_temp": "0 ~ 70°C",
-	"images": [
-		"/images/product-selector/rvw50/rvw50.webp"
-	],
-	"use_cases": [
-		"Transit & Passenger Connectivity",
-		"Mobile Field Operations",
-		"Industrial Fleet Networking"
-	],
+	"images": ["/images/product-selector/rvw50/rvw50.webp"],
+	"use_cases": ["Transit & Passenger Connectivity", "Mobile Field Operations", "Industrial Fleet Networking"],
 	"datasheet": null,
 	"part_datasheets": {
-        "RVW 50": "contact_us"
-    },
+		"RVW 50": "contact_us"
+	},
 	"hidden": false,
 	"hidden_fields": ["cell", "cellular_gen", "rs485", "rs232", "weight"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Gigabit Ethernet (M12 Connector)" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Gigabit Ethernet (M12 Connector)"
+		}
 	],
 	"variants": {
 		"headers": ["Wi-Fi", "Cellular", "Gen", "No. of Modems", "Part Number"],
-		"rows": [
-			["Wi-Fi 5", "-", "-", "Single", "RVW 50"]
-		]
+		"rows": [["Wi-Fi 5", "-", "-", "Single", "RVW 50"]]
 	}
 }

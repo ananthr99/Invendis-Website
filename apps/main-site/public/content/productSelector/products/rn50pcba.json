@@ -20,13 +20,8 @@
 	"dims": "209 x 30 x 154 mm (W x H x D)",
 	"weight": "-",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/rn50pcba/rn50pcba.webp"
-	],
-	"use_cases": [
-		"Vehicle & Transportation Systems",
-		"Passenger Infotainment AP for Railways"
-	],
+	"images": ["/images/product-selector/rn50pcba/rn50pcba.webp"],
+	"use_cases": ["Vehicle & Transportation Systems", "Passenger Infotainment AP for Railways"],
 	"datasheet": null,
 	"part_datasheets": {
 		"RN 50 PCB-A": "/assets/datasheets/products/rn50pcba/RN50-PCB-A_Datasheet.pdf"
@@ -34,12 +29,13 @@
 	"hidden": false,
 	"hidden_fields": ["cell", "cellular_gen", "ip", "rs485", "rs232", "housing", "weight"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Gigabit Ethernet (M12 Connector)" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Gigabit Ethernet (M12 Connector)"
+		}
 	],
 	"variants": {
 		"headers": ["Wi-Fi", "Cellular", "Gen", "No. of Modems", "Part Number"],
-		"rows": [
-			["Wi-Fi 5", "-", "-", "Single", "RN 50 PCB-A"]
-		]
+		"rows": [["Wi-Fi 5", "-", "-", "Single", "RN 50 PCB-A"]]
 	}
 }

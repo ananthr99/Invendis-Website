@@ -20,9 +20,7 @@
 	"dims": "56 x 110 x 114 mm",
 	"weight": "451 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/xb82/xb82.webp"
-	],
+	"images": ["/images/product-selector/xb82/xb82.webp"],
 	"use_cases": [
 		"Wireless Access Point Aggregation",
 		"IP Telephony & Communication Networks",
@@ -35,12 +33,13 @@
 	"hidden": false,
 	"hidden_fields": ["cell", "cellular_gen", "wifi", "cpu", "ram", "storage", "os", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "SFP", "v": "2" }
+		{
+			"k": "SFP",
+			"v": "2"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "PoE", "Part Number"],
-		"rows": [
-			["-", "-", "✓", "XB82-2 Unmanaged PoE Switch"]
-		]
+		"rows": [["-", "-", "✓", "XB82-2 Unmanaged PoE Switch"]]
 	}
 }

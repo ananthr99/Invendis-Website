@@ -22,7 +22,10 @@ export default function SectorsPageEditor() {
 		loadedTokenRef.current = token;
 		setLoading(true);
 		loadPageContent(CONTENT_PATH, token)
-			.then((data) => { setOriginal(data); setForm(data); })
+			.then((data) => {
+				setOriginal(data);
+				setForm(data);
+			})
 			.catch((err) => toast(err.message, "err"))
 			.finally(() => setLoading(false));
 	}, [token]);
@@ -34,8 +37,7 @@ export default function SectorsPageEditor() {
 	useEffect(() => {
 		if (!original || !form) return;
 		const hasPending =
-			(form.hero?._pendingUploads ?? []).length > 0 ||
-			(form.verticals?._pendingUploads ?? []).length > 0;
+			(form.hero?._pendingUploads ?? []).length > 0 || (form.verticals?._pendingUploads ?? []).length > 0;
 		const cleanForm = {
 			...form,
 			hero: form.hero ? { ...form.hero, _pendingUploads: undefined } : form.hero,
@@ -70,14 +72,18 @@ export default function SectorsPageEditor() {
 				const sKey = form.hero?.sectors?.[upload.sectorIndex]?.key || "_";
 				const path = `apps/main-site/public/images/sectors/${sKey}/hero/${upload.filename}`;
 				if (await github.getFileSha(path, { branch: "main", token })) {
-					throw new Error(`Hero image "${upload.filename}" already exists at /images/sectors/${sKey}/hero/. Rename it before saving.`);
+					throw new Error(
+						`Hero image "${upload.filename}" already exists at /images/sectors/${sKey}/hero/. Rename it before saving.`
+					);
 				}
 			}
 			for (const upload of form.verticals?._pendingUploads ?? []) {
 				const iKey = form.verticals?.items?.[upload.itemIndex]?.key || "_";
 				const path = `apps/main-site/public/images/sectors/${iKey}/card/${upload.filename}`;
 				if (await github.getFileSha(path, { branch: "main", token })) {
-					throw new Error(`Card image "${upload.filename}" already exists at /images/sectors/${iKey}/card/. Rename it before saving.`);
+					throw new Error(
+						`Card image "${upload.filename}" already exists at /images/sectors/${iKey}/card/. Rename it before saving.`
+					);
 				}
 			}
 			const pendingUploads = form.hero?._pendingUploads ?? [];
@@ -91,7 +97,10 @@ export default function SectorsPageEditor() {
 					const sectorKey = sectors[sectorIndex]?.key;
 					if (!sectorKey) throw new Error(`Sector ${sectorIndex + 1} has no key set — add a key before uploading.`);
 
-					await uploadImage(`images/sectors/${sectorKey}/hero/${filename}`, base64, { token, message: `CMS: upload hero image for ${sectorKey}` });
+					await uploadImage(`images/sectors/${sectorKey}/hero/${filename}`, base64, {
+						token,
+						message: `CMS: upload hero image for ${sectorKey}`,
+					});
 
 					sectors[sectorIndex] = {
 						...sectors[sectorIndex],
@@ -112,8 +121,15 @@ export default function SectorsPageEditor() {
 					const { itemIndex, base64, filename } = upload;
 					const itemKey = items[itemIndex]?.key;
 					if (!itemKey) throw new Error(`Vertical ${itemIndex + 1} has no key set — add a key before uploading.`);
-					await uploadImage(`images/sectors/${itemKey}/card/${filename}`, base64, { token, message: `CMS: upload card image for ${itemKey}` });
-					const existing = Array.isArray(items[itemIndex].image) ? items[itemIndex].image : items[itemIndex].image ? [items[itemIndex].image] : [];
+					await uploadImage(`images/sectors/${itemKey}/card/${filename}`, base64, {
+						token,
+						message: `CMS: upload card image for ${itemKey}`,
+					});
+					const existing = Array.isArray(items[itemIndex].image)
+						? items[itemIndex].image
+						: items[itemIndex].image
+							? [items[itemIndex].image]
+							: [];
 					items[itemIndex] = {
 						...items[itemIndex],
 						image: [...existing, `/images/sectors/${itemKey}/card/${filename}`],
@@ -126,7 +142,14 @@ export default function SectorsPageEditor() {
 				setForm(saveForm);
 			}
 
-			await savePageContent({ token, contentPath: CONTENT_PATH, before: original, after: saveForm, page: "Sectors", userEmail });
+			await savePageContent({
+				token,
+				contentPath: CONTENT_PATH,
+				before: original,
+				after: saveForm,
+				page: "Sectors",
+				userEmail,
+			});
 			setOriginal(saveForm);
 			setDirty(false);
 			toast("Sectors page saved — live in a few seconds", "ok");
@@ -182,9 +205,7 @@ export default function SectorsPageEditor() {
 							}}
 						>
 							{SECTION_LABELS[key]}
-							{!activeSections.includes(key) && (
-								<span style={{ marginLeft: 5, fontSize: 9, opacity: 0.5 }}>●</span>
-							)}
+							{!activeSections.includes(key) && <span style={{ marginLeft: 5, fontSize: 9, opacity: 0.5 }}>●</span>}
 						</button>
 					))}
 				</div>
@@ -193,7 +214,16 @@ export default function SectorsPageEditor() {
 			<div style={{ height: headerH }} />
 
 			<div className="admin-card">
-				<div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 20, paddingBottom: 16, borderBottom: "1px solid var(--admin-border)" }}>
+				<div
+					style={{
+						display: "flex",
+						alignItems: "center",
+						justifyContent: "space-between",
+						marginBottom: 20,
+						paddingBottom: 16,
+						borderBottom: "1px solid var(--admin-border)",
+					}}
+				>
 					<h3 style={{ margin: 0 }}>{SECTION_LABELS[activeTab]}</h3>
 					<label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, cursor: "pointer" }}>
 						<input
@@ -204,9 +234,7 @@ export default function SectorsPageEditor() {
 						Visible on page
 					</label>
 				</div>
-				{ActiveEditor && (
-					<ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />
-				)}
+				{ActiveEditor && <ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />}
 			</div>
 		</div>
 	);

@@ -20,7 +20,11 @@
 	"dims": "210 x 203 x 60 mm",
 	"weight": "1400 gm",
 	"op_temp": "0–50°C",
-	"images": ["/images/product-selector/itx-arl-board/itx-arl-board_1.webp","/images/product-selector/itx-arl-board/itx-arl-board_2.webp","/images/product-selector/itx-arl-board/itx-arl-board_3.webp"],
+	"images": [
+		"/images/product-selector/itx-arl-board/itx-arl-board_1.webp",
+		"/images/product-selector/itx-arl-board/itx-arl-board_2.webp",
+		"/images/product-selector/itx-arl-board/itx-arl-board_3.webp"
+	],
 	"use_cases": [
 		"AI-Powered Edge Vision & Video Analytics",
 		"Industrial IoT Gateway & Automation Controller",
@@ -31,17 +35,50 @@
 	"hidden": false,
 	"hidden_fields": ["ip", "power", "cellular_gen", "wifi", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Graphics", "v": "Intel Arc 140T GPU; PCIe Gen 5 ×8 discrete GPU support (Optional)" },
-		{ "k": "Wi-Fi", "v": "M.2 E Key (3052) — 802.11b/g/n/ac/ax (Wi-Fi 6/BLE)" },
-		{ "k": "Ethernet Ports", "v": "2× 2.5 GbE" },
-		{ "k": "USB", "v": "4× USB 3.2 Gen 1, 2× USB 2.0 Header" },
-		{ "k": "HDMI", "v": "2" },
-		{ "k": "DisplayPort", "v": "1" },
-		{ "k": "Type-C", "v": "1 (15W PD)" },
-		{ "k": "Audio", "v": "Mic In, Line-Out, Front Panel Header" },
-		{ "k": "COM Port (Optional)", "v": "4 (RS232/RS485)" },
-		{ "k": "SIM", "v": "2× Nano SIM" },
-		{ "k": "Mounting", "v": "Desktop / Wall / 19\" Rack / VESA" }
+		{
+			"k": "Graphics",
+			"v": "Intel Arc 140T GPU; PCIe Gen 5 ×8 discrete GPU support (Optional)"
+		},
+		{
+			"k": "Wi-Fi",
+			"v": "M.2 E Key (3052) — 802.11b/g/n/ac/ax (Wi-Fi 6/BLE)"
+		},
+		{
+			"k": "Ethernet Ports",
+			"v": "2× 2.5 GbE"
+		},
+		{
+			"k": "USB",
+			"v": "4× USB 3.2 Gen 1, 2× USB 2.0 Header"
+		},
+		{
+			"k": "HDMI",
+			"v": "2"
+		},
+		{
+			"k": "DisplayPort",
+			"v": "1"
+		},
+		{
+			"k": "Type-C",
+			"v": "1 (15W PD)"
+		},
+		{
+			"k": "Audio",
+			"v": "Mic In, Line-Out, Front Panel Header"
+		},
+		{
+			"k": "COM Port (Optional)",
+			"v": "4 (RS232/RS485)"
+		},
+		{
+			"k": "SIM",
+			"v": "2× Nano SIM"
+		},
+		{
+			"k": "Mounting",
+			"v": "Desktop / Wall / 19\" Rack / VESA"
+		}
 	],
 	"variants": null
 }

@@ -1,8 +1,14 @@
 import { useState, useEffect } from "react";
 
-export function matchesCat(p, v) { return !v || p.cat === v; }
-export function matchesCellular(p, v) { return !v || p.cellular_gen === v; }
-export function matchesWifi(p, v) { return !v || p.wifi === v; }
+export function matchesCat(p, v) {
+	return !v || p.cat === v;
+}
+export function matchesCellular(p, v) {
+	return !v || p.cellular_gen === v;
+}
+export function matchesWifi(p, v) {
+	return !v || p.wifi === v;
+}
 
 export function matchesPorts(p, v) {
 	if (!v) return true;
@@ -39,11 +45,11 @@ export function pageNums(total, current) {
 
 export function useItemsPerPage() {
 	function calc() {
-		if (window.matchMedia("(min-width: 96rem)").matches) return 18;  // 2xl: 6 cols × 3 rows
-		if (window.matchMedia("(min-width: 80rem)").matches) return 15;  // xl:  5 cols × 3 rows
-		if (window.matchMedia("(min-width: 64rem)").matches) return 12;  // lg:  4 cols × 3 rows
-		if (window.matchMedia("(min-width: 40rem)").matches) return 9;   // sm:  3 cols × 3 rows
-		return 10;                                                         // base: 2 cols × 5 rows
+		if (window.matchMedia("(min-width: 96rem)").matches) return 18; // 2xl: 6 cols × 3 rows
+		if (window.matchMedia("(min-width: 80rem)").matches) return 15; // xl:  5 cols × 3 rows
+		if (window.matchMedia("(min-width: 64rem)").matches) return 12; // lg:  4 cols × 3 rows
+		if (window.matchMedia("(min-width: 40rem)").matches) return 9; // sm:  3 cols × 3 rows
+		return 10; // base: 2 cols × 5 rows
 	}
 	const [ipp, setIpp] = useState(calc);
 	useEffect(() => {
@@ -54,8 +60,8 @@ export function useItemsPerPage() {
 			window.matchMedia("(min-width: 40rem)"),
 		];
 		const handler = () => setIpp(calc());
-		mqs.forEach(mq => mq.addEventListener("change", handler));
-		return () => mqs.forEach(mq => mq.removeEventListener("change", handler));
+		mqs.forEach((mq) => mq.addEventListener("change", handler));
+		return () => mqs.forEach((mq) => mq.removeEventListener("change", handler));
 	}, []);
 	return ipp;
 }

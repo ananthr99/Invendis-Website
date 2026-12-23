@@ -9,8 +9,8 @@
  *   ], toast)) return;
  */
 export function validateRequired(fields, toast) {
-	const empty = fields.filter(f => !f.value?.toString().trim());
+	const empty = fields.filter((f) => !f.value?.toString().trim());
 	if (empty.length === 0) return true;
-	toast(`Required fields missing: ${empty.map(f => f.label).join(", ")}`, "error");
+	toast(`Required fields missing: ${empty.map((f) => f.label).join(", ")}`, "error");
 	return false;
 }

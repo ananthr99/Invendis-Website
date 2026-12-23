@@ -20,9 +20,7 @@
 	"dims": "110 x 44 x 94 mm (W x H x D)",
 	"weight": "400 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/idxx-x/idxx-x.webp"
-	],
+	"images": ["/images/product-selector/idxx-x/idxx-x.webp"],
 	"use_cases": [
 		"High-Bandwidth Smart Factory Connectivity",
 		"Multi-Site Enterprise Network Extension",
@@ -38,7 +36,10 @@
 	"hidden": false,
 	"hidden_fields": ["ip", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Gigabit Ethernet" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Gigabit Ethernet"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "4G/5G", "RS485", "No. of Modems", "Part Number"],

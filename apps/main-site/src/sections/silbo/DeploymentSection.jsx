@@ -1,13 +1,29 @@
 const DEPLOY_ICONS = {
 	tower: (
-		<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" style={{ width: 20, height: 20 }}>
+		<svg
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			strokeWidth={1.5}
+			strokeLinecap="round"
+			strokeLinejoin="round"
+			style={{ width: 20, height: 20 }}
+		>
 			<path d="M12 2L2 7v10l10 5 10-5V7L12 2z" />
 			<polyline points="2 7 12 12 22 7" />
 			<line x1="12" y1="22" x2="12" y2="12" />
 		</svg>
 	),
 	network: (
-		<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" style={{ width: 20, height: 20 }}>
+		<svg
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			strokeWidth={1.5}
+			strokeLinecap="round"
+			strokeLinejoin="round"
+			style={{ width: 20, height: 20 }}
+		>
 			<rect x="2" y="2" width="6" height="6" rx="1" />
 			<rect x="16" y="2" width="6" height="6" rx="1" />
 			<rect x="9" y="16" width="6" height="6" rx="1" />
@@ -16,7 +32,15 @@ const DEPLOY_ICONS = {
 		</svg>
 	),
 	factory: (
-		<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" style={{ width: 20, height: 20 }}>
+		<svg
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			strokeWidth={1.5}
+			strokeLinecap="round"
+			strokeLinejoin="round"
+			style={{ width: 20, height: 20 }}
+		>
 			<path d="M2 20h20V10l-6-4-4 4-4-4-6 4v10z" />
 			<line x1="12" y1="20" x2="12" y2="14" />
 			<line x1="8" y1="20" x2="8" y2="16" />
@@ -24,7 +48,15 @@ const DEPLOY_ICONS = {
 		</svg>
 	),
 	outdoor: (
-		<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" style={{ width: 20, height: 20 }}>
+		<svg
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			strokeWidth={1.5}
+			strokeLinecap="round"
+			strokeLinejoin="round"
+			style={{ width: 20, height: 20 }}
+		>
 			<circle cx="12" cy="12" r="5" />
 			<line x1="12" y1="1" x2="12" y2="3" />
 			<line x1="12" y1="21" x2="12" y2="23" />
@@ -45,7 +77,9 @@ export default function DeploymentSection({ data }) {
 		<section className="bg-slate-50 px-4 py-16 sm:px-8">
 			<div style={{ maxWidth: "1536px", margin: "0 auto" }}>
 				<div style={{ marginBottom: "2.5rem", textAlign: "center" }}>
-					{d.eyebrow && <p className="mb-3 text-[10px] font-semibold tracking-widest text-brand-red uppercase">{d.eyebrow}</p>}
+					{d.eyebrow && (
+						<p className="mb-3 text-[10px] font-semibold tracking-widest text-brand-red uppercase">{d.eyebrow}</p>
+					)}
 					<h2 className="font-heading text-3xl font-bold text-brand-blue sm:text-4xl">
 						{d.title}
 						{d.titleHighlight && <span className="text-brand-red"> {d.titleHighlight}</span>}
@@ -53,8 +87,24 @@ export default function DeploymentSection({ data }) {
 				</div>
 				<div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
 					{(d.items ?? []).map((item, i) => (
-						<div key={i} className="border border-t-4 border-black/5 border-t-transparent bg-white transition-all hover:border-t-brand-red hover:shadow-md" style={{ borderRadius: 12, padding: "20px 22px", display: "flex", gap: 14, alignItems: "flex-start" }}>
-							<div style={{ width: 40, height: 40, borderRadius: 10, background: "#eff6ff", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, color: "#1B2A6B" }}>
+						<div
+							key={i}
+							className="border border-t-4 border-black/5 border-t-transparent bg-white transition-all hover:border-t-brand-red hover:shadow-md"
+							style={{ borderRadius: 12, padding: "20px 22px", display: "flex", gap: 14, alignItems: "flex-start" }}
+						>
+							<div
+								style={{
+									width: 40,
+									height: 40,
+									borderRadius: 10,
+									background: "#eff6ff",
+									display: "flex",
+									alignItems: "center",
+									justifyContent: "center",
+									flexShrink: 0,
+									color: "#1B2A6B",
+								}}
+							>
 								{DEPLOY_ICONS[item.icon] ?? DEPLOY_ICONS.network}
 							</div>
 							<div>

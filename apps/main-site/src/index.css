@@ -2,15 +2,15 @@
 
 @theme {
 	/* Brand colors */
-	--color-brand-blue: #1B2A6B;
-	--color-brand-red: #E63946;
+	--color-brand-blue: #1b2a6b;
+	--color-brand-red: #e63946;
 	--color-brand-dark: #0d1534;
 	--color-brand-light: #f7f8fc;
 	--color-brand-text: #1a1a2e;
 	--color-brand-muted: #6b7280;
-	--color-brand-blue-light: #2B3F8C;
-	--color-brand-whatsapp: #25D366;
-	--color-brand-linkedin: #0A66C2;
+	--color-brand-blue-light: #2b3f8c;
+	--color-brand-whatsapp: #25d366;
+	--color-brand-linkedin: #0a66c2;
 
 	/* Brand fonts */
 	--font-heading: "Sora", sans-serif;
@@ -25,6 +25,11 @@ body {
 	@apply bg-brand-light text-brand-text font-body antialiased;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
 	@apply font-heading;
 }

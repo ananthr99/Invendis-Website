@@ -20,15 +20,8 @@
 	"dims": "110 x 44 x 94 mm (W x H x D)",
 	"weight": "400 gm",
 	"op_temp": "0 ~ 60°C",
-	"images": [
-		"/images/product-selector/rvgxx-x/rvgxx-x_1.webp",
-		"/images/product-selector/rvgxx-x/rvgxx-x_2.webp"
-	],
-	"use_cases": [
-		"Smart Utilities",
-		"Industrial IoT & Automation",
-		"Business Continuity Connectivity"
-	],
+	"images": ["/images/product-selector/rvgxx-x/rvgxx-x_1.webp", "/images/product-selector/rvgxx-x/rvgxx-x_2.webp"],
+	"use_cases": ["Smart Utilities", "Industrial IoT & Automation", "Business Continuity Connectivity"],
 	"datasheet": null,
 	"part_datasheets": {
 		"RVG 55-C": "/assets/datasheets/products/rvgxx-x/RVG55-C_Datasheet.pdf",
@@ -38,7 +31,10 @@
 	"hidden": false,
 	"hidden_fields": ["rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Gigabit Ethernet (Configurable WAN/LAN)" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Gigabit Ethernet (Configurable WAN/LAN)"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "Gen", "Modem", "Part Number"],

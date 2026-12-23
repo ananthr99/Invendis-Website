@@ -20,12 +20,8 @@
 	"dims": "123.2 x 28 x 120.6 mm (W x H x D)",
 	"weight": "370 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/ri44/ri44.webp"
-	],
-	"use_cases": [
-		"CCTV & Video Surveillance Connectivity for ISP Communication Tower"
-	],
+	"images": ["/images/product-selector/ri44/ri44.webp"],
+	"use_cases": ["CCTV & Video Surveillance Connectivity for ISP Communication Tower"],
 	"datasheet": null,
 	"part_datasheets": {
 		"RI44": "/assets/datasheets/products/ri44/ri44_Datasheet.pdf"
@@ -33,12 +29,13 @@
 	"hidden": false,
 	"hidden_fields": ["ip", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Fast Ethernet" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Fast Ethernet"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "4G/5G", "No. of Modems", "Part Number"],
-		"rows": [
-			["✓", "Wi-Fi 4", "4G", "Single", "RI44"]
-		]
+		"rows": [["✓", "Wi-Fi 4", "4G", "Single", "RI44"]]
 	}
 }

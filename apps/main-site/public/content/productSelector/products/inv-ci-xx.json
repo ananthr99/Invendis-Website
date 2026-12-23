@@ -20,7 +20,10 @@
 	"dims": "232 x 202 x 44 mm",
 	"weight": "1500 gm",
 	"op_temp": "0–50°C",
-	"images": ["/images/product-selector/inv-ci-xx/inv-ci-xx_1.webp","/images/product-selector/inv-ci-xx/inv-ci-xx_2.webp"],
+	"images": [
+		"/images/product-selector/inv-ci-xx/inv-ci-xx_1.webp",
+		"/images/product-selector/inv-ci-xx/inv-ci-xx_2.webp"
+	],
 	"use_cases": [
 		"Multi-Site Enterprise WAN Management",
 		"Video Surveillance & Security Networks",
@@ -31,7 +34,10 @@
 	"hidden": false,
 	"hidden_fields": ["ip", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Gigabit Ethernet (Realtek RTL8111H)" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Gigabit Ethernet (Realtek RTL8111H)"
+		}
 	],
 	"variants": null
 }

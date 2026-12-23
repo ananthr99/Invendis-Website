@@ -22,7 +22,10 @@ export default function ProductsPageEditor() {
 		loadedTokenRef.current = token;
 		setLoading(true);
 		loadPageContent(CONTENT_PATH, token)
-			.then((data) => { setOriginal(data); setForm(data); })
+			.then((data) => {
+				setOriginal(data);
+				setForm(data);
+			})
 			.catch((err) => toast(err.message, "err"))
 			.finally(() => setLoading(false));
 	}, [token]);
@@ -42,10 +45,16 @@ export default function ProductsPageEditor() {
 		const cleanForm = {
 			...form,
 			hero: form.hero ? { ...form.hero, _pendingUploads: undefined } : form.hero,
-			hardwarePortfolio: form.hardwarePortfolio ? { ...form.hardwarePortfolio, _pendingUploads: undefined } : form.hardwarePortfolio,
+			hardwarePortfolio: form.hardwarePortfolio
+				? { ...form.hardwarePortfolio, _pendingUploads: undefined }
+				: form.hardwarePortfolio,
 			silboProducts: form.silboProducts ? { ...form.silboProducts, _pendingUploads: undefined } : form.silboProducts,
-			softwarePlatforms: form.softwarePlatforms ? { ...form.softwarePlatforms, _pendingUploads: undefined } : form.softwarePlatforms,
-			designPartners: form.designPartners ? { ...form.designPartners, _pendingUploads: undefined } : form.designPartners,
+			softwarePlatforms: form.softwarePlatforms
+				? { ...form.softwarePlatforms, _pendingUploads: undefined }
+				: form.softwarePlatforms,
+			designPartners: form.designPartners
+				? { ...form.designPartners, _pendingUploads: undefined }
+				: form.designPartners,
 		};
 		setDirty(hasPending || JSON.stringify(original) !== JSON.stringify(cleanForm));
 	}, [form, original]);
@@ -73,30 +82,35 @@ export default function ProductsPageEditor() {
 
 			// Pre-flight: block save if any pending filename already exists in the repo
 			const conflictChecks = [
-				...(form.hero?._pendingUploads ?? []).map(u => ({
+				...(form.hero?._pendingUploads ?? []).map((u) => ({
 					path: `apps/main-site/public/images/products/hero/${u.filename}`,
 					label: `Hero image "${u.filename}"`,
 				})),
-				...(form.hardwarePortfolio?._pendingUploads ?? []).map(u => {
+				...(form.hardwarePortfolio?._pendingUploads ?? []).map((u) => {
 					const k = form.hardwarePortfolio.items[u.itemIndex]?.key || "_";
-					return { path: `apps/main-site/public/images/products/hardware/${k}/${u.filename}`, label: `Hardware image "${u.filename}"` };
+					return {
+						path: `apps/main-site/public/images/products/hardware/${k}/${u.filename}`,
+						label: `Hardware image "${u.filename}"`,
+					};
 				}),
-				...(form.silboProducts?._pendingUploads ?? []).map(u => ({
+				...(form.silboProducts?._pendingUploads ?? []).map((u) => ({
 					path: `apps/main-site/public/images/products/silbo/${u.filename}`,
 					label: `SILBO image "${u.filename}"`,
 				})),
-				...(form.softwarePlatforms?._pendingUploads ?? []).map(u => ({
+				...(form.softwarePlatforms?._pendingUploads ?? []).map((u) => ({
 					path: `apps/main-site/public/images/products/software/${u.filename}`,
 					label: `Software image "${u.filename}"`,
 				})),
-				...(form.designPartners?._pendingUploads ?? []).map(u => ({
+				...(form.designPartners?._pendingUploads ?? []).map((u) => ({
 					path: `apps/main-site/public/images/products/design-partners/${u.filename}`,
 					label: `Design partner logo "${u.filename}"`,
 				})),
 			];
 			for (const { path, label } of conflictChecks) {
 				if (await github.getFileSha(path, { branch: "main", token })) {
-					throw new Error(`${label} already exists at ${path.replace("apps/main-site/public", "")}. Rename it before saving.`);
+					throw new Error(
+						`${label} already exists at ${path.replace("apps/main-site/public", "")}. Rename it before saving.`
+					);
 				}
 			}
 
@@ -106,7 +120,10 @@ export default function ProductsPageEditor() {
 				toast("Uploading hero images…", "ok");
 				const heroImgs = [...(form.hero?.image ?? [])];
 				for (const upload of heroPending) {
-					await uploadImage(`images/products/hero/${upload.filename}`, upload.base64, { token, message: "CMS: upload products hero image" });
+					await uploadImage(`images/products/hero/${upload.filename}`, upload.base64, {
+						token,
+						message: "CMS: upload products hero image",
+					});
 					heroImgs.push(`/images/products/hero/${upload.filename}`);
 				}
 				saveForm = { ...saveForm, hero: { ...saveForm.hero, image: heroImgs, _pendingUploads: undefined } };
@@ -122,10 +139,16 @@ export default function ProductsPageEditor() {
 					const { itemIndex, base64, filename } = upload;
 					const itemKey = items[itemIndex]?.key;
 					if (!itemKey) throw new Error(`Hardware item ${itemIndex + 1} has no key set — add a key before uploading.`);
-					await uploadImage(`images/products/hardware/${itemKey}/${filename}`, base64, { token, message: `CMS: upload hardware image for ${itemKey}` });
+					await uploadImage(`images/products/hardware/${itemKey}/${filename}`, base64, {
+						token,
+						message: `CMS: upload hardware image for ${itemKey}`,
+					});
 					items[itemIndex] = { ...items[itemIndex], image: [`/images/products/hardware/${itemKey}/${filename}`] };
 				}
-				saveForm = { ...saveForm, hardwarePortfolio: { ...saveForm.hardwarePortfolio, items, _pendingUploads: undefined } };
+				saveForm = {
+					...saveForm,
+					hardwarePortfolio: { ...saveForm.hardwarePortfolio, items, _pendingUploads: undefined },
+				};
 				setForm(saveForm);
 			}
 
@@ -135,10 +158,16 @@ export default function ProductsPageEditor() {
 				toast("Uploading SILBO images…", "ok");
 				const silboImgs = [...(saveForm.silboProducts?.introImage ?? [])];
 				for (const upload of silboPending) {
-					await uploadImage(`images/products/silbo/${upload.filename}`, upload.base64, { token, message: "CMS: upload SILBO intro image" });
+					await uploadImage(`images/products/silbo/${upload.filename}`, upload.base64, {
+						token,
+						message: "CMS: upload SILBO intro image",
+					});
 					silboImgs.push(`/images/products/silbo/${upload.filename}`);
 				}
-				saveForm = { ...saveForm, silboProducts: { ...saveForm.silboProducts, introImage: silboImgs, _pendingUploads: undefined } };
+				saveForm = {
+					...saveForm,
+					silboProducts: { ...saveForm.silboProducts, introImage: silboImgs, _pendingUploads: undefined },
+				};
 				setForm(saveForm);
 			}
 
@@ -149,10 +178,16 @@ export default function ProductsPageEditor() {
 				const items = [...(saveForm.softwarePlatforms?.items ?? [])];
 				for (const upload of swPending) {
 					const { itemIndex, base64, filename } = upload;
-					await uploadImage(`images/products/software/${filename}`, base64, { token, message: "CMS: upload software platform image" });
+					await uploadImage(`images/products/software/${filename}`, base64, {
+						token,
+						message: "CMS: upload software platform image",
+					});
 					items[itemIndex] = { ...items[itemIndex], image: [`/images/products/software/${filename}`] };
 				}
-				saveForm = { ...saveForm, softwarePlatforms: { ...saveForm.softwarePlatforms, items, _pendingUploads: undefined } };
+				saveForm = {
+					...saveForm,
+					softwarePlatforms: { ...saveForm.softwarePlatforms, items, _pendingUploads: undefined },
+				};
 				setForm(saveForm);
 			}
 
@@ -163,14 +198,30 @@ export default function ProductsPageEditor() {
 				const partners = [...(saveForm.designPartners?.partners ?? [])];
 				for (const upload of dpPending) {
 					const { partnerIndex, base64, filename } = upload;
-					await uploadImage(`images/products/design-partners/${filename}`, base64, { token, message: "CMS: upload design partner logo" });
-					partners[partnerIndex] = { ...partners[partnerIndex], logo: [`/images/products/design-partners/${filename}`] };
+					await uploadImage(`images/products/design-partners/${filename}`, base64, {
+						token,
+						message: "CMS: upload design partner logo",
+					});
+					partners[partnerIndex] = {
+						...partners[partnerIndex],
+						logo: [`/images/products/design-partners/${filename}`],
+					};
 				}
-				saveForm = { ...saveForm, designPartners: { ...saveForm.designPartners, partners, _pendingUploads: undefined } };
+				saveForm = {
+					...saveForm,
+					designPartners: { ...saveForm.designPartners, partners, _pendingUploads: undefined },
+				};
 				setForm(saveForm);
 			}
 
-			await savePageContent({ token, contentPath: CONTENT_PATH, before: original, after: saveForm, page: "Products", userEmail });
+			await savePageContent({
+				token,
+				contentPath: CONTENT_PATH,
+				before: original,
+				after: saveForm,
+				page: "Products",
+				userEmail,
+			});
 			setOriginal(saveForm);
 			setDirty(false);
 			toast("Products page saved — live in a few seconds", "ok");
@@ -225,9 +276,7 @@ export default function ProductsPageEditor() {
 							}}
 						>
 							{SECTION_LABELS[key]}
-                            {!activeSections.includes(key) && (
-								<span style={{ marginLeft: 5, fontSize: 9, opacity: 0.5 }}>●</span>
-							)}
+							{!activeSections.includes(key) && <span style={{ marginLeft: 5, fontSize: 9, opacity: 0.5 }}>●</span>}
 						</button>
 					))}
 				</div>
@@ -236,7 +285,16 @@ export default function ProductsPageEditor() {
 			<div style={{ height: headerH }} />
 
 			<div className="admin-card">
-				<div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 20, paddingBottom: 16, borderBottom: "1px solid var(--admin-border)" }}>
+				<div
+					style={{
+						display: "flex",
+						alignItems: "center",
+						justifyContent: "space-between",
+						marginBottom: 20,
+						paddingBottom: 16,
+						borderBottom: "1px solid var(--admin-border)",
+					}}
+				>
 					<h3 style={{ margin: 0 }}>{SECTION_LABELS[activeTab]}</h3>
 					<label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, cursor: "pointer" }}>
 						<input
@@ -247,11 +305,8 @@ export default function ProductsPageEditor() {
 						Visible on page
 					</label>
 				</div>
-				{ActiveEditor && (
-					<ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />
-				)}
+				{ActiveEditor && <ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />}
 			</div>
 		</div>
 	);
 }
-

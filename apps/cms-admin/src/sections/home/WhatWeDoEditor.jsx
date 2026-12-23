@@ -31,10 +31,14 @@ export default function WhatWeDoEditor({ data, onChange }) {
 				<label className="admin-label">Title</label>
 				<input className="admin-input" value={d.title} onChange={(e) => set("title", e.target.value)} />
 			</div>
-            <div className="admin-field">
-                <label className="admin-label">Title Highlight (brand-red)</label>
-                <input className="admin-input" value={d.titleHighlight ?? ""} onChange={(e) => set("titleHighlight", e.target.value)} />
-            </div>
+			<div className="admin-field">
+				<label className="admin-label">Title Highlight (brand-red)</label>
+				<input
+					className="admin-input"
+					value={d.titleHighlight ?? ""}
+					onChange={(e) => set("titleHighlight", e.target.value)}
+				/>
+			</div>
 			<div className="admin-field">
 				<label className="admin-label">Subtitle</label>
 				<textarea className="admin-textarea" value={d.subtitle} onChange={(e) => set("subtitle", e.target.value)} />

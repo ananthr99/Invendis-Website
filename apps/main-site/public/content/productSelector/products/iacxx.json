@@ -20,9 +20,7 @@
 	"dims": "110 x 44 x 94 mm (W x H x D)",
 	"weight": "400 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/iacxx-x/iacxx-x.webp"
-	],
+	"images": ["/images/product-selector/iacxx-x/iacxx-x.webp"],
 	"use_cases": [
 		"OEM Embedded Connectivity Solutions",
 		"Factory Floor Network Integration",
@@ -38,9 +36,18 @@
 	"hidden": false,
 	"hidden_fields": ["ip", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Fast Ethernet" },
-		{ "k": "RS 485", "v": "1" },
-		{ "k": "DI/O", "v": "2" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Fast Ethernet"
+		},
+		{
+			"k": "RS 485",
+			"v": "1"
+		},
+		{
+			"k": "DI/O",
+			"v": "2"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "RS485", "4G/5G", "No. of Modems", "Part Number"],

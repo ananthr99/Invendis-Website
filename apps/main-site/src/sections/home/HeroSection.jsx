@@ -6,13 +6,19 @@ export default function HeroSection({ data }) {
 	return (
 		<section className="relative bg-brand-blue px-4 py-8 text-white sm:px-8 lg:py-12">
 			{/* Gradient overlay — matches Products & SILBO hero */}
-			<div style={{
-				position: "absolute",
-				inset: 0,
-				background: "linear-gradient(to right, rgba(11,18,60,0.88) 0%, rgba(11,18,60,0.88) 35%, rgba(11,18,60,0.55) 65%, rgba(11,18,60,0.18) 100%)",
-			}} />
+			<div
+				style={{
+					position: "absolute",
+					inset: 0,
+					background:
+						"linear-gradient(to right, rgba(11,18,60,0.88) 0%, rgba(11,18,60,0.88) 35%, rgba(11,18,60,0.55) 65%, rgba(11,18,60,0.18) 100%)",
+				}}
+			/>
 
-			<div className="relative mx-auto grid max-w-screen-2xl gap-8 lg:grid-cols-[1fr_1.1fr] lg:items-start" style={{ zIndex: 1 }}>
+			<div
+				className="relative mx-auto grid max-w-screen-2xl gap-8 lg:grid-cols-[1fr_1.1fr] lg:items-start"
+				style={{ zIndex: 1 }}
+			>
 				<div>
 					<h1 className="font-heading text-4xl font-bold leading-tight sm:text-5xl lg:text-[3rem]">
 						{title}

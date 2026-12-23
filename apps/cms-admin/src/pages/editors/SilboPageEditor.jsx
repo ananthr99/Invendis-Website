@@ -10,14 +10,18 @@ function stripPending(form) {
 	return {
 		...form,
 		hero: form.hero ? (({ _pendingUploads, ...rest }) => rest)(form.hero) : form.hero,
-		edgeCompute: form.edgeCompute ? {
-			...form.edgeCompute,
-			products: (form.edgeCompute.products ?? []).map(({ _pendingUpload, ...p }) => p),
-		} : form.edgeCompute,
-		applications: form.applications ? {
-			...form.applications,
-			items: (form.applications.items ?? []).map(({ _pendingUpload, ...item }) => item),
-		} : form.applications,
+		edgeCompute: form.edgeCompute
+			? {
+					...form.edgeCompute,
+					products: (form.edgeCompute.products ?? []).map(({ _pendingUpload, ...p }) => p),
+				}
+			: form.edgeCompute,
+		applications: form.applications
+			? {
+					...form.applications,
+					items: (form.applications.items ?? []).map(({ _pendingUpload, ...item }) => item),
+				}
+			: form.applications,
 	};
 }
 
@@ -37,7 +41,10 @@ export default function SilboPageEditor() {
 		loadedTokenRef.current = token;
 		setLoading(true);
 		loadPageContent(CONTENT_PATH, token)
-			.then((data) => { setOriginal(data); setForm(data); })
+			.then((data) => {
+				setOriginal(data);
+				setForm(data);
+			})
 			.catch((err) => toast(err.message, "err"))
 			.finally(() => setLoading(false));
 	}, [token]);
@@ -49,9 +56,11 @@ export default function SilboPageEditor() {
 	useEffect(() => {
 		if (!original || !form) return;
 		const heroPending = (form.hero?._pendingUploads ?? []).length > 0;
-		const edgePending = (form.edgeCompute?.products ?? []).some(p => p._pendingUpload);
-		const appsPending = (form.applications?.items ?? []).some(item => item._pendingUpload);
-		setDirty(heroPending || edgePending || appsPending || JSON.stringify(original) !== JSON.stringify(stripPending(form)));
+		const edgePending = (form.edgeCompute?.products ?? []).some((p) => p._pendingUpload);
+		const appsPending = (form.applications?.items ?? []).some((item) => item._pendingUpload);
+		setDirty(
+			heroPending || edgePending || appsPending || JSON.stringify(original) !== JSON.stringify(stripPending(form))
+		);
 	}, [form, original]);
 
 	if (!token) return <p style={{ color: "var(--admin-muted)" }}>Enter a GitHub token in Setup first.</p>;
@@ -73,7 +82,10 @@ export default function SilboPageEditor() {
 				toast("Uploading hero images…", "ok");
 				const heroImgs = [...(saveForm.hero?.image ?? [])];
 				for (const upload of heroPending) {
-					await uploadImage(`images/silbo/hero/${upload.filename}`, upload.base64, { token, message: "CMS: upload SILBO hero image" });
+					await uploadImage(`images/silbo/hero/${upload.filename}`, upload.base64, {
+						token,
+						message: "CMS: upload SILBO hero image",
+					});
 					heroImgs.push(`/images/silbo/hero/${upload.filename}`);
 				}
 				saveForm = { ...saveForm, hero: { ...saveForm.hero, image: heroImgs, _pendingUploads: undefined } };
@@ -86,7 +98,10 @@ export default function SilboPageEditor() {
 					if (product._pendingUpload) {
 						const p = product._pendingUpload;
 						toast(`Uploading image for ${product.model || "product"}…`, "ok");
-						await uploadImage(`images/silbo/edge-compute/${p.filename}`, p.base64, { token, message: "CMS: upload SILBO edge compute image" });
+						await uploadImage(`images/silbo/edge-compute/${p.filename}`, p.base64, {
+							token,
+							message: "CMS: upload SILBO edge compute image",
+						});
 						const { _pendingUpload: _, ...rest } = product;
 						products.push({ ...rest, image: `/images/silbo/edge-compute/${p.filename}` });
 					} else {
@@ -104,7 +119,10 @@ export default function SilboPageEditor() {
 					if (item._pendingUpload) {
 						const p = item._pendingUpload;
 						toast(`Uploading application image "${p.filename}"…`, "ok");
-						await uploadImage(`images/silbo/applications/${p.filename}`, p.base64, { token, message: "CMS: upload SILBO application image" });
+						await uploadImage(`images/silbo/applications/${p.filename}`, p.base64, {
+							token,
+							message: "CMS: upload SILBO application image",
+						});
 						const { _pendingUpload: _, ...rest } = item;
 						items.push({ ...rest, image: `/images/silbo/applications/${p.filename}` });
 					} else {
@@ -115,7 +133,14 @@ export default function SilboPageEditor() {
 				saveForm = { ...saveForm, applications: { ...saveForm.applications, items } };
 			}
 
-			await savePageContent({ token, contentPath: CONTENT_PATH, before: original, after: saveForm, page: "SILBO", userEmail });
+			await savePageContent({
+				token,
+				contentPath: CONTENT_PATH,
+				before: original,
+				after: saveForm,
+				page: "SILBO",
+				userEmail,
+			});
 			setOriginal(saveForm);
 			setForm(saveForm);
 			setDirty(false);
@@ -131,7 +156,19 @@ export default function SilboPageEditor() {
 
 	return (
 		<div>
-			<div ref={headerRef} style={{ position: "fixed", top: 56, left: 220, right: 0, zIndex: 50, background: "var(--admin-bg)", padding: "16px 40px 0", boxShadow: "0 2px 8px rgba(0,0,0,0.07)" }}>
+			<div
+				ref={headerRef}
+				style={{
+					position: "fixed",
+					top: 56,
+					left: 220,
+					right: 0,
+					zIndex: 50,
+					background: "var(--admin-bg)",
+					padding: "16px 40px 0",
+					boxShadow: "0 2px 8px rgba(0,0,0,0.07)",
+				}}
+			>
 				<div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 12 }}>
 					<h2 style={{ margin: 0 }}>SILBO</h2>
 					<button className="admin-btn admin-btn--primary" onClick={handleSave} disabled={saving}>
@@ -143,7 +180,19 @@ export default function SilboPageEditor() {
 						<button
 							key={key}
 							onClick={() => setActiveTab(key)}
-							style={{ padding: "8px 16px", border: "none", background: "none", cursor: "pointer", fontSize: 13.5, fontWeight: activeTab === key ? 700 : 400, color: activeTab === key ? "var(--admin-blue)" : "var(--admin-muted)", borderBottom: activeTab === key ? "2px solid var(--admin-blue)" : "2px solid transparent", marginBottom: -2, transition: "color 0.15s", fontFamily: "inherit" }}
+							style={{
+								padding: "8px 16px",
+								border: "none",
+								background: "none",
+								cursor: "pointer",
+								fontSize: 13.5,
+								fontWeight: activeTab === key ? 700 : 400,
+								color: activeTab === key ? "var(--admin-blue)" : "var(--admin-muted)",
+								borderBottom: activeTab === key ? "2px solid var(--admin-blue)" : "2px solid transparent",
+								marginBottom: -2,
+								transition: "color 0.15s",
+								fontFamily: "inherit",
+							}}
 						>
 							{SECTION_LABELS[key]}
 						</button>
@@ -155,9 +204,7 @@ export default function SilboPageEditor() {
 				<div style={{ marginBottom: 20, paddingBottom: 16, borderBottom: "1px solid var(--admin-border)" }}>
 					<h3 style={{ margin: 0 }}>{SECTION_LABELS[activeTab]}</h3>
 				</div>
-				{ActiveEditor && (
-					<ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />
-				)}
+				{ActiveEditor && <ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />}
 			</div>
 		</div>
 	);

@@ -17,7 +17,9 @@ export default function HeroCaseStudiesEditor({ data, onChange }) {
 	const { token, toast } = useAdmin();
 	const checkTimer = useRef(null);
 
-	function set(field, val) { onChange({ ...d, [field]: val }); }
+	function set(field, val) {
+		onChange({ ...d, [field]: val });
+	}
 
 	function checkFileExists(repoPath) {
 		if (!token) return;
@@ -27,7 +29,9 @@ export default function HeroCaseStudiesEditor({ data, onChange }) {
 			try {
 				const sha = await github.getFileSha(repoPath, { branch: "main", token });
 				setFileCheck(sha ? "exists" : "free");
-			} catch { setFileCheck("free"); }
+			} catch {
+				setFileCheck("free");
+			}
 		}, 500);
 	}
 
@@ -59,22 +63,29 @@ export default function HeroCaseStudiesEditor({ data, onChange }) {
 		<div>
 			<div className="admin-field">
 				<label className="admin-label">Eyebrow</label>
-				<input className="admin-input" value={d.eyebrow} onChange={e => set("eyebrow", e.target.value)} />
+				<input className="admin-input" value={d.eyebrow} onChange={(e) => set("eyebrow", e.target.value)} />
 			</div>
 			<div className="admin-field">
 				<label className="admin-label">Title</label>
-				<input className="admin-input" value={d.title} onChange={e => set("title", e.target.value)} />
+				<input className="admin-input" value={d.title} onChange={(e) => set("title", e.target.value)} />
 			</div>
 			<div className="admin-field">
 				<label className="admin-label">Title Highlight (renders in red)</label>
-				<input className="admin-input" value={d.titleHighlight} onChange={e => set("titleHighlight", e.target.value)} />
+				<input
+					className="admin-input"
+					value={d.titleHighlight}
+					onChange={(e) => set("titleHighlight", e.target.value)}
+				/>
 			</div>
 			<div className="admin-field">
 				<label className="admin-label">Subtitle</label>
-				<textarea className="admin-textarea" value={d.subtitle} onChange={e => set("subtitle", e.target.value)} />
+				<textarea className="admin-textarea" value={d.subtitle} onChange={(e) => set("subtitle", e.target.value)} />
 			</div>
 
-			<div className="admin-field" style={{ marginTop: 20, paddingTop: 20, borderTop: "1px solid var(--admin-border)" }}>
+			<div
+				className="admin-field"
+				style={{ marginTop: 20, paddingTop: 20, borderTop: "1px solid var(--admin-border)" }}
+			>
 				<label className="admin-label">Hero Background Image</label>
 				<SingleImageUpload
 					existingUrl={d.image ? rawUrl(d.image) : null}

@@ -23,4 +23,11 @@ export const SECTION_LABELS = {
 	cta: "CTA Banner",
 };
 
-export const ALL_SECTION_KEYS = ["hero", "hardwarePortfolio", "silboProducts", "softwarePlatforms", "designPartners", "cta"];
+export const ALL_SECTION_KEYS = [
+	"hero",
+	"hardwarePortfolio",
+	"silboProducts",
+	"softwarePlatforms",
+	"designPartners",
+	"cta",
+];

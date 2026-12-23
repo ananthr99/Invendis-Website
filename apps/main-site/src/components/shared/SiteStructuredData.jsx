@@ -6,30 +6,30 @@ export default function SiteStructuredData() {
 		injectSchema("ld-org", {
 			"@context": "https://schema.org",
 			"@type": "Organization",
-			"name": "INVENDIS Technologies",
-			"legalName": "Invendis Technologies India Private Limited",
-			"url": absoluteUrl("/"),
-			"logo": {
+			name: "INVENDIS Technologies",
+			legalName: "Invendis Technologies India Private Limited",
+			url: absoluteUrl("/"),
+			logo: {
 				"@type": "ImageObject",
-				"url": absoluteUrl("/invendis_logo.webp"),
+				url: absoluteUrl("/invendis_logo.webp"),
 			},
-			"contactPoint": {
+			contactPoint: {
 				"@type": "ContactPoint",
-				"telephone": "+91-6361509463",
-				"contactType": "sales",
-				"email": "sales@invendis.com",
-				"areaServed": "IN",
-				"availableLanguage": "English",
+				telephone: "+91-6361509463",
+				contactType: "sales",
+				email: "sales@invendis.com",
+				areaServed: "IN",
+				availableLanguage: "English",
 			},
-			"address": {
+			address: {
 				"@type": "PostalAddress",
-				"streetAddress": "No. 230, 1st Cross, 38th Main, BOOHBCS Layout, BTM 2nd Stage",
-				"addressLocality": "Bangalore",
-				"addressRegion": "Karnataka",
-				"postalCode": "560068",
-				"addressCountry": "IN",
+				streetAddress: "No. 230, 1st Cross, 38th Main, BOOHBCS Layout, BTM 2nd Stage",
+				addressLocality: "Bangalore",
+				addressRegion: "Karnataka",
+				postalCode: "560068",
+				addressCountry: "IN",
 			},
-			"sameAs": [
+			sameAs: [
 				"https://www.linkedin.com/company/invendis",
 				"https://www.instagram.com/invendistechnologies2007",
 				"https://www.facebook.com/Invendistechnology",
@@ -40,8 +40,8 @@ export default function SiteStructuredData() {
 		injectSchema("ld-website", {
 			"@context": "https://schema.org",
 			"@type": "WebSite",
-			"name": "INVENDIS Technologies",
-			"url": absoluteUrl("/"),
+			name: "INVENDIS Technologies",
+			url: absoluteUrl("/"),
 		});
 	}, []);
 

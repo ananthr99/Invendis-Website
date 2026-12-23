@@ -1,8 +1,8 @@
 export const COMPRESS_PRESETS = {
-	hero:      { maxWidth: 1920, maxSizeMB: 1.5 },
-	content:   { maxWidth: 1200, maxSizeMB: 1.0 },
-	card:      { maxWidth: 800,  maxSizeMB: 0.5 },
-	thumbnail: { maxWidth: 400,  maxSizeMB: 0.3 },
+	hero: { maxWidth: 1920, maxSizeMB: 1.5 },
+	content: { maxWidth: 1200, maxSizeMB: 1.0 },
+	card: { maxWidth: 800, maxSizeMB: 0.5 },
+	thumbnail: { maxWidth: 400, maxSizeMB: 0.3 },
 };
 
 export function compressImage(file, { maxWidth = 1920, maxSizeMB = 1.5 } = {}) {

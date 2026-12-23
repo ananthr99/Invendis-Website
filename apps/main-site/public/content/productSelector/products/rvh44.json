@@ -20,9 +20,7 @@
 	"dims": "110 x 44 x 94 mm (W x H x D)",
 	"weight": "400 gm",
 	"op_temp": "0 ~ 60°C",
-	"images": [
-		"/images/product-selector/rvh44/RVH44.webp"
-	],
+	"images": ["/images/product-selector/rvh44/RVH44.webp"],
 	"use_cases": [
 		"Industrial IoT & Telemetry Aggregation",
 		"Remote Substation & Utility Monitoring",
@@ -37,8 +35,6 @@
 	"additional_specs": [],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "Gen", "Modem", "Part Number"],
-		"rows": [
-			["✓", "Wi-Fi 4", "4G", "Single", "RVH 44"]
-		]
+		"rows": [["✓", "Wi-Fi 4", "4G", "Single", "RVH 44"]]
 	}
 }

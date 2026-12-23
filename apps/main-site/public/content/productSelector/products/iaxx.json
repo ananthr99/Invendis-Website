@@ -20,9 +20,7 @@
 	"dims": "110 x 44 x 94 mm (W x H x D)",
 	"weight": "280 gm",
 	"op_temp": "-20 ~ 60°C",
-	"images": [
-		"/images/product-selector/iaxx/iaxx.webp"
-	],
+	"images": ["/images/product-selector/iaxx/iaxx.webp"],
 	"use_cases": [
 		"Industrial Machine Data Communication",
 		"Remote Infrastructure Management",
@@ -38,7 +36,10 @@
 	"hidden": false,
 	"hidden_fields": ["rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Fast Ethernet" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Fast Ethernet"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "4G/5G", "RS485", "No. of Modems", "Part Number"],

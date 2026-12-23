@@ -20,9 +20,7 @@
 	"dims": "45 x 116 x 90 mm (W x H x D)",
 	"weight": "416 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/xf100/xf100.webp"
-	],
+	"images": ["/images/product-selector/xf100/xf100.webp"],
 	"use_cases": [
 		"Large Camera & Surveillance Networks",
 		"Smart Office & Campus Device Connectivity",
@@ -35,13 +33,17 @@
 	"hidden": false,
 	"hidden_fields": ["cell", "cellular_gen", "wifi", "cpu", "ram", "storage", "ip", "os", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Fast Ethernet (MDI/MDIX)" },
-		{ "k": "Switch Type", "v": "Unmanaged Switch" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Fast Ethernet (MDI/MDIX)"
+		},
+		{
+			"k": "Switch Type",
+			"v": "Unmanaged Switch"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "PoE", "No. of Modems", "Part Number"],
-		"rows": [
-			["-", "-", "✓", "Single", "XF100-1 Unmanaged PoE Switch"]
-		]
+		"rows": [["-", "-", "✓", "Single", "XF100-1 Unmanaged PoE Switch"]]
 	}
 }

@@ -18,8 +18,30 @@ export default function CtaBannerSection({ data }) {
 						backgroundSize: "auto, 48px 48px, 48px 48px",
 					}}
 				>
-					<div style={{ position: "absolute", top: -80, right: -80, width: 300, height: 300, borderRadius: "50%", background: "rgba(255,255,255,0.07)", pointerEvents: "none" }} />
-					<div style={{ position: "absolute", bottom: -60, left: -60, width: 220, height: 220, borderRadius: "50%", background: "rgba(255,255,255,0.07)", pointerEvents: "none" }} />
+					<div
+						style={{
+							position: "absolute",
+							top: -80,
+							right: -80,
+							width: 300,
+							height: 300,
+							borderRadius: "50%",
+							background: "rgba(255,255,255,0.07)",
+							pointerEvents: "none",
+						}}
+					/>
+					<div
+						style={{
+							position: "absolute",
+							bottom: -60,
+							left: -60,
+							width: 220,
+							height: 220,
+							borderRadius: "50%",
+							background: "rgba(255,255,255,0.07)",
+							pointerEvents: "none",
+						}}
+					/>
 					<div style={{ position: "relative", zIndex: 1 }}>
 						<h2 className="font-heading text-3xl font-bold sm:text-4xl">{title}</h2>
 						<p className="mx-auto mt-4 max-w-xl text-white/75">{subtitle}</p>

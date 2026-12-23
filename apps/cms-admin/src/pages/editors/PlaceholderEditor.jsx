@@ -40,9 +40,7 @@ export default function PlaceholderEditor({ label, contentPath }) {
 	if (loading) return <p style={{ color: "var(--admin-muted)" }}>Loading…</p>;
 
 	function handleChange(value) {
-		if (!validateRequired([
-			{ label: "Title", value: form.title },
-		], toast)) return;
+		if (!validateRequired([{ label: "Title", value: form.title }], toast)) return;
 		setText(value);
 		try {
 			JSON.parse(value);

@@ -22,7 +22,10 @@ export default function ContactPageEditor() {
 		loadedTokenRef.current = token;
 		setLoading(true);
 		loadPageContent(CONTENT_PATH, token)
-			.then((data) => { setOriginal(data); setForm(data); })
+			.then((data) => {
+				setOriginal(data);
+				setForm(data);
+			})
 			.catch((err) => toast(err.message, "err"))
 			.finally(() => setLoading(false));
 	}, [token]);
@@ -59,14 +62,19 @@ export default function ContactPageEditor() {
 			if (pending) {
 				const path = `apps/main-site/public/images/contact/hero/${pending.filename}`;
 				if (await github.getFileSha(path, { branch: "main", token })) {
-					throw new Error(`Hero image "${pending.filename}" already exists at /images/contact/hero/. Rename it before saving.`);
+					throw new Error(
+						`Hero image "${pending.filename}" already exists at /images/contact/hero/. Rename it before saving.`
+					);
 				}
 			}
 
 			// Upload hero background image
 			if (pending) {
 				toast("Uploading hero background…", "ok");
-				await uploadImage(`images/contact/hero/${pending.filename}`, pending.base64, { token, message: "CMS: upload contact hero background" });
+				await uploadImage(`images/contact/hero/${pending.filename}`, pending.base64, {
+					token,
+					message: "CMS: upload contact hero background",
+				});
 				saveForm = {
 					...saveForm,
 					hero: { ...saveForm.hero, image: `/images/contact/hero/${pending.filename}`, _pendingUpload: undefined },
@@ -74,7 +82,14 @@ export default function ContactPageEditor() {
 				setForm(saveForm);
 			}
 
-			await savePageContent({ token, contentPath: CONTENT_PATH, before: original, after: saveForm, page: "Contact", userEmail });
+			await savePageContent({
+				token,
+				contentPath: CONTENT_PATH,
+				before: original,
+				after: saveForm,
+				page: "Contact",
+				userEmail,
+			});
 			setOriginal(saveForm);
 			setDirty(false);
 			toast("Contact page saved — live in a few seconds", "ok");
@@ -136,12 +151,19 @@ export default function ContactPageEditor() {
 			<div style={{ height: headerH }} />
 
 			<div className="admin-card">
-				<div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 20, paddingBottom: 16, borderBottom: "1px solid var(--admin-border)" }}>
+				<div
+					style={{
+						display: "flex",
+						alignItems: "center",
+						justifyContent: "space-between",
+						marginBottom: 20,
+						paddingBottom: 16,
+						borderBottom: "1px solid var(--admin-border)",
+					}}
+				>
 					<h3 style={{ margin: 0 }}>{SECTION_LABELS[activeTab]}</h3>
 				</div>
-				{ActiveEditor && (
-					<ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />
-				)}
+				{ActiveEditor && <ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />}
 			</div>
 		</div>
 	);

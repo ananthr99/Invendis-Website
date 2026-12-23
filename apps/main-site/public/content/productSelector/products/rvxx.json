@@ -20,10 +20,7 @@
 	"dims": "110 x 60 x 95 mm (W x H x D)",
 	"weight": "390 gm",
 	"op_temp": "0-50°C",
-	"images": [
-		"/images/product-selector/rvxx/rvxx_1.webp",
-        "/images/product-selector/rvxx/rvxx_2.webp"
-	],
+	"images": ["/images/product-selector/rvxx/rvxx_1.webp", "/images/product-selector/rvxx/rvxx_2.webp"],
 	"use_cases": [
 		"M2M Communication & Remote Asset Connectivity",
 		"Transportation & Fleet Connectivity",
@@ -40,7 +37,10 @@
 	"hidden": false,
 	"hidden_fields": ["rs485", "rs232", "housing"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Gigabit Ports" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Gigabit Ports"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "4G/5G", "No. of Modems", "Part Number"],

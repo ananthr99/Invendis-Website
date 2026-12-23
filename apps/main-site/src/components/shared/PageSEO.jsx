@@ -21,7 +21,9 @@ export default function PageSEO({ title, description, path = "", image }) {
 		const fullTitle = title ? `${title} | INVENDIS Technologies` : "INVENDIS Technologies";
 		const canonicalUrl = absoluteUrl(path);
 		const ogImage = image
-			? (image.startsWith("http") ? image : absoluteUrl(image))
+			? image.startsWith("http")
+				? image
+				: absoluteUrl(image)
 			: absoluteUrl("/images/og-default.webp");
 
 		document.title = fullTitle;
@@ -78,16 +80,17 @@ function setBreadcrumb(path, pageTitle) {
 	segments.forEach((seg, i) => {
 		cumPath += "/" + seg;
 		const isLast = i === segments.length - 1;
-		const name = isLast && pageTitle
-			? pageTitle
-			: (SEGMENT_LABELS[seg] || seg.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase()));
+		const name =
+			isLast && pageTitle
+				? pageTitle
+				: SEGMENT_LABELS[seg] || seg.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
 		items.push({ position: i + 2, name, item: absoluteUrl(cumPath) });
 	});
 
 	const schema = {
 		"@context": "https://schema.org",
 		"@type": "BreadcrumbList",
-		"itemListElement": items.map(({ position, name, item }) => ({
+		itemListElement: items.map(({ position, name, item }) => ({
 			"@type": "ListItem",
 			position,
 			name,

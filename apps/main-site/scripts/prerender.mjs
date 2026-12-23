@@ -28,17 +28,17 @@ const ROUTES = [
 
 const MIME = {
 	".html": "text/html; charset=utf-8",
-	".js":   "text/javascript",
-	".css":  "text/css",
+	".js": "text/javascript",
+	".css": "text/css",
 	".json": "application/json",
-	".png":  "image/png",
-	".jpg":  "image/jpeg",
+	".png": "image/png",
+	".jpg": "image/jpeg",
 	".jpeg": "image/jpeg",
 	".webp": "image/webp",
-	".svg":  "image/svg+xml",
-	".woff2":"font/woff2",
+	".svg": "image/svg+xml",
+	".woff2": "font/woff2",
 	".woff": "font/woff",
-	".ico":  "image/x-icon",
+	".ico": "image/x-icon",
 };
 
 function startServer() {
@@ -55,12 +55,10 @@ function startServer() {
 
 			// Routes (no extension) → SPA shell
 			// Static assets (has extension) → serve directly
-			const filePath = ext
-				? join(DIST, urlPath)
-				: join(DIST, "index.html");
+			const filePath = ext ? join(DIST, urlPath) : join(DIST, "index.html");
 
 			if (existsSync(filePath)) {
-				res.setHeader("Content-Type", ext ? (MIME[ext] || "application/octet-stream") : MIME[".html"]);
+				res.setHeader("Content-Type", ext ? MIME[ext] || "application/octet-stream" : MIME[".html"]);
 				res.setHeader("Access-Control-Allow-Origin", "*");
 				res.end(readFileSync(filePath));
 			} else {

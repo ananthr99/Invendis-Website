@@ -17,9 +17,13 @@ export function AdminProvider({ children }) {
 	const [tokenStatus, setTokenStatus] = useState("unchecked"); // "unchecked" | "valid" | "invalid"
 
 	useEffect(() => {
-		if (!token) { setTokenStatus("unchecked"); return; }
+		if (!token) {
+			setTokenStatus("unchecked");
+			return;
+		}
 		setTokenStatus("unchecked");
-		github.testConnection(token)
+		github
+			.testConnection(token)
 			.then(() => setTokenStatus("valid"))
 			.catch(() => setTokenStatus("invalid"));
 	}, [token]);
@@ -60,7 +64,8 @@ export function AdminProvider({ children }) {
 	}
 	function showConflictModal() {
 		setConfirmState({
-			message: "Another editor saved this file while you were editing. Refresh the page to get the latest version, then re-apply your changes.",
+			message:
+				"Another editor saved this file while you were editing. Refresh the page to get the latest version, then re-apply your changes.",
 			onOk: () => window.location.reload(),
 			onCancel: null,
 			okLabel: "Reload page",
@@ -81,8 +86,20 @@ export function AdminProvider({ children }) {
 	}, []);
 
 	return (
-		<AdminContext.Provider value={{ token, saveToken, clearToken, toast, userEmail, setDirty, isDirty, showConfirm, showConflictModal, tokenStatus }}>
-
+		<AdminContext.Provider
+			value={{
+				token,
+				saveToken,
+				clearToken,
+				toast,
+				userEmail,
+				setDirty,
+				isDirty,
+				showConfirm,
+				showConflictModal,
+				tokenStatus,
+			}}
+		>
 			{children}
 
 			{toastMsg && <div className={`admin-toast admin-toast--${toastMsg.type}`}>{toastMsg.message}</div>}
@@ -92,10 +109,22 @@ export function AdminProvider({ children }) {
 					<div className="admin-modal">
 						<p>{confirmState.message}</p>
 						<div className="admin-modal-actions">
-							<button className="admin-btn admin-btn--ghost" onClick={() => { confirmState.onCancel?.(); setConfirmState(null); }}>
+							<button
+								className="admin-btn admin-btn--ghost"
+								onClick={() => {
+									confirmState.onCancel?.();
+									setConfirmState(null);
+								}}
+							>
 								{confirmState.cancelLabel ?? "Cancel"}
 							</button>
-							<button className="admin-btn admin-btn--danger" onClick={() => { confirmState.onOk(); setConfirmState(null); }}>
+							<button
+								className="admin-btn admin-btn--danger"
+								onClick={() => {
+									confirmState.onOk();
+									setConfirmState(null);
+								}}
+							>
 								{confirmState.okLabel ?? "Discard changes"}
 							</button>
 						</div>

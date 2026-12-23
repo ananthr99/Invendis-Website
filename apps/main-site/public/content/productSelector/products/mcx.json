@@ -20,28 +20,45 @@
 	"dims": "92 x 66 x 26 mm (H x W x D)",
 	"weight": "187 gm",
 	"op_temp": "0 ~ 70°C",
-	"images": [
-		"/images/product-selector/mcx/mcx.webp"
-	],
-	"use_cases": [
-		"Long-Distance Network Extension"
-	],
+	"images": ["/images/product-selector/mcx/mcx.webp"],
+	"use_cases": ["Long-Distance Network Extension"],
 	"datasheet": "/assets/datasheets/products/mcx/MCX_Datasheet.pdf",
 	"part_datasheets": {
-        "ISMC1-SD851G-S5": "contact_us",
-        "ISMC1-SD311G-10": "contact_us",
-        "SMC1-SD311G-20": "contact_us"
-    },
+		"ISMC1-SD851G-S5": "contact_us",
+		"ISMC1-SD311G-10": "contact_us",
+		"SMC1-SD311G-20": "contact_us"
+	},
 	"hidden": false,
 	"hidden_fields": ["cell", "cellular_gen", "wifi", "cpu", "ram", "storage", "ip", "ports", "os", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Description", "v": "10/100/1000 Base-T to 1000 Base-LX" },
-		{ "k": "Fiber Wavelength", "v": "1310 nm" },
-		{ "k": "Max Distance", "v": "10 km" },
-		{ "k": "Ports", "v": "1× RJ45 + 1× Fiber (Duplex SC)" },
-		{ "k": "Mode", "v": "Single-mode" },
-		{ "k": "Auto MDI Support", "v": "Yes" },
-		{ "k": "Humidity", "v": "5% to 90%" }
+		{
+			"k": "Description",
+			"v": "10/100/1000 Base-T to 1000 Base-LX"
+		},
+		{
+			"k": "Fiber Wavelength",
+			"v": "1310 nm"
+		},
+		{
+			"k": "Max Distance",
+			"v": "10 km"
+		},
+		{
+			"k": "Ports",
+			"v": "1× RJ45 + 1× Fiber (Duplex SC)"
+		},
+		{
+			"k": "Mode",
+			"v": "Single-mode"
+		},
+		{
+			"k": "Auto MDI Support",
+			"v": "Yes"
+		},
+		{
+			"k": "Humidity",
+			"v": "5% to 90%"
+		}
 	],
 	"variants": {
 		"headers": ["Interface", "Mode", "Max Distance", "Part Number"],

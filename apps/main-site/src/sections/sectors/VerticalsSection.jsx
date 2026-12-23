@@ -2,13 +2,23 @@ import { useState, useEffect } from "react";
 import SectorIcon from "./SectorIcon.jsx";
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
-function siteImg(path) { return path ? BASE + path : path; }
+function siteImg(path) {
+	return path ? BASE + path : path;
+}
 
 function CameraIcon({ className }) {
 	return (
 		<svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5}>
-			<path strokeLinecap="round" strokeLinejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z" />
-			<path strokeLinecap="round" strokeLinejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5z" />
+			<path
+				strokeLinecap="round"
+				strokeLinejoin="round"
+				d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"
+			/>
+			<path
+				strokeLinecap="round"
+				strokeLinejoin="round"
+				d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5z"
+			/>
 		</svg>
 	);
 }
@@ -28,8 +38,7 @@ function SectorImage({ image, label, height = 140 }) {
 			<div
 				className="flex items-center justify-center rounded-xl bg-brand-light"
 				style={{ aspectRatio: height >= 200 ? "16 / 6" : "16 / 9", marginBottom: "1.5rem" }}
-			>
-			</div>
+			></div>
 		);
 	}
 
@@ -62,15 +71,17 @@ function SectorImage({ image, label, height = 140 }) {
 			))}
 
 			{images.length > 1 && (
-				<div style={{
-					position: "absolute",
-					bottom: 8,
-					left: "50%",
-					transform: "translateX(-50%)",
-					display: "flex",
-					gap: 4,
-					zIndex: 1,
-				}}>
+				<div
+					style={{
+						position: "absolute",
+						bottom: 8,
+						left: "50%",
+						transform: "translateX(-50%)",
+						display: "flex",
+						gap: 4,
+						zIndex: 1,
+					}}
+				>
 					{images.map((_, i) => (
 						<button
 							key={i}
@@ -136,7 +147,6 @@ export default function VerticalsSection({ data }) {
 	return (
 		<section className="bg-brand-light px-4 py-20 sm:px-8">
 			<div className="mx-auto max-w-screen-2xl">
-
 				<div className="mb-12 text-center">
 					<p className="mb-3 text-[10px] font-semibold tracking-widest text-brand-red uppercase">{eyebrow}</p>
 					<h2 className="font-heading text-3xl font-bold text-brand-text sm:text-4xl">
@@ -146,7 +156,7 @@ export default function VerticalsSection({ data }) {
 					<p className="mx-auto mt-4 max-w-2xl text-brand-muted">{subtitle}</p>
 				</div>
 
-								<div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+				<div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
 					{items.map((item, i) => {
 						const isFirst = i === 0;
 						const isLast = i === items.length - 1;
@@ -179,10 +189,7 @@ export default function VerticalsSection({ data }) {
 								>
 									{item.name}
 								</h3>
-								<p
-									className="mt-2 leading-relaxed text-brand-muted"
-									style={{ fontSize: isFirst ? 15 : 14 }}
-								>
+								<p className="mt-2 leading-relaxed text-brand-muted" style={{ fontSize: isFirst ? 15 : 14 }}>
 									{item.description}
 								</p>
 								<Tags tags={item.tags} />

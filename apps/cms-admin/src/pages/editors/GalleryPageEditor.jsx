@@ -21,7 +21,10 @@ export default function GalleryPageEditor() {
 		loadedTokenRef.current = token;
 		setLoading(true);
 		loadPageContent(CONTENT_PATH, token)
-			.then((data) => { setOriginal(data); setForm(data); })
+			.then((data) => {
+				setOriginal(data);
+				setForm(data);
+			})
 			.catch((err) => toast(err.message, "err"))
 			.finally(() => setLoading(false));
 	}, [token]);
@@ -37,10 +40,12 @@ export default function GalleryPageEditor() {
 		const cleanForm = {
 			...form,
 			hero: form.hero ? { ...form.hero, _pendingUpload: undefined } : form.hero,
-			photoGallery: form.photoGallery ? {
-				...form.photoGallery,
-				items: (form.photoGallery.items ?? []).map(({ _pendingUpload, ...item }) => item),
-			} : form.photoGallery,
+			photoGallery: form.photoGallery
+				? {
+						...form.photoGallery,
+						items: (form.photoGallery.items ?? []).map(({ _pendingUpload, ...item }) => item),
+					}
+				: form.photoGallery,
 		};
 		setDirty(heroPending || itemsPending || JSON.stringify(original) !== JSON.stringify(cleanForm));
 	}, [form, original]);
@@ -62,7 +67,10 @@ export default function GalleryPageEditor() {
 			const heroPending = form.hero?._pendingUpload;
 			if (heroPending) {
 				toast("Uploading hero image…", "ok");
-				await uploadImage(`images/gallery/hero/${heroPending.filename}`, heroPending.base64, { token, message: "CMS: upload gallery hero background" });
+				await uploadImage(`images/gallery/hero/${heroPending.filename}`, heroPending.base64, {
+					token,
+					message: "CMS: upload gallery hero background",
+				});
 				saveForm = {
 					...saveForm,
 					hero: { ...saveForm.hero, image: `/images/gallery/hero/${heroPending.filename}`, _pendingUpload: undefined },
@@ -74,7 +82,10 @@ export default function GalleryPageEditor() {
 			for (const item of saveForm.photoGallery?.items ?? []) {
 				if (item._pendingUpload) {
 					toast(`Uploading "${item._pendingUpload.filename}"…`, "ok");
-					await uploadImage(`images/gallery/gallery/${item._pendingUpload.filename}`, item._pendingUpload.base64, { token, message: "CMS: upload gallery image" });
+					await uploadImage(`images/gallery/gallery/${item._pendingUpload.filename}`, item._pendingUpload.base64, {
+						token,
+						message: "CMS: upload gallery image",
+					});
 					const { _pendingUpload, ...rest } = item;
 					updatedItems.push({ ...rest, image: `/images/gallery/gallery/${item._pendingUpload.filename}` });
 				} else {
@@ -86,7 +97,14 @@ export default function GalleryPageEditor() {
 				photoGallery: { ...saveForm.photoGallery, items: updatedItems },
 			};
 
-			await savePageContent({ token, contentPath: CONTENT_PATH, before: original, after: saveForm, page: "Gallery", userEmail });
+			await savePageContent({
+				token,
+				contentPath: CONTENT_PATH,
+				before: original,
+				after: saveForm,
+				page: "Gallery",
+				userEmail,
+			});
 			setOriginal(saveForm);
 			setForm(saveForm);
 			setDirty(false);
@@ -152,9 +170,7 @@ export default function GalleryPageEditor() {
 				<div style={{ marginBottom: 20, paddingBottom: 16, borderBottom: "1px solid var(--admin-border)" }}>
 					<h3 style={{ margin: 0 }}>{SECTION_LABELS[activeTab]}</h3>
 				</div>
-				{ActiveEditor && (
-					<ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />
-				)}
+				{ActiveEditor && <ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />}
 			</div>
 		</div>
 	);

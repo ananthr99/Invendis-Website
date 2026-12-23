@@ -20,9 +20,7 @@
 	"dims": "190 x 30 x 100 mm (W x H x D)",
 	"weight": "520 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/rvcp/rvcp.webp"
-	],
+	"images": ["/images/product-selector/rvcp/rvcp.webp"],
 	"use_cases": [
 		"Primary WAN Failover for Retail & Branch Offices",
 		"Remote SCADA/Industrial Site Connectivity",
@@ -35,14 +33,21 @@
 	"hidden": false,
 	"hidden_fields": ["cell", "wifi", "ip", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Port", "v": "Gigabit Ethernet" },
-		{ "k": "SFP Ports", "v": "1" },
-		{ "k": "USB Port", "v": "1 x 3.0" }
+		{
+			"k": "Ethernet Port",
+			"v": "Gigabit Ethernet"
+		},
+		{
+			"k": "SFP Ports",
+			"v": "1"
+		},
+		{
+			"k": "USB Port",
+			"v": "1 x 3.0"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "Gen", "Modem", "Part Number"],
-		"rows": [
-			["—", "✓", "4G", "Single", "RVCP 04"]
-		]
+		"rows": [["—", "✓", "4G", "Single", "RVCP 04"]]
 	}
 }

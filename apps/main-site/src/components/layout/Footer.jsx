@@ -35,24 +35,26 @@ function TwitterXIcon() {
 }
 
 const SOCIAL_ICONS = {
-	linkedin:  { icon: <LinkedInIcon />,  label: "LinkedIn",    bg: "#0A66C2" },
-	instagram: { icon: <InstagramIcon />, label: "Instagram",   bg: "linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%)" },
-	facebook:  { icon: <FacebookIcon />,  label: "Facebook",    bg: "#1877F2" },
-	twitter:   { icon: <TwitterXIcon />,  label: "X / Twitter", bg: "#000000" },
+	linkedin: { icon: <LinkedInIcon />, label: "LinkedIn", bg: "#0A66C2" },
+	instagram: {
+		icon: <InstagramIcon />,
+		label: "Instagram",
+		bg: "linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%)",
+	},
+	facebook: { icon: <FacebookIcon />, label: "Facebook", bg: "#1877F2" },
+	twitter: { icon: <TwitterXIcon />, label: "X / Twitter", bg: "#000000" },
 };
-
 
 export default function Footer() {
 	const settings = useContent("siteSettings.json");
-	const groups   = settings?.footerLinks ?? [];
-	const contact  = settings?.contact ?? {};
-	const social   = settings?.social ?? {};
-	const year     = new Date().getFullYear();
+	const groups = settings?.footerLinks ?? [];
+	const contact = settings?.contact ?? {};
+	const social = settings?.social ?? {};
+	const year = new Date().getFullYear();
 
 	return (
 		<footer className="bg-brand-blue px-4 py-12 text-white sm:px-8">
 			<div className="mx-auto grid max-w-screen-2xl gap-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1.5fr]">
-
 				{/* Col 1: brand */}
 				<div className="sm:col-span-2 lg:col-span-1">
 					<div className="mb-4 flex items-center gap-4">
@@ -60,14 +62,16 @@ export default function Footer() {
 							src={publicUrl(settings?.logo?.srcDark ?? settings?.logo?.src ?? "/invendis_logo.webp")}
 							alt={settings?.logo?.alt ?? "INVENDIS"}
 							className="h-9 w-auto brightness-0 invert"
-							width="135" height="36"
+							width="135"
+							height="36"
 						/>
 						{settings?.silboBadge?.src && (
 							<img
 								src={publicUrl("/silbo_logo.webp")}
 								alt={settings.silboBadge.label ?? "SILBO"}
 								className="h-9 w-auto brightness-0 invert"
-								width="281" height="80"
+								width="281"
+								height="80"
 							/>
 						)}
 					</div>
@@ -77,7 +81,8 @@ export default function Footer() {
 							src={publicUrl("/make_in_india.webp")}
 							alt={settings.makeInIndiaBadge.alt ?? "Make in India"}
 							className="mt-2 h-10 w-auto brightness-0 invert"
-							width="40" height="40"
+							width="40"
+							height="40"
 						/>
 					)}
 					<p className="text-xs text-white/70">{settings?.footerMadeInIndia}</p>
@@ -107,9 +112,7 @@ export default function Footer() {
 				{/* Cols 2–4: link groups */}
 				{groups.map((group) => (
 					<div key={group.title}>
-						<p className="mb-4 text-xs font-semibold uppercase tracking-widest text-brand-red">
-							{group.title}
-						</p>
+						<p className="mb-4 text-xs font-semibold uppercase tracking-widest text-brand-red">{group.title}</p>
 						<ul className="space-y-2">
 							{(group.links ?? []).map((link) => (
 								<li key={link.label}>
@@ -124,50 +127,65 @@ export default function Footer() {
 
 				{/* Col 5: contact */}
 				<div>
-					<p className="mb-4 text-xs font-semibold uppercase tracking-widest text-brand-red">
-						Contact Us
-					</p>
+					<p className="mb-4 text-xs font-semibold uppercase tracking-widest text-brand-red">Contact Us</p>
 					<ul className="space-y-2 text-sm">
 						{contact.email && (
 							<li>
-								<a href={`mailto:${contact.email}`} className="font-semibold text-white transition-colors hover:text-white/80">
+								<a
+									href={`mailto:${contact.email}`}
+									className="font-semibold text-white transition-colors hover:text-white/80"
+								>
 									{contact.email}
 								</a>
 							</li>
 						)}
 						{contact.phone && (
 							<li>
-								<a href={`tel:${contact.phone}`} className="font-semibold text-white transition-colors hover:text-white/80">
+								<a
+									href={`tel:${contact.phone}`}
+									className="font-semibold text-white transition-colors hover:text-white/80"
+								>
 									{contact.phone}
 								</a>
 							</li>
 						)}
-						{contact.address && (
-							<li className="leading-relaxed text-white/60">{contact.address}</li>
-						)}
+						{contact.address && <li className="leading-relaxed text-white/60">{contact.address}</li>}
 						{contact.website && (
 							<li>
-								<a href={`https://${contact.website}`} target="_blank" rel="noreferrer" className="text-white/60 transition-colors hover:text-white">
+								<a
+									href={`https://${contact.website}`}
+									target="_blank"
+									rel="noreferrer"
+									className="text-white/60 transition-colors hover:text-white"
+								>
 									{contact.website}
 								</a>
 							</li>
 						)}
 						{contact.websiteAlt && (
 							<li>
-								<a href={`https://${contact.websiteAlt}`} target="_blank" rel="noreferrer" className="text-white/60 transition-colors hover:text-white">
+								<a
+									href={`https://${contact.websiteAlt}`}
+									target="_blank"
+									rel="noreferrer"
+									className="text-white/60 transition-colors hover:text-white"
+								>
 									{contact.websiteAlt}
 								</a>
 							</li>
 						)}
 					</ul>
 				</div>
-
 			</div>
 
 			<div className="mx-auto mt-10 flex max-w-screen-2xl flex-wrap items-center gap-x-6 gap-y-2 border-t border-white/10 pt-6 text-xs text-white/60">
 				<span>&copy; {year} Invendis Technologies India Private Limited. All rights reserved.</span>
-				<Link to="/privacy" className="transition-colors hover:text-white/70">Privacy Policy</Link>
-				<Link to="/terms" className="transition-colors hover:text-white/70">Terms of Use</Link>
+				<Link to="/privacy" className="transition-colors hover:text-white/70">
+					Privacy Policy
+				</Link>
+				<Link to="/terms" className="transition-colors hover:text-white/70">
+					Terms of Use
+				</Link>
 			</div>
 		</footer>
 	);

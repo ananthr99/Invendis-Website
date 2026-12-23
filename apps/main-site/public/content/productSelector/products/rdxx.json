@@ -20,9 +20,7 @@
 	"dims": "123.2 x 28 x 120.6 mm (W x H x D)",
 	"weight": "370 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/rdxx/rdxx.webp"
-	],
+	"images": ["/images/product-selector/rdxx/rdxx.webp"],
 	"use_cases": [
 		"Smart Transportation Connectivity",
 		"Smart Infrastructure & Utility Monitoring",
@@ -32,7 +30,7 @@
 	"part_datasheets": {
 		"RD44-A": "/assets/datasheets/products/rdxx/rd44-A_Datasheet.pdf",
 		"RD04-A": "/assets/datasheets/products/rdxx/rd04-A_Datasheet.pdf",
-		"RD44-B":"/assets/datasheets/products/rdxx/rd44-B_Datasheet.pdf",
+		"RD44-B": "/assets/datasheets/products/rdxx/rd44-B_Datasheet.pdf",
 		"RD04-B": "/assets/datasheets/products/rdxx/rd04-B_Datasheet.pdf",
 		"RD44-C": "/assets/datasheets/products/rdxx/rd44-C_Datasheet.pdf",
 		"RD04-C": "/assets/datasheets/products/rdxx/rd04-C_Datasheet.pdf",
@@ -42,8 +40,14 @@
 	"hidden": false,
 	"hidden_fields": ["ip", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Fast Ethernet" },
-		{ "k": "RS 485", "v": "1" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Fast Ethernet"
+		},
+		{
+			"k": "RS 485",
+			"v": "1"
+		}
 	],
 	"variants": {
 		"headers": ["Wi-Fi", "Cellular", "4G/5G", "RS485", "RS232", "Gateway SW", "Part Number"],

@@ -7,17 +7,40 @@ import ProductForm from "../../sections/product-selector/ProductForm.jsx";
 
 const INDEX_PATH = "productSelector/_index.json";
 
-function productPath(id) { return `productSelector/products/${id}.json`; }
+function productPath(id) {
+	return `productSelector/products/${id}.json`;
+}
 
 const EMPTY_PRODUCT = {
-	id: "", name: "", cat: "", order: 0, hidden: false, desc: "",
-	cpu: "-", ram: "-", storage: "-", cell: "-",
-	cellular_gen: "-", wifi: "-", rs485: "-", rs232: "-",
-	ip: "", power: "-", ports: "-", os: "-",
-	housing: "-", dims: "-", weight: "-", op_temp: "-",
-	images: [], use_cases: [],
-	datasheet: null, part_datasheets: {},
-	hidden_fields: [], additional_specs: [], variants: null,
+	id: "",
+	name: "",
+	cat: "",
+	order: 0,
+	hidden: false,
+	desc: "",
+	cpu: "-",
+	ram: "-",
+	storage: "-",
+	cell: "-",
+	cellular_gen: "-",
+	wifi: "-",
+	rs485: "-",
+	rs232: "-",
+	ip: "",
+	power: "-",
+	ports: "-",
+	os: "-",
+	housing: "-",
+	dims: "-",
+	weight: "-",
+	op_temp: "-",
+	images: [],
+	use_cases: [],
+	datasheet: null,
+	part_datasheets: {},
+	hidden_fields: [],
+	additional_specs: [],
+	variants: null,
 };
 
 export default function ProductSelectorEditor() {
@@ -45,15 +68,18 @@ export default function ProductSelectorEditor() {
 		setLoading(true);
 		setLoadError(null);
 		loadPageContent(INDEX_PATH, token)
-			.then(data => setIndex(data))
-			.catch(err => { setLoadError(err.message); toast(err.message, "err"); })
+			.then((data) => setIndex(data))
+			.catch((err) => {
+				setLoadError(err.message);
+				toast(err.message, "err");
+			})
 			.finally(() => setLoading(false));
 	}, [token]);
 
 	useEffect(() => {
 		if (!product || !originalProduct) return;
 		const { _pendingImages, _pendingDatasheets, ...clean } = product;
-		const hasPending = (product._pendingImages?.length > 0) || (product._pendingDatasheets?.length > 0);
+		const hasPending = product._pendingImages?.length > 0 || product._pendingDatasheets?.length > 0;
 		setDirty(hasPending || JSON.stringify(originalProduct) !== JSON.stringify(clean));
 	}, [product, originalProduct]);
 
@@ -73,7 +99,7 @@ export default function ProductSelectorEditor() {
 	}
 
 	function openNew() {
-		const nextOrder = Math.max(0, ...((index?.products ?? []).map(p => p.order || 0))) + 1;
+		const nextOrder = Math.max(0, ...(index?.products ?? []).map((p) => p.order || 0)) + 1;
 		const blank = { ...EMPTY_PRODUCT, order: nextOrder, cat: index?.cats?.[0] ?? "" };
 		setProduct(blank);
 		setOriginalProduct(blank);
@@ -96,9 +122,15 @@ export default function ProductSelectorEditor() {
 
 	async function handleSave() {
 		if (!product) return;
-		if (!product.id.trim()) { toast("Product ID is required", "err"); return; }
-		if (!product.name.trim()) { toast("Product name is required", "err"); return; }
-		if (view === "new" && index.products.some(p => p.id === product.id.trim())) {
+		if (!product.id.trim()) {
+			toast("Product ID is required", "err");
+			return;
+		}
+		if (!product.name.trim()) {
+			toast("Product name is required", "err");
+			return;
+		}
+		if (view === "new" && index.products.some((p) => p.id === product.id.trim())) {
 			toast(`A product with ID "${product.id.trim()}" already exists`, "err");
 			return;
 		}
@@ -159,15 +191,19 @@ export default function ProductSelectorEditor() {
 				image: cleanProduct.images?.[0] ?? "",
 				use_cases: cleanProduct.use_cases ?? [],
 			};
-			const idx = newIndex.products.findIndex(pr => pr.id === cleanProduct.id);
+			const idx = newIndex.products.findIndex((pr) => pr.id === cleanProduct.id);
 			if (idx >= 0) newIndex.products[idx] = cardEntry;
 			else newIndex.products.push(cardEntry);
 			newIndex.products.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
 
 			await savePageContent({
-				token, contentPath: INDEX_PATH,
-				before: index, after: newIndex,
-				page: "Product Selector", section: "_index", userEmail,
+				token,
+				contentPath: INDEX_PATH,
+				before: index,
+				after: newIndex,
+				page: "Product Selector",
+				section: "_index",
+				userEmail,
 			});
 
 			setIndex(newIndex);
@@ -186,15 +222,24 @@ export default function ProductSelectorEditor() {
 	async function handleDelete(id) {
 		setSaving(true);
 		try {
-			const newIndex = { ...index, products: index.products.filter(p => p.id !== id) };
-			await savePageContent({ token, contentPath: INDEX_PATH, before: index, after: newIndex, page: "Product Selector", section: "_index", userEmail });
+			const newIndex = { ...index, products: index.products.filter((p) => p.id !== id) };
+			await savePageContent({
+				token,
+				contentPath: INDEX_PATH,
+				before: index,
+				after: newIndex,
+				page: "Product Selector",
+				section: "_index",
+				userEmail,
+			});
 
 			const mainSrc = `apps/main-site/public/content/productSelector/products/${id}.json`;
 			const liveSrc = `content/productSelector/products/${id}.json`;
 			const mSha = await github.getFileSha(mainSrc, { branch: "main", token });
 			if (mSha) await github.deleteFile(mainSrc, mSha, { message: `CMS: delete product ${id}`, branch: "main", token });
 			const lSha = await github.getFileSha(liveSrc, { branch: LIVE_BRANCH, token });
-			if (lSha) await github.deleteFile(liveSrc, lSha, { message: `CMS: delete product ${id}`, branch: LIVE_BRANCH, token });
+			if (lSha)
+				await github.deleteFile(liveSrc, lSha, { message: `CMS: delete product ${id}`, branch: LIVE_BRANCH, token });
 
 			setIndex(newIndex);
 			setConfirmDelete(null);
@@ -211,7 +256,15 @@ export default function ProductSelectorEditor() {
 		setSaving(true);
 		try {
 			const newIndex = { ...index, cats, catColors };
-			await savePageContent({ token, contentPath: INDEX_PATH, before: index, after: newIndex, page: "Product Selector", section: "categories", userEmail });
+			await savePageContent({
+				token,
+				contentPath: INDEX_PATH,
+				before: index,
+				after: newIndex,
+				page: "Product Selector",
+				section: "categories",
+				userEmail,
+			});
 			setIndex(newIndex);
 			toast("Categories saved", "ok");
 		} catch (err) {
@@ -223,31 +276,55 @@ export default function ProductSelectorEditor() {
 
 	if (!token) return <p style={{ color: "var(--admin-muted)" }}>Enter a GitHub token in Setup first.</p>;
 	if (loading) return <p style={{ color: "var(--admin-muted)" }}>Loading product index…</p>;
-	
-	if (!index) return (
-		<div style={{ padding: 40, textAlign: "center" }}>
-			<p style={{ color: "var(--admin-red)", marginBottom: 8, fontWeight: 600 }}>
-				Failed to load product index
-			</p>
-			<p style={{ color: "var(--admin-muted)", fontSize: 13, marginBottom: 20 }}>
-				{loadError ?? "Unknown error"}
-			</p>
-			<button
-				className="admin-btn admin-btn--primary"
-				onClick={() => { loadedRef.current = null; setLoading(true); setLoadError(null); loadPageContent(INDEX_PATH, token).then(setIndex).catch(err => { setLoadError(err.message); toast(err.message, "err"); }).finally(() => setLoading(false)); }}
-			>
-				Retry
-			</button>
-		</div>
-	);
+
+	if (!index)
+		return (
+			<div style={{ padding: 40, textAlign: "center" }}>
+				<p style={{ color: "var(--admin-red)", marginBottom: 8, fontWeight: 600 }}>Failed to load product index</p>
+				<p style={{ color: "var(--admin-muted)", fontSize: 13, marginBottom: 20 }}>{loadError ?? "Unknown error"}</p>
+				<button
+					className="admin-btn admin-btn--primary"
+					onClick={() => {
+						loadedRef.current = null;
+						setLoading(true);
+						setLoadError(null);
+						loadPageContent(INDEX_PATH, token)
+							.then(setIndex)
+							.catch((err) => {
+								setLoadError(err.message);
+								toast(err.message, "err");
+							})
+							.finally(() => setLoading(false));
+					}}
+				>
+					Retry
+				</button>
+			</div>
+		);
 
 	const isEdit = view === "edit" || view === "new";
 
 	return (
 		<div>
-			<div ref={headerRef} style={{ position: "fixed", top: 56, left: 220, right: 0, zIndex: 50, background: "var(--admin-bg)", padding: "16px 40px 12px", boxShadow: "0 2px 8px rgba(0,0,0,0.07)" }}>
+			<div
+				ref={headerRef}
+				style={{
+					position: "fixed",
+					top: 56,
+					left: 220,
+					right: 0,
+					zIndex: 50,
+					background: "var(--admin-bg)",
+					padding: "16px 40px 12px",
+					boxShadow: "0 2px 8px rgba(0,0,0,0.07)",
+				}}
+			>
 				<div style={{ display: "flex", alignItems: "center", gap: 12 }}>
-					{isEdit && <button className="admin-btn admin-btn--ghost" onClick={goBack}>← Back</button>}
+					{isEdit && (
+						<button className="admin-btn admin-btn--ghost" onClick={goBack}>
+							← Back
+						</button>
+					)}
 					<h2 style={{ margin: 0, flex: 1 }}>
 						Product Selector
 						{isEdit && product && (
@@ -256,25 +333,57 @@ export default function ProductSelectorEditor() {
 							</span>
 						)}
 					</h2>
-					{isEdit
-						? <button className="admin-btn admin-btn--primary" onClick={handleSave} disabled={saving}>{saving ? "Saving…" : "Save product"}</button>
-						: <button className="admin-btn admin-btn--primary" onClick={openNew}>+ New product</button>
-					}
+					{isEdit ? (
+						<button className="admin-btn admin-btn--primary" onClick={handleSave} disabled={saving}>
+							{saving ? "Saving…" : "Save product"}
+						</button>
+					) : (
+						<button className="admin-btn admin-btn--primary" onClick={openNew}>
+							+ New product
+						</button>
+					)}
 				</div>
 			</div>
 
 			<div style={{ height: headerH }} />
 
 			{confirmDelete && (
-				<div style={{ position: "fixed", inset: 0, background: "rgba(0,0,0,0.5)", zIndex: 200, display: "flex", alignItems: "center", justifyContent: "center" }}>
-					<div style={{ background: "white", borderRadius: 12, padding: 28, maxWidth: 380, width: "90%", boxShadow: "0 8px 32px rgba(0,0,0,0.2)" }}>
+				<div
+					style={{
+						position: "fixed",
+						inset: 0,
+						background: "rgba(0,0,0,0.5)",
+						zIndex: 200,
+						display: "flex",
+						alignItems: "center",
+						justifyContent: "center",
+					}}
+				>
+					<div
+						style={{
+							background: "white",
+							borderRadius: 12,
+							padding: 28,
+							maxWidth: 380,
+							width: "90%",
+							boxShadow: "0 8px 32px rgba(0,0,0,0.2)",
+						}}
+					>
 						<h3 style={{ margin: "0 0 8px" }}>Delete product?</h3>
 						<p style={{ margin: "0 0 20px", color: "var(--admin-muted)", fontSize: 13 }}>
-							<strong>{confirmDelete.name}</strong> ({confirmDelete.id}) will be permanently removed from the index and its JSON deleted from the repository. Images and datasheets are not deleted.
+							<strong>{confirmDelete.name}</strong> ({confirmDelete.id}) will be permanently removed from the index and
+							its JSON deleted from the repository. Images and datasheets are not deleted.
 						</p>
 						<div style={{ display: "flex", gap: 8, justifyContent: "flex-end" }}>
-							<button className="admin-btn admin-btn--ghost" onClick={() => setConfirmDelete(null)}>Cancel</button>
-							<button className="admin-btn admin-btn--primary" style={{ background: "var(--admin-red)" }} onClick={() => handleDelete(confirmDelete.id)} disabled={saving}>
+							<button className="admin-btn admin-btn--ghost" onClick={() => setConfirmDelete(null)}>
+								Cancel
+							</button>
+							<button
+								className="admin-btn admin-btn--primary"
+								style={{ background: "var(--admin-red)" }}
+								onClick={() => handleDelete(confirmDelete.id)}
+								disabled={saving}
+							>
 								{saving ? "Deleting…" : "Delete"}
 							</button>
 						</div>
@@ -286,14 +395,20 @@ export default function ProductSelectorEditor() {
 				<ProductList
 					index={index}
 					onEdit={openEdit}
-					onDelete={id => setConfirmDelete(index.products.find(p => p.id === id))}
+					onDelete={(id) => setConfirmDelete(index.products.find((p) => p.id === id))}
 					onSaveCats={handleSaveCats}
 					saving={saving}
 				/>
 			) : productLoading ? (
 				<p style={{ color: "var(--admin-muted)", padding: 40 }}>Loading product…</p>
 			) : product ? (
-				<ProductForm product={product} cats={index.cats ?? []} isNew={view === "new"} onChange={setProduct} headerH={headerH}/>
+				<ProductForm
+					product={product}
+					cats={index.cats ?? []}
+					isNew={view === "new"}
+					onChange={setProduct}
+					headerH={headerH}
+				/>
 			) : null}
 		</div>
 	);

@@ -3,17 +3,17 @@ import { useMsal } from "@azure/msal-react";
 import { useAdmin } from "../context/AdminContext.jsx";
 
 const CONTENT_LINKS = [
-	{ path: "/content/home",             label: "Home" },
-	{ path: "/content/sectors",          label: "Sectors" },
-	{ path: "/content/products",         label: "Products" },
+	{ path: "/content/home", label: "Home" },
+	{ path: "/content/sectors", label: "Sectors" },
+	{ path: "/content/products", label: "Products" },
 	{ path: "/content/product-selector", label: "Product Selector" },
-	{ path: "/content/silbo",            label: "SILBO" },
-	{ path: "/content/case-studies",     label: "Case Studies" },
-	{ path: "/content/resources",        label: "Resources" },
-	{ path: "/content/company",          label: "Company" },
-	{ path: "/content/gallery",          label: "Gallery" },
-	{ path: "/content/careers",          label: "Careers" },
-	{ path: "/content/contact",          label: "Contact" },
+	{ path: "/content/silbo", label: "SILBO" },
+	{ path: "/content/case-studies", label: "Case Studies" },
+	{ path: "/content/resources", label: "Resources" },
+	{ path: "/content/company", label: "Company" },
+	{ path: "/content/gallery", label: "Gallery" },
+	{ path: "/content/careers", label: "Careers" },
+	{ path: "/content/contact", label: "Contact" },
 ];
 
 export default function Dashboard() {
@@ -27,10 +27,7 @@ export default function Dashboard() {
 		return (e) => {
 			if (isDirty()) {
 				e.preventDefault();
-				showConfirm(
-					"You have unsaved changes. Discard them and continue?",
-					() => navigate(to)
-				);
+				showConfirm("You have unsaved changes. Discard them and continue?", () => navigate(to));
 			}
 		};
 	}
@@ -45,14 +42,9 @@ export default function Dashboard() {
 
 	return (
 		<div className="admin-shell">
-
 			<header className="admin-topnav">
 				<div className="admin-topnav-left">
-					<img
-						src={`${import.meta.env.BASE_URL}invendis_logo.webp`}
-						alt="INVENDIS"
-						className="admin-topnav-logo"
-					/>
+					<img src={`${import.meta.env.BASE_URL}invendis_logo.webp`} alt="INVENDIS" className="admin-topnav-logo" />
 					<span className="admin-topnav-title">Invendis Admin</span>
 				</div>
 				<div className="admin-topnav-right">
@@ -68,16 +60,25 @@ export default function Dashboard() {
 						</a>
 					)}
 					<span className="admin-user-name">{displayName}</span>
-					<span style={{
-						display: "inline-flex", alignItems: "center", gap: 5,
-						fontSize: 12, fontWeight: 500,
-						color: tokenStatus === "valid" ? "#16a34a" : tokenStatus === "invalid" ? "#dc2626" : "#9ca3af"
-					}}>
-						<span style={{
-							width: 8, height: 8, borderRadius: "50%",
-							background: tokenStatus === "valid" ? "#16a34a" : tokenStatus === "invalid" ? "#dc2626" : "#d1d5db",
-							display: "inline-block"
-						}} />
+					<span
+						style={{
+							display: "inline-flex",
+							alignItems: "center",
+							gap: 5,
+							fontSize: 12,
+							fontWeight: 500,
+							color: tokenStatus === "valid" ? "#16a34a" : tokenStatus === "invalid" ? "#dc2626" : "#9ca3af",
+						}}
+					>
+						<span
+							style={{
+								width: 8,
+								height: 8,
+								borderRadius: "50%",
+								background: tokenStatus === "valid" ? "#16a34a" : tokenStatus === "invalid" ? "#dc2626" : "#d1d5db",
+								display: "inline-block",
+							}}
+						/>
 						{tokenStatus === "valid" ? "Connected" : tokenStatus === "invalid" ? "Invalid token" : "Not verified"}
 					</span>
 					<button className="admin-btn admin-btn--ghost" onClick={handleSignOut}>
@@ -133,7 +134,6 @@ export default function Dashboard() {
 					<Outlet />
 				</main>
 			</div>
-
 		</div>
 	);
 }

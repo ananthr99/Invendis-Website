@@ -36,25 +36,88 @@ const SPEC_FIELDS = [
 
 function ImageCarousel({ images, name }) {
 	const [idx, setIdx] = useState(0);
-	if (!images?.length) return (
-		<div style={{ height: 260, background: "#f3f4f6", borderRadius: 12, display: "flex", alignItems: "center", justifyContent: "center" }}>
-			<span style={{ color: "#9ca3af", fontSize: 13 }}>No image available</span>
-		</div>
-	);
+	if (!images?.length)
+		return (
+			<div
+				style={{
+					height: 260,
+					background: "#f3f4f6",
+					borderRadius: 12,
+					display: "flex",
+					alignItems: "center",
+					justifyContent: "center",
+				}}
+			>
+				<span style={{ color: "#9ca3af", fontSize: 13 }}>No image available</span>
+			</div>
+		);
 	return (
 		<div>
-			<div style={{ height: 260, background: "#f8f9fa", borderRadius: 12, overflow: "hidden", display: "flex", alignItems: "center", justifyContent: "center", padding: "1.5rem", position: "relative" }}>
-				<img src={images[idx].startsWith("http") ? images[idx] : `${BASE}${images[idx]}`} alt={name || "Product Image"} loading="lazy" style={{ maxHeight: "100%", maxWidth: "100%", objectFit: "contain" }} />
+			<div
+				style={{
+					height: 260,
+					background: "#f8f9fa",
+					borderRadius: 12,
+					overflow: "hidden",
+					display: "flex",
+					alignItems: "center",
+					justifyContent: "center",
+					padding: "1.5rem",
+					position: "relative",
+				}}
+			>
+				<img
+					src={images[idx].startsWith("http") ? images[idx] : `${BASE}${images[idx]}`}
+					alt={name || "Product Image"}
+					loading="lazy"
+					style={{ maxHeight: "100%", maxWidth: "100%", objectFit: "contain" }}
+				/>
 				{images.length > 1 && (
 					<>
 						<button
-							onClick={() => setIdx(i => (i - 1 + images.length) % images.length)}
-							style={{ position: "absolute", left: 8, top: "50%", transform: "translateY(-50%)", background: "rgba(255,255,255,0.9)", border: "none", borderRadius: "50%", width: 30, height: 30, cursor: "pointer", fontSize: 18, display: "flex", alignItems: "center", justifyContent: "center", color: "#374151" }}
-						>‹</button>
+							onClick={() => setIdx((i) => (i - 1 + images.length) % images.length)}
+							style={{
+								position: "absolute",
+								left: 8,
+								top: "50%",
+								transform: "translateY(-50%)",
+								background: "rgba(255,255,255,0.9)",
+								border: "none",
+								borderRadius: "50%",
+								width: 30,
+								height: 30,
+								cursor: "pointer",
+								fontSize: 18,
+								display: "flex",
+								alignItems: "center",
+								justifyContent: "center",
+								color: "#374151",
+							}}
+						>
+							‹
+						</button>
 						<button
-							onClick={() => setIdx(i => (i + 1) % images.length)}
-							style={{ position: "absolute", right: 8, top: "50%", transform: "translateY(-50%)", background: "rgba(255,255,255,0.9)", border: "none", borderRadius: "50%", width: 30, height: 30, cursor: "pointer", fontSize: 18, display: "flex", alignItems: "center", justifyContent: "center", color: "#374151" }}
-						>›</button>
+							onClick={() => setIdx((i) => (i + 1) % images.length)}
+							style={{
+								position: "absolute",
+								right: 8,
+								top: "50%",
+								transform: "translateY(-50%)",
+								background: "rgba(255,255,255,0.9)",
+								border: "none",
+								borderRadius: "50%",
+								width: 30,
+								height: 30,
+								cursor: "pointer",
+								fontSize: 18,
+								display: "flex",
+								alignItems: "center",
+								justifyContent: "center",
+								color: "#374151",
+							}}
+						>
+							›
+						</button>
 					</>
 				)}
 			</div>
@@ -64,7 +127,16 @@ function ImageCarousel({ images, name }) {
 						<button
 							key={i}
 							onClick={() => setIdx(i)}
-							style={{ width: i === idx ? 18 : 6, height: 6, borderRadius: 3, border: "none", background: i === idx ? "#0B123C" : "#d1d5db", padding: 0, cursor: "pointer", transition: "all 0.2s" }}
+							style={{
+								width: i === idx ? 18 : 6,
+								height: 6,
+								borderRadius: 3,
+								border: "none",
+								background: i === idx ? "#0B123C" : "#d1d5db",
+								padding: 0,
+								cursor: "pointer",
+								transition: "all 0.2s",
+							}}
 						/>
 					))}
 				</div>
@@ -80,11 +152,33 @@ function VariantsTable({ variants, part_datasheets }) {
 			<table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13, minWidth: 480 }}>
 				<thead>
 					<tr style={{ background: "#f3f4f6" }}>
-						{headers.map(h => (
-							<th key={h} style={{ padding: "8px 12px", textAlign: "left", fontWeight: 600, color: "#374151", borderBottom: "1px solid #e5e7eb", whiteSpace: "nowrap" }}>{h}</th>
+						{headers.map((h) => (
+							<th
+								key={h}
+								style={{
+									padding: "8px 12px",
+									textAlign: "left",
+									fontWeight: 600,
+									color: "#374151",
+									borderBottom: "1px solid #e5e7eb",
+									whiteSpace: "nowrap",
+								}}
+							>
+								{h}
+							</th>
 						))}
 						{showDatasheetCol && (
-							<th style={{ padding: "8px 12px", textAlign: "left", fontWeight: 600, color: "#374151", borderBottom: "1px solid #e5e7eb" }}>Datasheet</th>
+							<th
+								style={{
+									padding: "8px 12px",
+									textAlign: "left",
+									fontWeight: 600,
+									color: "#374151",
+									borderBottom: "1px solid #e5e7eb",
+								}}
+							>
+								Datasheet
+							</th>
 						)}
 					</tr>
 				</thead>
@@ -95,23 +189,54 @@ function VariantsTable({ variants, part_datasheets }) {
 						return (
 							<tr key={i} style={{ borderBottom: "1px solid #f3f4f6" }}>
 								{row.map((cell, j) => (
-									<td key={j} style={{ padding: "8px 12px", color: cell === "✓" ? "#15803D" : cell === "—" ? "#9ca3af" : "#1f2937", fontWeight: cell === "✓" ? 700 : 400 }}>
+									<td
+										key={j}
+										style={{
+											padding: "8px 12px",
+											color: cell === "✓" ? "#15803D" : cell === "—" ? "#9ca3af" : "#1f2937",
+											fontWeight: cell === "✓" ? 700 : 400,
+										}}
+									>
 										{cell}
 									</td>
 								))}
 								{showDatasheetCol && (
 									<td style={{ padding: "8px 12px" }}>
-										{ds === "contact_us"
-											? <span style={{ fontSize: 12, color: "#E63946", fontWeight: 600 }}>Contact Us</span>
-											: ds
-												? <a href={ds.startsWith("http") ? ds : `${BASE}${ds}`} target="_blank" rel="noopener noreferrer" style={{ fontSize: 12, color: "#1260A8", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 4 }}>
-													<svg style={{ width: 13, height: 13 }} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5}>
-														<path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
-													</svg>
-													PDF
-												</a>
-												: <span style={{ fontSize: 12, color: "#9ca3af" }}>—</span>
-										}
+										{ds === "contact_us" ? (
+											<span style={{ fontSize: 12, color: "#E63946", fontWeight: 600 }}>Contact Us</span>
+										) : ds ? (
+											<a
+												href={ds.startsWith("http") ? ds : `${BASE}${ds}`}
+												target="_blank"
+												rel="noopener noreferrer"
+												style={{
+													fontSize: 12,
+													color: "#1260A8",
+													fontWeight: 600,
+													textDecoration: "none",
+													display: "inline-flex",
+													alignItems: "center",
+													gap: 4,
+												}}
+											>
+												<svg
+													style={{ width: 13, height: 13 }}
+													viewBox="0 0 24 24"
+													fill="none"
+													stroke="currentColor"
+													strokeWidth={2.5}
+												>
+													<path
+														strokeLinecap="round"
+														strokeLinejoin="round"
+														d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"
+													/>
+												</svg>
+												PDF
+											</a>
+										) : (
+											<span style={{ fontSize: 12, color: "#9ca3af" }}>—</span>
+										)}
 									</td>
 								)}
 							</tr>
@@ -122,7 +247,6 @@ function VariantsTable({ variants, part_datasheets }) {
 		</div>
 	);
 }
-
 
 function injectSchema(id, schema) {
 	let tag = document.querySelector(`script[data-schema="${id}"]`);
@@ -141,17 +265,23 @@ export default function ProductModal({ id, onClose, onCompare, isCompared, compa
 	const d = product ?? {};
 	const colors = catColors?.[d.cat] ?? CAT_COLORS[d.cat] ?? CAT_COLORS.Other;
 
-	useEffect(() => { setTab("specs"); }, [id]);
+	useEffect(() => {
+		setTab("specs");
+	}, [id]);
 
 	useEffect(() => {
-		function onKey(e) { if (e.key === "Escape") onClose(); }
+		function onKey(e) {
+			if (e.key === "Escape") onClose();
+		}
 		window.addEventListener("keydown", onKey);
 		return () => window.removeEventListener("keydown", onKey);
 	}, [onClose]);
 
 	useEffect(() => {
 		document.body.style.overflow = "hidden";
-		return () => { document.body.style.overflow = ""; };
+		return () => {
+			document.body.style.overflow = "";
+		};
 	}, []);
 
 	useEffect(() => {
@@ -159,13 +289,13 @@ export default function ProductModal({ id, onClose, onCompare, isCompared, compa
 		injectSchema("ld-product", {
 			"@context": "https://schema.org",
 			"@type": "Product",
-			"name": product.name,
-			"description": product.desc,
-			"image": (product.images ?? []).map(img => absoluteUrl(img)),
-			"brand": { "@type": "Brand", "name": "INVENDIS" },
-			"url": absoluteUrl(`/products/product-selector/${product.id}`),
-			"sku": product.id,
-			"category": product.cat,
+			name: product.name,
+			description: product.desc,
+			image: (product.images ?? []).map((img) => absoluteUrl(img)),
+			brand: { "@type": "Brand", name: "INVENDIS" },
+			url: absoluteUrl(`/products/product-selector/${product.id}`),
+			sku: product.id,
+			category: product.cat,
 		});
 		return () => {
 			document.querySelector('script[data-schema="ld-product"]')?.remove();
@@ -173,8 +303,8 @@ export default function ProductModal({ id, onClose, onCompare, isCompared, compa
 	}, [product]);
 
 	const hidden = new Set(d.hidden_fields ?? []);
-	const visibleSpecs = SPEC_FIELDS.filter(f => !hidden.has(f.key));
-	const additionalSpecs = (d.additional_specs ?? []).map(s => ({ key: `_${s.k}`, label: s.k, val: s.v }));
+	const visibleSpecs = SPEC_FIELDS.filter((f) => !hidden.has(f.key));
+	const additionalSpecs = (d.additional_specs ?? []).map((s) => ({ key: `_${s.k}`, label: s.k, val: s.v }));
 	const allSpecs = [...visibleSpecs, ...additionalSpecs];
 
 	const tabs = [
@@ -185,19 +315,53 @@ export default function ProductModal({ id, onClose, onCompare, isCompared, compa
 
 	return (
 		<div
-			onClick={e => { if (e.target === e.currentTarget) onClose(); }}
+			onClick={(e) => {
+				if (e.target === e.currentTarget) onClose();
+			}}
 			style={{
-				position: "fixed", inset: 0, zIndex: 200,
-				background: "rgba(0,0,0,0.55)", overflowY: "auto",
-				display: "flex", alignItems: "flex-start", justifyContent: "center",
+				position: "fixed",
+				inset: 0,
+				zIndex: 200,
+				background: "rgba(0,0,0,0.55)",
+				overflowY: "auto",
+				display: "flex",
+				alignItems: "flex-start",
+				justifyContent: "center",
 				padding: "40px 16px 32px",
 			}}
 		>
-			<div style={{ background: "white", borderRadius: 16, width: "100%", maxWidth: 920, position: "relative", boxShadow: "0 20px 60px rgba(0,0,0,0.3)" }}>
+			<div
+				style={{
+					background: "white",
+					borderRadius: 16,
+					width: "100%",
+					maxWidth: 920,
+					position: "relative",
+					boxShadow: "0 20px 60px rgba(0,0,0,0.3)",
+				}}
+			>
 				<button
 					onClick={onClose}
-					style={{ position: "absolute", top: 14, right: 14, zIndex: 1, background: "#f3f4f6", border: "none", borderRadius: "50%", width: 32, height: 32, fontSize: 18, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", color: "#374151" }}
-				>×</button>
+					style={{
+						position: "absolute",
+						top: 14,
+						right: 14,
+						zIndex: 1,
+						background: "#f3f4f6",
+						border: "none",
+						borderRadius: "50%",
+						width: 32,
+						height: 32,
+						fontSize: 18,
+						cursor: "pointer",
+						display: "flex",
+						alignItems: "center",
+						justifyContent: "center",
+						color: "#374151",
+					}}
+				>
+					×
+				</button>
 
 				{loading ? (
 					<div style={{ padding: 80, textAlign: "center", color: "#9ca3af" }}>Loading…</div>
@@ -207,15 +371,40 @@ export default function ProductModal({ id, onClose, onCompare, isCompared, compa
 							<ImageCarousel images={d.images} name={d.name} />
 							<div>
 								{d.cat && (
-									<span style={{ display: "inline-block", background: colors.bg, color: colors.fg, fontSize: 10, fontWeight: 700, padding: "3px 10px", borderRadius: 999, letterSpacing: "0.05em", marginBottom: 10 }}>
+									<span
+										style={{
+											display: "inline-block",
+											background: colors.bg,
+											color: colors.fg,
+											fontSize: 10,
+											fontWeight: 700,
+											padding: "3px 10px",
+											borderRadius: 999,
+											letterSpacing: "0.05em",
+											marginBottom: 10,
+										}}
+									>
 										{d.cat}
 									</span>
 								)}
-								<h2 className="font-heading" style={{ fontSize: 22, fontWeight: 800, color: "#0B123C", lineHeight: 1.2, marginBottom: 10 }}>
+								<h2
+									className="font-heading"
+									style={{ fontSize: 22, fontWeight: 800, color: "#0B123C", lineHeight: 1.2, marginBottom: 10 }}
+								>
 									{d.name}
 								</h2>
 								<p style={{ fontSize: 13, color: "#4b5563", lineHeight: 1.65, marginBottom: 14 }}>{d.desc}</p>
-								<label style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 13, cursor: compareDisabled && !isCompared ? "not-allowed" : "pointer", color: "#374151", marginTop: 16 }}>
+								<label
+									style={{
+										display: "flex",
+										alignItems: "center",
+										gap: 6,
+										fontSize: 13,
+										cursor: compareDisabled && !isCompared ? "not-allowed" : "pointer",
+										color: "#374151",
+										marginTop: 16,
+									}}
+								>
 									<input
 										type="checkbox"
 										checked={isCompared}
@@ -227,19 +416,34 @@ export default function ProductModal({ id, onClose, onCompare, isCompared, compa
 								</label>
 							</div>
 						</div>
-                        {d.use_cases?.length > 0 && (
+						{d.use_cases?.length > 0 && (
 							<div style={{ marginTop: 20 }}>
-								<p style={{ fontSize: 10, fontWeight: 700, color: "#9ca3af", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: 8 }}>
+								<p
+									style={{
+										fontSize: 10,
+										fontWeight: 700,
+										color: "#9ca3af",
+										textTransform: "uppercase",
+										letterSpacing: "0.08em",
+										marginBottom: 8,
+									}}
+								>
 									Use Cases
 								</p>
 								<div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
 									{d.use_cases.map((u, i) => (
-										<span key={i} style={{
-											fontSize: 12, fontWeight: 500,
-											padding: "5px 14px", borderRadius: 999,
-											background: "rgba(11,18,60,0.06)", color: "#0B123C",
-											border: "1px solid rgba(11,18,60,0.1)",
-										}}>
+										<span
+											key={i}
+											style={{
+												fontSize: 12,
+												fontWeight: 500,
+												padding: "5px 14px",
+												borderRadius: 999,
+												background: "rgba(11,18,60,0.06)",
+												color: "#0B123C",
+												border: "1px solid rgba(11,18,60,0.1)",
+											}}
+										>
 											{u}
 										</span>
 									))}
@@ -247,16 +451,20 @@ export default function ProductModal({ id, onClose, onCompare, isCompared, compa
 							</div>
 						)}
 						<div style={{ marginTop: 24, borderBottom: "1px solid #e5e7eb", display: "flex" }}>
-							{tabs.map(t => (
+							{tabs.map((t) => (
 								<button
 									key={t.key}
 									onClick={() => setTab(t.key)}
 									style={{
-										padding: "10px 18px", border: "none", background: "none",
-										fontSize: 13, fontWeight: tab === t.key ? 700 : 500,
+										padding: "10px 18px",
+										border: "none",
+										background: "none",
+										fontSize: 13,
+										fontWeight: tab === t.key ? 700 : 500,
 										color: tab === t.key ? "#E63946" : "#6b7280",
 										borderBottom: `2px solid ${tab === t.key ? "#E63946" : "transparent"}`,
-										cursor: "pointer", marginBottom: -1,
+										cursor: "pointer",
+										marginBottom: -1,
 									}}
 								>
 									{t.label}
@@ -272,8 +480,21 @@ export default function ProductModal({ id, onClose, onCompare, isCompared, compa
 											const val = spec.val ?? d[spec.key];
 											if (!val || val === "-") return null;
 											return (
-												<tr key={spec.key} style={{ borderBottom: "1px solid #f3f4f6", background: i % 2 === 0 ? "white" : "#fafafa" }}>
-													<td style={{ padding: "9px 14px", fontWeight: 600, color: "#374151", width: "36%", verticalAlign: "top" }}>{spec.label}</td>
+												<tr
+													key={spec.key}
+													style={{ borderBottom: "1px solid #f3f4f6", background: i % 2 === 0 ? "white" : "#fafafa" }}
+												>
+													<td
+														style={{
+															padding: "9px 14px",
+															fontWeight: 600,
+															color: "#374151",
+															width: "36%",
+															verticalAlign: "top",
+														}}
+													>
+														{spec.label}
+													</td>
 													<td style={{ padding: "9px 14px", color: "#1f2937" }}>{val}</td>
 												</tr>
 											);
@@ -291,14 +512,30 @@ export default function ProductModal({ id, onClose, onCompare, isCompared, compa
 										target="_blank"
 										rel="noopener noreferrer"
 										style={{
-											display: "inline-flex", alignItems: "center", gap: 8,
-											background: "#0B123C", color: "white",
-											padding: "12px 24px", borderRadius: 8,
-											fontSize: 14, fontWeight: 600, textDecoration: "none",
+											display: "inline-flex",
+											alignItems: "center",
+											gap: 8,
+											background: "#0B123C",
+											color: "white",
+											padding: "12px 24px",
+											borderRadius: 8,
+											fontSize: 14,
+											fontWeight: 600,
+											textDecoration: "none",
 										}}
 									>
-										<svg style={{ width: 16, height: 16 }} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5}>
-											<path strokeLinecap="round" strokeLinejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 4v11m0 0l-4-4m4 4l4-4" />
+										<svg
+											style={{ width: 16, height: 16 }}
+											viewBox="0 0 24 24"
+											fill="none"
+											stroke="currentColor"
+											strokeWidth={2.5}
+										>
+											<path
+												strokeLinecap="round"
+												strokeLinejoin="round"
+												d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 4v11m0 0l-4-4m4 4l4-4"
+											/>
 										</svg>
 										Download Datasheet (PDF)
 									</a>

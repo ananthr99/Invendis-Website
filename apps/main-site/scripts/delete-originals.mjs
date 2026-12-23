@@ -11,14 +11,15 @@ async function walk(dir) {
 	const files = [];
 	for (const e of entries) {
 		const full = join(dir, e.name);
-		if (e.isDirectory()) files.push(...await walk(full));
+		if (e.isDirectory()) files.push(...(await walk(full)));
 		else if (IMAGE_EXTS.has(extname(e.name).toLowerCase())) files.push(full);
 	}
 	return files;
 }
 
 const files = await walk(IMAGES_DIR);
-let deleted = 0, freedBytes = 0;
+let deleted = 0,
+	freedBytes = 0;
 
 for (const file of files) {
 	const webp = file.replace(/\.(png|jpe?g)$/i, ".webp");

@@ -20,9 +20,7 @@
 	"dims": "110 x 55 x 144 mm (W x H x D)",
 	"weight": "480 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/rt65odu/rt65odu.webp"
-	],
+	"images": ["/images/product-selector/rt65odu/rt65odu.webp"],
 	"use_cases": [
 		"Smart Transportation & Traffic Connectivity",
 		"Mission-Critical Remote Site Networking",
@@ -35,12 +33,13 @@
 	"hidden": false,
 	"hidden_fields": ["rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Gigabit Ethernet" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Gigabit Ethernet"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "Gen", "No. of Modems", "Part Number"],
-		"rows": [
-			["✓", "Wi-Fi 6", "5G", "Single", "RT65-ODU"]
-		]
+		"rows": [["✓", "Wi-Fi 6", "5G", "Single", "RT65-ODU"]]
 	}
 }

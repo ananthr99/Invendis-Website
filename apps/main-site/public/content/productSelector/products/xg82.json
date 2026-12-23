@@ -20,9 +20,7 @@
 	"dims": "200 x 120 x 55 mm (W x L x H)",
 	"weight": "675 gm",
 	"op_temp": "0 ~ 60°C",
-	"images": [
-		"/images/product-selector/xg82/xg82.webp"
-	],
+	"images": ["/images/product-selector/xg82/xg82.webp"],
 	"use_cases": [
 		"Enterprise Surveillance & Security Networks",
 		"Smart Campus & Enterprise Network Management",
@@ -35,13 +33,17 @@
 	"hidden": false,
 	"hidden_fields": ["cell", "cellular_gen", "wifi", "cpu", "ram", "storage", "ip", "os", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Gigabit Ethernet" },
-		{ "k": "Switch Type", "v": "Managed PoE Switch" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Gigabit Ethernet"
+		},
+		{
+			"k": "Switch Type",
+			"v": "Managed PoE Switch"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "PoE", "No. of Modems", "Part Number"],
-		"rows": [
-			["-", "-", "✓", "Single", "XG 82-2MI Lite Managed Switch"]
-		]
+		"rows": [["-", "-", "✓", "Single", "XG 82-2MI Lite Managed Switch"]]
 	}
 }

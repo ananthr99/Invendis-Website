@@ -20,9 +20,7 @@
 	"dims": "123.2 x 28 x 120.6 mm (W x H x D)",
 	"weight": "360 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/rexx/rexx.webp"
-	],
+	"images": ["/images/product-selector/rexx/rexx.webp"],
 	"use_cases": [
 		"Digital Signage & Remote Display Networks",
 		"Environmental & Field Data Collection",
@@ -36,7 +34,10 @@
 	"hidden": false,
 	"hidden_fields": ["ip", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Fast Ethernet" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Fast Ethernet"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "4G/5G", "No. of Modems", "Part Number"],

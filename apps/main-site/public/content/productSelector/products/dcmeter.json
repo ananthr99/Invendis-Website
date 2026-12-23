@@ -20,23 +20,46 @@
 	"dims": "-",
 	"weight": "-",
 	"op_temp": "-",
-	"images": [
-		"/images/product-selector/dcmeter/dcmeter.webp"
-	],
-	"use_cases": [
-		"Telecom Power Monitoring",
-		"Solar & Battery System Analytics",
-		"EV Charging & DC Infrastructure"
-	],
+	"images": ["/images/product-selector/dcmeter/dcmeter.webp"],
+	"use_cases": ["Telecom Power Monitoring", "Solar & Battery System Analytics", "EV Charging & DC Infrastructure"],
 	"datasheet": "/assets/datasheets/products/dcmeter/DCMeterET1641_Datasheet.pdf",
 	"part_datasheets": {},
 	"hidden": false,
-	"hidden_fields": ["cell", "cellular_gen", "wifi", "cpu", "ram", "storage", "ip", "power", "ports", "os", "rs485", "rs232", "housing", "dims", "weight", "op_temp"],
+	"hidden_fields": [
+		"cell",
+		"cellular_gen",
+		"wifi",
+		"cpu",
+		"ram",
+		"storage",
+		"ip",
+		"power",
+		"ports",
+		"os",
+		"rs485",
+		"rs232",
+		"housing",
+		"dims",
+		"weight",
+		"op_temp"
+	],
 	"additional_specs": [
-		{ "k": "DC Voltage Range", "v": "20-60 VDC" },
-		{ "k": "DC Current Range", "v": "1-100A / 200A DC" },
-		{ "k": "Voltage Resolution", "v": "0.1V or better" },
-		{ "k": "Current Resolution", "v": "0.2A or better" }
+		{
+			"k": "DC Voltage Range",
+			"v": "20-60 VDC"
+		},
+		{
+			"k": "DC Current Range",
+			"v": "1-100A / 200A DC"
+		},
+		{
+			"k": "Voltage Resolution",
+			"v": "0.1V or better"
+		},
+		{
+			"k": "Current Resolution",
+			"v": "0.2A or better"
+		}
 	],
 	"variants": null
 }

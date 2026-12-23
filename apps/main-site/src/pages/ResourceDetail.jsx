@@ -32,40 +32,44 @@ export default function ResourceDetail() {
 		injectSchema("ld-article", {
 			"@context": "https://schema.org",
 			"@type": "TechArticle",
-			"headline": article.title,
-			"description": article.description,
-			"datePublished": toISODate(article.date),
-			"author": {
+			headline: article.title,
+			description: article.description,
+			datePublished: toISODate(article.date),
+			author: {
 				"@type": "Organization",
-				"name": "INVENDIS Technologies",
-				"url": absoluteUrl("/"),
+				name: "INVENDIS Technologies",
+				url: absoluteUrl("/"),
 			},
-			"publisher": {
+			publisher: {
 				"@type": "Organization",
-				"name": "INVENDIS Technologies",
-				"logo": { "@type": "ImageObject", "url": absoluteUrl("/invendis_logo.webp") },
+				name: "INVENDIS Technologies",
+				logo: { "@type": "ImageObject", url: absoluteUrl("/invendis_logo.webp") },
 			},
-			"url": absoluteUrl(`/resources/${slug}`),
-			"mainEntityOfPage": { "@type": "WebPage", "@id": absoluteUrl(`/resources/${slug}`) },
-			"image": absoluteUrl("/images/og-default.webp"),
+			url: absoluteUrl(`/resources/${slug}`),
+			mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(`/resources/${slug}`) },
+			image: absoluteUrl("/images/og-default.webp"),
 		});
 		return () => {
 			document.querySelector('script[data-schema="ld-article"]')?.remove();
 		};
 	}, [article, slug]);
 
-	if (loading) return (
-		<div style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "50vh" }}>
-			<div className="h-8 w-8 animate-spin rounded-full border-4 border-brand-blue border-t-transparent" />
-		</div>
-	);
+	if (loading)
+		return (
+			<div style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: "50vh" }}>
+				<div className="h-8 w-8 animate-spin rounded-full border-4 border-brand-blue border-t-transparent" />
+			</div>
+		);
 
-	if (error || !article) return (
-		<div style={{ textAlign: "center", padding: "6rem 1rem" }}>
-			<p style={{ fontSize: 18, color: "#6b7280", marginBottom: "1.5rem" }}>Article not found.</p>
-			<Link to="/resources" style={{ color: "#1B2A6B", fontWeight: 600, textDecoration: "none" }}>← Back to Resources</Link>
-		</div>
-	);
+	if (error || !article)
+		return (
+			<div style={{ textAlign: "center", padding: "6rem 1rem" }}>
+				<p style={{ fontSize: 18, color: "#6b7280", marginBottom: "1.5rem" }}>Article not found.</p>
+				<Link to="/resources" style={{ color: "#1B2A6B", fontWeight: 600, textDecoration: "none" }}>
+					← Back to Resources
+				</Link>
+			</div>
+		);
 
 	return (
 		<>

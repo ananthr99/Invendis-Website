@@ -20,9 +20,7 @@
 	"dims": "110 x 44 x 94 mm (W x H x D)",
 	"weight": "427 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/iabxx-x/iabxx-x.webp"
-	],
+	"images": ["/images/product-selector/iabxx-x/iabxx-x.webp"],
 	"use_cases": [
 		"Smart Energy & Utility Automation",
 		"Industrial Process Monitoring",
@@ -38,13 +36,34 @@
 	"hidden": false,
 	"hidden_fields": [],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Fast Ethernet" },
-		{ "k": "RS485", "v": "1" },
-		{ "k": "DI/O", "v": "1" },
-		{ "k": "RS232", "v": "1" },
-		{ "k": "AI", "v": "2" },
-		{ "k": "USB 2.0", "v": "1" },
-		{ "k": "DC Output", "v": "1" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Fast Ethernet"
+		},
+		{
+			"k": "RS485",
+			"v": "1"
+		},
+		{
+			"k": "DI/O",
+			"v": "1"
+		},
+		{
+			"k": "RS232",
+			"v": "1"
+		},
+		{
+			"k": "AI",
+			"v": "2"
+		},
+		{
+			"k": "USB 2.0",
+			"v": "1"
+		},
+		{
+			"k": "DC Output",
+			"v": "1"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "RS485", "RS232", "4G/5G", "No. of Modems", "Part Number"],

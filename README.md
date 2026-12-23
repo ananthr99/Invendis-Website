@@ -45,16 +45,16 @@ This is an **npm workspaces monorepo**. Running `npm install` once at the root i
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
-| Framework | React 19 (main-site), React 18 (cms-admin) |
-| Build tool | Vite |
-| Styling | Tailwind CSS + PostCSS |
-| Routing | React Router v7 |
-| Auth (CMS) | Azure AD via MSAL (`@azure/msal-browser`) |
-| GitHub API | Custom wrapper (`@invendis/github-client`) |
-| Deployment | GitHub Pages (combined dist) |
-| Code format | Prettier |
+| Layer       | Technology                                 |
+| ----------- | ------------------------------------------ |
+| Framework   | React 19 (main-site), React 18 (cms-admin) |
+| Build tool  | Vite                                       |
+| Styling     | Tailwind CSS + PostCSS                     |
+| Routing     | React Router v7                            |
+| Auth (CMS)  | Azure AD via MSAL (`@azure/msal-browser`)  |
+| GitHub API  | Custom wrapper (`@invendis/github-client`) |
+| Deployment  | GitHub Pages (combined dist)               |
+| Code format | Prettier                                   |
 
 ---
 
@@ -77,12 +77,14 @@ Before the CMS can save anything it needs two things:
 
 **A. Azure AD app registration**
 Copy `apps/cms-admin/.env.example` to `apps/cms-admin/.env` and fill in:
+
 ```
 VITE_MSAL_CLIENT_ID=<your Azure app client ID>
 VITE_MSAL_TENANT_ID=<your Azure tenant ID>
 VITE_GH_OWNER=<your GitHub username or org>
 VITE_GH_REPO=invendis-website
 ```
+
 See `apps/cms-admin/src/auth/msalConfig.js` for the exact Azure AD scopes and redirect URI to configure.
 
 **B. GitHub Personal Access Token (PAT)**
@@ -104,6 +106,7 @@ npm run build:all
 ```
 
 The `deploy.yml` GitHub Actions workflow runs on every push to `main`. It:
+
 1. Builds both apps
 2. Merges `apps/cms-admin/dist/` into `apps/main-site/dist/cms-admin/`
 3. Publishes the combined `dist/` to the `gh-pages` branch
@@ -149,7 +152,7 @@ Content is live within seconds — NO REBUILD REQUIRED
 
 ### Conflict handling
 
-If two editors save the same file simultaneously, the second save gets a `409 Conflict` from the GitHub API. The CMS catches this and shows: *"Another editor saved this file while you were editing. Please refresh and try again."*
+If two editors save the same file simultaneously, the second save gets a `409 Conflict` from the GitHub API. The CMS catches this and shows: _"Another editor saved this file while you were editing. Please refresh and try again."_
 
 ---
 
@@ -179,27 +182,28 @@ apps/main-site/
 
 All routes are lazy-loaded via `React.lazy()` so the initial bundle only pays for the page the visitor actually landed on.
 
-| URL | Page Component | Content File |
-|---|---|---|
-| `/` | `Home.jsx` | `pages/home.json` |
-| `/sectors` | `Sectors.jsx` | `pages/sectors.json` |
-| `/products` | `Products.jsx` | `pages/products.json` |
-| `/products/product-selector` | `ProductSelector.jsx` | `productSelector/_index.json` |
+| URL                              | Page Component        | Content File                         |
+| -------------------------------- | --------------------- | ------------------------------------ |
+| `/`                              | `Home.jsx`            | `pages/home.json`                    |
+| `/sectors`                       | `Sectors.jsx`         | `pages/sectors.json`                 |
+| `/products`                      | `Products.jsx`        | `pages/products.json`                |
+| `/products/product-selector`     | `ProductSelector.jsx` | `productSelector/_index.json`        |
 | `/products/product-selector/:id` | `ProductSelector.jsx` | `productSelector/products/<id>.json` |
-| `/case-studies` | `CaseStudies.jsx` | `pages/caseStudies.json` |
-| `/company` | `Company.jsx` | `pages/company.json` |
-| `/contact` | `Contact.jsx` | `pages/contact.json` |
-| `/resources` | `Resources.jsx` | `pages/resources.json` |
-| `/resources/:slug` | `ResourceDetail.jsx` | `articles/<slug>.json` |
-| `/careers` | `Careers.jsx` | (no content file — static) |
-| `/silbo` | `Silbo.jsx` | `pages/silbo.json` |
-| `/gallery` | `Gallery.jsx` | `pages/gallery.json` |
-| `/privacy` | `Privacy.jsx` | static |
-| `/terms` | `Terms.jsx` | static |
+| `/case-studies`                  | `CaseStudies.jsx`     | `pages/caseStudies.json`             |
+| `/company`                       | `Company.jsx`         | `pages/company.json`                 |
+| `/contact`                       | `Contact.jsx`         | `pages/contact.json`                 |
+| `/resources`                     | `Resources.jsx`       | `pages/resources.json`               |
+| `/resources/:slug`               | `ResourceDetail.jsx`  | `articles/<slug>.json`               |
+| `/careers`                       | `Careers.jsx`         | (no content file — static)           |
+| `/silbo`                         | `Silbo.jsx`           | `pages/silbo.json`                   |
+| `/gallery`                       | `Gallery.jsx`         | `pages/gallery.json`                 |
+| `/privacy`                       | `Privacy.jsx`         | static                               |
+| `/terms`                         | `Terms.jsx`           | static                               |
 
 ### Layout shell (`App.jsx`)
 
 Every page is wrapped in:
+
 - `<Navbar />` — sticky top navigation with responsive mobile menu
 - `<TopBarSection />` — thin announcement/promo bar above the nav (CMS-managed via `home.json`)
 - `<Footer />` — site-wide footer with links and social icons
@@ -228,48 +232,50 @@ Each page has a `registry.js` file in its section folder:
 ```js
 // Example: src/sections/home/registry.js
 export const HOME_SECTIONS = {
-  hero:         HeroSection,
-  whatWeDo:     WhatWeDoSection,
-  stats:        StatsSection,
-  trustedBy:    TrustedBySection,
-  testimonials: TestimonialsSection,
-  ctaBanner:    CtaBannerSection,
+	hero: HeroSection,
+	whatWeDo: WhatWeDoSection,
+	stats: StatsSection,
+	trustedBy: TrustedBySection,
+	testimonials: TestimonialsSection,
+	ctaBanner: CtaBannerSection,
 };
 ```
 
 The page component iterates `data.sections` (an array of keys from the JSON) and renders each registered component:
 
 ```jsx
-{(data.sections ?? []).map((key) => {
-  const Section = HOME_SECTIONS[key];
-  return Section ? <Section key={key} data={data[key]} /> : null;
-})}
+{
+	(data.sections ?? []).map((key) => {
+		const Section = HOME_SECTIONS[key];
+		return Section ? <Section key={key} data={data[key]} /> : null;
+	});
+}
 ```
 
 This means section **order and visibility are controlled entirely by the CMS** — reordering the `sections` array in the JSON changes what appears and in what order, with no code change.
 
 ### Shared components
 
-| Component | Purpose |
-|---|---|
-| `components/layout/Navbar.jsx` | Sticky responsive navigation |
-| `components/layout/Footer.jsx` | Site-wide footer |
-| `components/layout/FloatingButtons.jsx` | Fixed WhatsApp + scroll-to-top |
-| `components/shared/PageSEO.jsx` | `<title>` + `<meta>` tags via React Helmet |
-| `components/shared/ErrorBoundary.jsx` | Catches render errors gracefully |
-| `components/shared/Icon.jsx` | SVG icon sprite helper |
+| Component                               | Purpose                                    |
+| --------------------------------------- | ------------------------------------------ |
+| `components/layout/Navbar.jsx`          | Sticky responsive navigation               |
+| `components/layout/Footer.jsx`          | Site-wide footer                           |
+| `components/layout/FloatingButtons.jsx` | Fixed WhatsApp + scroll-to-top             |
+| `components/shared/PageSEO.jsx`         | `<title>` + `<meta>` tags via React Helmet |
+| `components/shared/ErrorBoundary.jsx`   | Catches render errors gracefully           |
+| `components/shared/Icon.jsx`            | SVG icon sprite helper                     |
 
 ### Product Selector sub-components
 
 The Product Selector is the most complex page. Its UI is split across:
 
-| File | Purpose |
-|---|---|
-| `pages/ProductSelector.jsx` | Main page — filters, pagination, state |
-| `sections/product-selector/ProductCard.jsx` | Single product card in the grid |
-| `sections/product-selector/SerialDropdown.jsx` | Multi-select serial I/O filter |
-| `sections/product-selector/ProductModal.jsx` | Full product detail modal (specs, images, datasheets) |
-| `sections/product-selector/CompareModal.jsx` | Side-by-side product comparison table |
+| File                                           | Purpose                                               |
+| ---------------------------------------------- | ----------------------------------------------------- |
+| `pages/ProductSelector.jsx`                    | Main page — filters, pagination, state                |
+| `sections/product-selector/ProductCard.jsx`    | Single product card in the grid                       |
+| `sections/product-selector/SerialDropdown.jsx` | Multi-select serial I/O filter                        |
+| `sections/product-selector/ProductModal.jsx`   | Full product detail modal (specs, images, datasheets) |
+| `sections/product-selector/CompareModal.jsx`   | Side-by-side product comparison table                 |
 
 ---
 
@@ -322,14 +328,14 @@ User visits CMS → AuthGuard checks MSAL account
 
 `src/context/AdminContext.jsx` is a React context consumed by every editor via `useAdmin()`. It provides:
 
-| Value | Type | Purpose |
-|---|---|---|
-| `token` | string | GitHub PAT for API calls |
-| `userEmail` | string | Signed-in editor's email (written to changelog) |
-| `toast(msg, type)` | function | Show a success/error notification |
-| `setDirty(bool)` | function | Mark that there are unsaved changes |
-| `isDirty()` | function | Check if there are unsaved changes |
-| `showConfirm(msg, onOk, onCancel)` | function | Show a confirmation dialog |
+| Value                              | Type     | Purpose                                         |
+| ---------------------------------- | -------- | ----------------------------------------------- |
+| `token`                            | string   | GitHub PAT for API calls                        |
+| `userEmail`                        | string   | Signed-in editor's email (written to changelog) |
+| `toast(msg, type)`                 | function | Show a success/error notification               |
+| `setDirty(bool)`                   | function | Mark that there are unsaved changes             |
+| `isDirty()`                        | function | Check if there are unsaved changes              |
+| `showConfirm(msg, onOk, onCancel)` | function | Show a confirmation dialog                      |
 
 ### Dirty state & unsaved changes guard
 
@@ -338,11 +344,13 @@ When an editor makes changes, they call `setDirty(true)`. The `Dashboard.jsx` si
 ### Dashboard & navigation
 
 `pages/Dashboard.jsx` is the shell that wraps all authenticated pages. It renders:
+
 - A fixed left sidebar with navigation links grouped into **Content Pages** and **Other**
 - A fixed top header bar
 - An `<Outlet />` where the active editor renders
 
 Navigation links are defined in two arrays inside `Dashboard.jsx`:
+
 - `CONTENT_LINKS` — one entry per editable page
 - `OTHER_LINKS` — Setup, Activity Log
 
@@ -350,24 +358,25 @@ Navigation links are defined in two arrays inside `Dashboard.jsx`:
 
 Each route under `/content/*` maps to a dedicated editor component:
 
-| Route | Editor | Content file written |
-|---|---|---|
-| `/content/home` | `HomePageEditor.jsx` | `pages/home.json` |
-| `/content/sectors` | `SectorsPageEditor.jsx` | `pages/sectors.json` |
-| `/content/products` | `ProductsPageEditor.jsx` | `pages/products.json` |
-| `/content/contact` | `ContactPageEditor.jsx` | `pages/contact.json` |
-| `/content/gallery` | `GalleryPageEditor.jsx` | `pages/gallery.json` |
-| `/content/company` | `CompanyPageEditor.jsx` | `pages/company.json` |
-| `/content/resources` | `ResourcesPageEditor.jsx` | `pages/resources.json` |
-| `/content/resources/:slug` | `ArticleDetailEditor.jsx` | `articles/<slug>.json` |
-| `/content/case-studies` | `CaseStudiesPageEditor.jsx` | `pages/caseStudies.json` |
-| `/content/silbo` | `SilboPageEditor.jsx` | `pages/silbo.json` |
-| `/content/careers` | `CareersPageEditor.jsx` | `pages/careers.json` |
+| Route                       | Editor                      | Content file written                                                 |
+| --------------------------- | --------------------------- | -------------------------------------------------------------------- |
+| `/content/home`             | `HomePageEditor.jsx`        | `pages/home.json`                                                    |
+| `/content/sectors`          | `SectorsPageEditor.jsx`     | `pages/sectors.json`                                                 |
+| `/content/products`         | `ProductsPageEditor.jsx`    | `pages/products.json`                                                |
+| `/content/contact`          | `ContactPageEditor.jsx`     | `pages/contact.json`                                                 |
+| `/content/gallery`          | `GalleryPageEditor.jsx`     | `pages/gallery.json`                                                 |
+| `/content/company`          | `CompanyPageEditor.jsx`     | `pages/company.json`                                                 |
+| `/content/resources`        | `ResourcesPageEditor.jsx`   | `pages/resources.json`                                               |
+| `/content/resources/:slug`  | `ArticleDetailEditor.jsx`   | `articles/<slug>.json`                                               |
+| `/content/case-studies`     | `CaseStudiesPageEditor.jsx` | `pages/caseStudies.json`                                             |
+| `/content/silbo`            | `SilboPageEditor.jsx`       | `pages/silbo.json`                                                   |
+| `/content/careers`          | `CareersPageEditor.jsx`     | `pages/careers.json`                                                 |
 | `/content/product-selector` | `ProductSelectorEditor.jsx` | `productSelector/_index.json` + `productSelector/products/<id>.json` |
-| `/log` | `LogPage.jsx` | reads `apps/cms-admin/content-audit-log.json` |
-| `/setup` | `Setup.jsx` | `siteSettings.json` |
+| `/log`                      | `LogPage.jsx`               | reads `apps/cms-admin/content-audit-log.json`                        |
+| `/setup`                    | `Setup.jsx`                 | `siteSettings.json`                                                  |
 
 Each page editor:
+
 1. Loads the current JSON on mount via `loadPageContent()`
 2. Renders its section editors (one per collapsible section of the page)
 3. On save, calls `savePageContent()` which writes to both branches and appends a changelog entry
@@ -397,11 +406,13 @@ Each folder also has a `registry.js` that exports a map of section key → edito
 `ProductSelectorEditor.jsx` is the most complex editor. It manages two types of content:
 
 **Index file** (`productSelector/_index.json`):
+
 - `products[]` — lightweight card entries (id, name, cat, order, hidden, image, use_cases, connectivity flags)
 - `cats[]` — ordered list of category names
 - `catColors{}` — per-category background + text colour for pills
 
 **Per-product files** (`productSelector/products/<id>.json`):
+
 - Full spec sheet: CPU, RAM, storage, cellular, Wi-Fi, RS-485, RS-232, IP rating, power, ports, OS, housing, dimensions, weight, operating temperature
 - `images[]` — array of image paths
 - `datasheet` — top-level datasheet PDF path
@@ -413,16 +424,18 @@ Each folder also has a `registry.js` that exports a map of section key → edito
 
 The editor is split into two sub-components:
 
-| Component | Purpose |
-|---|---|
+| Component                                   | Purpose                                                                                                   |
+| ------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
 | `sections/product-selector/ProductList.jsx` | Product list view with search, category filter, pagination (5/10/20/50 per page), category colour manager |
-| `sections/product-selector/ProductForm.jsx` | Full product edit form with six tabs: Details, Specs, Images, Datasheet, Use Cases, Variants |
+| `sections/product-selector/ProductForm.jsx` | Full product edit form with six tabs: Details, Specs, Images, Datasheet, Use Cases, Variants              |
 
 Shared constants for the editor live in `sections/product-selector/constants.js`:
+
 - `CAT_COLORS` — default colour palette for each category (seed/fallback; actual colours come from the JSON)
 - `SPEC_FIELDS` — ordered list of standard hardware spec fields and their display labels
 
 **Save flow for a product:**
+
 1. Validate: ID required, name required, no duplicate ID (for new products), category must exist in `index.cats`
 2. Upload any pending images to `images/product-selector/<id>/<filename>` on both branches
 3. Upload any pending datasheets to `assets/datasheets/products/<id>/<filename>` on both branches
@@ -436,17 +449,18 @@ Shared constants for the editor live in `sections/product-selector/constants.js`
 
 ```js
 await savePageContent({
-  token,
-  contentPath: "pages/home.json",  // relative to content root
-  before: originalData,             // for changelog diff
-  after: formData,
-  page: "Home",
-  section: "hero",                  // optional
-  userEmail,
+	token,
+	contentPath: "pages/home.json", // relative to content root
+	before: originalData, // for changelog diff
+	after: formData,
+	page: "Home",
+	section: "hero", // optional
+	userEmail,
 });
 ```
 
 Internally it resolves the content path to two real branch paths:
+
 - **main branch:** `apps/main-site/public/content/<contentPath>` — tagged `[skip ci]`
 - **gh-pages branch:** `content/<contentPath>`
 
@@ -464,17 +478,17 @@ Internally it resolves the content path to two real branch paths:
 const github = createGithubClient({ owner, repo, defaultBranch: "main" });
 
 // Read operations (no token required — repo is public)
-github.testConnection(token)                   // verify token, returns repo full_name
-github.readFile(path, { branch, token })       // returns { content: string, sha }
-github.readFileBase64(path, { branch, token }) // returns { base64: string, sha }
-github.getFileSha(path, { branch, token })     // returns sha string or null (404 → null)
-github.listDir(path, { branch, token })        // returns array of GitHub tree entries
+github.testConnection(token); // verify token, returns repo full_name
+github.readFile(path, { branch, token }); // returns { content: string, sha }
+github.readFileBase64(path, { branch, token }); // returns { base64: string, sha }
+github.getFileSha(path, { branch, token }); // returns sha string or null (404 → null)
+github.listDir(path, { branch, token }); // returns array of GitHub tree entries
 
 // Write operations (token required)
-github.writeFile(path, text, { message, sha, branch, token })          // create or update text file
-github.writeFileBase64(path, base64, { message, sha, branch, token })  // create or update binary file
-github.deleteFile(path, sha, { message, branch, token })               // delete a file
-github.dispatchEvent(eventType, token)                                  // fire repository_dispatch
+github.writeFile(path, text, { message, sha, branch, token }); // create or update text file
+github.writeFileBase64(path, base64, { message, sha, branch, token }); // create or update binary file
+github.deleteFile(path, sha, { message, branch, token }); // delete a file
+github.dispatchEvent(eventType, token); // fire repository_dispatch
 ```
 
 The `sha` parameter on write/delete calls is required by the GitHub API to prevent conflicting updates. The CMS always fetches the current sha immediately before writing. If another editor wrote the file between the sha fetch and the write, GitHub returns `409 Conflict`, which `savePageContent.js` catches and re-throws as a human-readable error.
@@ -562,45 +576,43 @@ The `sections` array controls **which sections are rendered and in what order**.
 
 ```json
 {
-  "id": "rtxx",
-  "name": "RT-XX Series",
-  "cat": "IoT Gateways",
-  "order": 1,
-  "hidden": false,
-  "desc": "Full description shown in the modal",
-  "cpu": "Quad-core ARM Cortex-A55",
-  "ram": "2 GB",
-  "storage": "8 GB eMMC",
-  "cell": "Cat-4 LTE",
-  "cellular_gen": "4G",
-  "wifi": "WiFi4",
-  "rs485": "Yes",
-  "rs232": "Optional",
-  "ip": "IP40",
-  "power": "9–36 V DC",
-  "ports": "4",
-  "os": "OpenWrt",
-  "housing": "Aluminium DIN-rail",
-  "dims": "130 × 100 × 40 mm",
-  "weight": "320 g",
-  "op_temp": "-40°C to +75°C",
-  "images": ["/images/product-selector/rtxx/front.jpg", "/images/product-selector/rtxx/side.jpg"],
-  "datasheet": "/assets/datasheets/products/rtxx/rtxx-datasheet.pdf",
-  "part_datasheets": {
-    "RT-4G-W": "/assets/datasheets/products/rtxx/rt-4g-w.pdf"
-  },
-  "use_cases": ["Smart Metering", "Industrial Monitoring", "Fleet Management"],
-  "hidden_fields": [],
-  "additional_specs": [
-    { "label": "Antenna", "value": "2 × SMA (external)" }
-  ],
-  "variants": {
-    "headers": ["Part Number", "Cellular", "Wi-Fi"],
-    "rows": [
-      ["RT-4G-W", "4G LTE", "Wi-Fi 4"],
-      ["RT-4G", "4G LTE", "—"]
-    ]
-  }
+	"id": "rtxx",
+	"name": "RT-XX Series",
+	"cat": "IoT Gateways",
+	"order": 1,
+	"hidden": false,
+	"desc": "Full description shown in the modal",
+	"cpu": "Quad-core ARM Cortex-A55",
+	"ram": "2 GB",
+	"storage": "8 GB eMMC",
+	"cell": "Cat-4 LTE",
+	"cellular_gen": "4G",
+	"wifi": "WiFi4",
+	"rs485": "Yes",
+	"rs232": "Optional",
+	"ip": "IP40",
+	"power": "9–36 V DC",
+	"ports": "4",
+	"os": "OpenWrt",
+	"housing": "Aluminium DIN-rail",
+	"dims": "130 × 100 × 40 mm",
+	"weight": "320 g",
+	"op_temp": "-40°C to +75°C",
+	"images": ["/images/product-selector/rtxx/front.jpg", "/images/product-selector/rtxx/side.jpg"],
+	"datasheet": "/assets/datasheets/products/rtxx/rtxx-datasheet.pdf",
+	"part_datasheets": {
+		"RT-4G-W": "/assets/datasheets/products/rtxx/rt-4g-w.pdf"
+	},
+	"use_cases": ["Smart Metering", "Industrial Monitoring", "Fleet Management"],
+	"hidden_fields": [],
+	"additional_specs": [{ "label": "Antenna", "value": "2 × SMA (external)" }],
+	"variants": {
+		"headers": ["Part Number", "Cellular", "Wi-Fi"],
+		"rows": [
+			["RT-4G-W", "4G LTE", "Wi-Fi 4"],
+			["RT-4G", "4G LTE", "—"]
+		]
+	}
 }
 ```
 
@@ -611,6 +623,7 @@ The `sections` array controls **which sections are rendered and in what order**.
 Every save writes a diff entry to `apps/cms-admin/content-audit-log.json` (capped at 500 entries, newest first). The file lives on the `main` branch only.
 
 Each entry records:
+
 ```json
 {
   "timestamp": "2025-10-01T09:12:34.000Z",

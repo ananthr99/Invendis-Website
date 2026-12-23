@@ -34,10 +34,7 @@ function ScrollToTop() {
 		const prev = prevPathname.current;
 		prevPathname.current = pathname;
 
-		if (
-			prev.startsWith("/products/product-selector") &&
-			pathname.startsWith("/products/product-selector")
-		) return;
+		if (prev.startsWith("/products/product-selector") && pathname.startsWith("/products/product-selector")) return;
 
 		if (hash) {
 			setTimeout(() => {
@@ -50,8 +47,6 @@ function ScrollToTop() {
 	}, [pathname, hash]);
 	return null;
 }
-
-
 
 function PageLoader() {
 	return (
@@ -71,7 +66,7 @@ export default function App() {
 				<Navbar />
 				<TopBarSection hideCta={pathname.startsWith("/products/product-selector")} />
 			</div>
-				<main className="flex-1">
+			<main className="flex-1">
 				<Suspense fallback={<PageLoader />}>
 					<ScrollToTop />
 					<Routes>

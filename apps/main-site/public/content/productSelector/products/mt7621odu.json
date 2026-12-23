@@ -20,9 +20,7 @@
 	"dims": "140 x 75 x 224 mm (W x H x D)",
 	"weight": "950 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/mt7621odu/mt7621odu.webp"
-	],
+	"images": ["/images/product-selector/mt7621odu/mt7621odu.webp"],
 	"use_cases": [
 		"Outdoor CCTV & Perimeter Surveillance",
 		"Smart Transportation & Roadside Infrastructure",
@@ -35,12 +33,13 @@
 	"hidden": false,
 	"hidden_fields": ["wifi", "rs485", "rs232"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Gigabit Ethernet" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Gigabit Ethernet"
+		}
 	],
 	"variants": {
 		"headers": ["Wi-Fi", "Cellular", "Gen", "No. of Modems", "Part Number"],
-		"rows": [
-			["-", "✓", "4G", "Single", "MT7621-01 ODU"]
-		]
+		"rows": [["-", "✓", "4G", "Single", "MT7621-01 ODU"]]
 	}
 }

@@ -20,9 +20,7 @@
 	"dims": "110 x 44 x 94 mm (W x H x D)",
 	"weight": "400 gm",
 	"op_temp": "0 ~ 50°C",
-	"images": [
-		"/images/product-selector/idbxx-x/idbxx-x.webp"
-	],
+	"images": ["/images/product-selector/idbxx-x/idbxx-x.webp"],
 	"use_cases": [
 		"Custom Industrial Edge Application Development",
 		"Industrial Equipment Integration & Control",
@@ -38,7 +36,10 @@
 	"hidden": false,
 	"hidden_fields": ["ip"],
 	"additional_specs": [
-		{ "k": "Ethernet Ports", "v": "Gigabit Ethernet (10/100/1000)" }
+		{
+			"k": "Ethernet Ports",
+			"v": "Gigabit Ethernet (10/100/1000)"
+		}
 	],
 	"variants": {
 		"headers": ["Cellular", "Wi-Fi", "4G/5G", "RS485", "RS232", "No. of Modems", "Part Number"],

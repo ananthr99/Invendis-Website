@@ -5,11 +5,21 @@ import { SECTOR_SECTIONS } from "../sections/sectors/registry.js";
 export default function Sectors() {
 	const { data, loading, error } = useContent("pages/sectors.json", { withLoading: true });
 	if (loading) return null;
-	if (error || !data) return (
-		<div style={{ minHeight: "60vh", display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column", gap: 12 }}>
-			<p style={{ color: "#6b7280", fontSize: 15 }}>Content temporarily unavailable. Please try again later.</p>
-		</div>
-	);
+	if (error || !data)
+		return (
+			<div
+				style={{
+					minHeight: "60vh",
+					display: "flex",
+					alignItems: "center",
+					justifyContent: "center",
+					flexDirection: "column",
+					gap: 12,
+				}}
+			>
+				<p style={{ color: "#6b7280", fontSize: 15 }}>Content temporarily unavailable. Please try again later.</p>
+			</div>
+		);
 
 	return (
 		<>

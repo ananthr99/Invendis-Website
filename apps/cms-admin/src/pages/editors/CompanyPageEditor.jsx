@@ -10,17 +10,23 @@ function stripPending(form) {
 	return {
 		...form,
 		hero: form.hero ? (({ _pendingUpload, ...rest }) => rest)(form.hero) : form.hero,
-		leadership: form.leadership ? {
-			...form.leadership,
-			members: (form.leadership.members ?? []).map(({ _pendingUpload, ...m }) => m),
-		} : form.leadership,
-		journey: form.journey ? {
-			...form.journey,
-			locations: form.journey.locations ? {
-				...form.journey.locations,
-				items: (form.journey.locations.items ?? []).map(({ _pendingImages, ...loc }) => loc),
-			} : form.journey.locations,
-		} : form.journey,
+		leadership: form.leadership
+			? {
+					...form.leadership,
+					members: (form.leadership.members ?? []).map(({ _pendingUpload, ...m }) => m),
+				}
+			: form.leadership,
+		journey: form.journey
+			? {
+					...form.journey,
+					locations: form.journey.locations
+						? {
+								...form.journey.locations,
+								items: (form.journey.locations.items ?? []).map(({ _pendingImages, ...loc }) => loc),
+							}
+						: form.journey.locations,
+				}
+			: form.journey,
 	};
 }
 
@@ -40,7 +46,10 @@ export default function CompanyPageEditor() {
 		loadedTokenRef.current = token;
 		setLoading(true);
 		loadPageContent(CONTENT_PATH, token)
-			.then((data) => { setOriginal(data); setForm(data); })
+			.then((data) => {
+				setOriginal(data);
+				setForm(data);
+			})
 			.catch((err) => toast(err.message, "err"))
 			.finally(() => setLoading(false));
 	}, [token]);
@@ -52,9 +61,14 @@ export default function CompanyPageEditor() {
 	useEffect(() => {
 		if (!original || !form) return;
 		const heroPending = !!form.hero?._pendingUpload;
-		const membersPending = (form.leadership?.members ?? []).some(m => m._pendingUpload);
-		const locationsPending = (form.journey?.locations?.items ?? []).some(loc => loc._pendingImages?.length);
-		setDirty(heroPending || membersPending || locationsPending || JSON.stringify(original) !== JSON.stringify(stripPending(form)));
+		const membersPending = (form.leadership?.members ?? []).some((m) => m._pendingUpload);
+		const locationsPending = (form.journey?.locations?.items ?? []).some((loc) => loc._pendingImages?.length);
+		setDirty(
+			heroPending ||
+				membersPending ||
+				locationsPending ||
+				JSON.stringify(original) !== JSON.stringify(stripPending(form))
+		);
 	}, [form, original]);
 
 	if (!token) return <p style={{ color: "var(--admin-muted)" }}>Enter a GitHub token in Setup first.</p>;
@@ -74,8 +88,14 @@ export default function CompanyPageEditor() {
 			const heroPending = saveForm.hero?._pendingUpload;
 			if (heroPending) {
 				toast("Uploading hero image…", "ok");
-				await uploadImage(`images/company/hero/${heroPending.filename}`, heroPending.base64, { token, message: "CMS: upload company hero image" });
-				saveForm = { ...saveForm, hero: { ...saveForm.hero, image: `/images/company/hero/${heroPending.filename}`, _pendingUpload: undefined } };
+				await uploadImage(`images/company/hero/${heroPending.filename}`, heroPending.base64, {
+					token,
+					message: "CMS: upload company hero image",
+				});
+				saveForm = {
+					...saveForm,
+					hero: { ...saveForm.hero, image: `/images/company/hero/${heroPending.filename}`, _pendingUpload: undefined },
+				};
 			}
 
 			// 2. Upload leadership member photos
@@ -85,7 +105,10 @@ export default function CompanyPageEditor() {
 					if (member._pendingUpload) {
 						const p = member._pendingUpload;
 						toast(`Uploading photo for ${member.name || "member"}…`, "ok");
-						await uploadImage(`images/company/leadership/${p.filename}`, p.base64, { token, message: "CMS: upload leadership photo" });
+						await uploadImage(`images/company/leadership/${p.filename}`, p.base64, {
+							token,
+							message: "CMS: upload leadership photo",
+						});
 						const { _pendingUpload: _, ...rest } = member;
 						members.push({ ...rest, image: `/images/company/leadership/${p.filename}` });
 					} else {
@@ -103,7 +126,10 @@ export default function CompanyPageEditor() {
 						const newPaths = [];
 						for (const p of loc._pendingImages) {
 							toast(`Uploading location image "${p.filename}"…`, "ok");
-							await uploadImage(`images/company/locations/${p.filename}`, p.base64, { token, message: "CMS: upload location image" });
+							await uploadImage(`images/company/locations/${p.filename}`, p.base64, {
+								token,
+								message: "CMS: upload location image",
+							});
 							newPaths.push(`/images/company/locations/${p.filename}`);
 						}
 						const { _pendingImages: _, ...rest } = loc;
@@ -113,10 +139,20 @@ export default function CompanyPageEditor() {
 						items.push(rest);
 					}
 				}
-				saveForm = { ...saveForm, journey: { ...saveForm.journey, locations: { ...saveForm.journey.locations, items } } };
+				saveForm = {
+					...saveForm,
+					journey: { ...saveForm.journey, locations: { ...saveForm.journey.locations, items } },
+				};
 			}
 
-			await savePageContent({ token, contentPath: CONTENT_PATH, before: original, after: saveForm, page: "Company", userEmail });
+			await savePageContent({
+				token,
+				contentPath: CONTENT_PATH,
+				before: original,
+				after: saveForm,
+				page: "Company",
+				userEmail,
+			});
 			setOriginal(saveForm);
 			setForm(saveForm);
 			setDirty(false);
@@ -132,7 +168,19 @@ export default function CompanyPageEditor() {
 
 	return (
 		<div>
-			<div ref={headerRef} style={{ position: "fixed", top: 56, left: 220, right: 0, zIndex: 50, background: "var(--admin-bg)", padding: "16px 40px 0", boxShadow: "0 2px 8px rgba(0,0,0,0.07)" }}>
+			<div
+				ref={headerRef}
+				style={{
+					position: "fixed",
+					top: 56,
+					left: 220,
+					right: 0,
+					zIndex: 50,
+					background: "var(--admin-bg)",
+					padding: "16px 40px 0",
+					boxShadow: "0 2px 8px rgba(0,0,0,0.07)",
+				}}
+			>
 				<div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 12 }}>
 					<h2 style={{ margin: 0 }}>Company</h2>
 					<button className="admin-btn admin-btn--primary" onClick={handleSave} disabled={saving}>
@@ -144,7 +192,19 @@ export default function CompanyPageEditor() {
 						<button
 							key={key}
 							onClick={() => setActiveTab(key)}
-							style={{ padding: "8px 16px", border: "none", background: "none", cursor: "pointer", fontSize: 13.5, fontWeight: activeTab === key ? 700 : 400, color: activeTab === key ? "var(--admin-blue)" : "var(--admin-muted)", borderBottom: activeTab === key ? "2px solid var(--admin-blue)" : "2px solid transparent", marginBottom: -2, transition: "color 0.15s", fontFamily: "inherit" }}
+							style={{
+								padding: "8px 16px",
+								border: "none",
+								background: "none",
+								cursor: "pointer",
+								fontSize: 13.5,
+								fontWeight: activeTab === key ? 700 : 400,
+								color: activeTab === key ? "var(--admin-blue)" : "var(--admin-muted)",
+								borderBottom: activeTab === key ? "2px solid var(--admin-blue)" : "2px solid transparent",
+								marginBottom: -2,
+								transition: "color 0.15s",
+								fontFamily: "inherit",
+							}}
 						>
 							{SECTION_LABELS[key]}
 						</button>
@@ -156,9 +216,7 @@ export default function CompanyPageEditor() {
 				<div style={{ marginBottom: 20, paddingBottom: 16, borderBottom: "1px solid var(--admin-border)" }}>
 					<h3 style={{ margin: 0 }}>{SECTION_LABELS[activeTab]}</h3>
 				</div>
-				{ActiveEditor && (
-					<ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />
-				)}
+				{ActiveEditor && <ActiveEditor data={form[activeTab]} onChange={(val) => updateSection(activeTab, val)} />}
 			</div>
 		</div>
 	);
