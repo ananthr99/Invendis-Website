@@ -1,0 +1,16 @@
+# Always use LF line endings, matching Prettier ("endOfLine": "lf"), the CMS
+# (which commits through the GitHub API) and the Linux CI runner, regardless
+# of each machine's core.autocrlf setting.
+* text=auto eol=lf
+
+# Binary files: never touch line endings or try to diff them.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.woff binary
+*.woff2 binary

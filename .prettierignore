@@ -1,0 +1,4 @@
+# Prettier also skips everything in .gitignore (node_modules, dist, …).
+
+# Owned and rewritten by npm.
+package-lock.json

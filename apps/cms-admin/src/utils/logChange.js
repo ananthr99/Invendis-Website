@@ -3,6 +3,7 @@
 // in the repo (capped at 500 entries, newest first).
 
 import { withRetry } from "./withRetry.js";
+import { formatJson } from "./formatJson.js";
 const CHANGELOG_PATH = "apps/cms-admin/content-audit-log.json";
 const MAX_ENTRIES = 500;
 
@@ -51,54 +52,57 @@ function diffArray(field, before, after) {
  * @param {{ page: string, section?: string, before: object, after: object, userEmail: string }} entry
  */
 export async function appendChangelogEntry(client, token, { page, section, before, after, userEmail }) {
-  let changes = [];
+	let changes = [];
 
-  if (section) {
-    diffFields(before ?? {}, after ?? {}).forEach((c) => changes.push({ section, ...c }));
-  } else {
-    const pageKeys = new Set([...Object.keys(before ?? {}), ...Object.keys(after ?? {})]);
-    for (const key of pageKeys) {
-      if (key === "sections") continue;
-      const a = (before ?? {})[key];
-      const b = (after ?? {})[key];
-      if (JSON.stringify(a) === JSON.stringify(b)) continue;
-      if (a && b && typeof a === "object" && !Array.isArray(a) && typeof b === "object" && !Array.isArray(b)) {
-        diffFields(a, b).forEach((c) => changes.push({ section: key, ...c }));
-      } else {
-        changes.push({ section: key, field: key, before: a, after: b });
-      }
-    }
-    const sA = (before ?? {}).sections ?? [];
-    const sB = (after ?? {}).sections ?? [];
-    if (JSON.stringify(sA) !== JSON.stringify(sB)) {
-      changes.push({ section: "page", field: "visibility", before: sA, after: sB });
-    }
-  }
+	if (section) {
+		diffFields(before ?? {}, after ?? {}).forEach((c) => changes.push({ section, ...c }));
+	} else {
+		const pageKeys = new Set([...Object.keys(before ?? {}), ...Object.keys(after ?? {})]);
+		for (const key of pageKeys) {
+			if (key === "sections") continue;
+			const a = (before ?? {})[key];
+			const b = (after ?? {})[key];
+			if (JSON.stringify(a) === JSON.stringify(b)) continue;
+			if (a && b && typeof a === "object" && !Array.isArray(a) && typeof b === "object" && !Array.isArray(b)) {
+				diffFields(a, b).forEach((c) => changes.push({ section: key, ...c }));
+			} else {
+				changes.push({ section: key, field: key, before: a, after: b });
+			}
+		}
+		const sA = (before ?? {}).sections ?? [];
+		const sB = (after ?? {}).sections ?? [];
+		if (JSON.stringify(sA) !== JSON.stringify(sB)) {
+			changes.push({ section: "page", field: "visibility", before: sA, after: sB });
+		}
+	}
 
-  if (changes.length === 0) return;
+	if (changes.length === 0) return;
 
-  let sha = null;
-  let entries = [];
-  try {
-    const file = await client.readFile(CHANGELOG_PATH, { token });
-    entries = JSON.parse(file.content);
-    sha = file.sha;
-  } catch {
-    // no changelog yet — start fresh
-  }
+	let sha = null;
+	let entries = [];
+	try {
+		const file = await client.readFile(CHANGELOG_PATH, { token });
+		entries = JSON.parse(file.content);
+		sha = file.sha;
+	} catch {
+		// no changelog yet — start fresh
+	}
 
-  entries.unshift({
-    timestamp: new Date().toISOString(),
-    userEmail,
-    page,
-    section: section ?? null,
-    changes,
-  });
-  if (entries.length > MAX_ENTRIES) entries = entries.slice(0, MAX_ENTRIES);
+	entries.unshift({
+		timestamp: new Date().toISOString(),
+		userEmail,
+		page,
+		section: section ?? null,
+		changes,
+	});
+	if (entries.length > MAX_ENTRIES) entries = entries.slice(0, MAX_ENTRIES);
 
-  await withRetry(() => client.writeFile(CHANGELOG_PATH, JSON.stringify(entries, null, 2), {
-    message: "CMS: update changelog [skip ci]",
-    sha,
-    token,
-  }));
+	const json = await formatJson(entries, CHANGELOG_PATH);
+	await withRetry(() =>
+		client.writeFile(CHANGELOG_PATH, json, {
+			message: "CMS: update changelog [skip ci]",
+			sha,
+			token,
+		})
+	);
 }

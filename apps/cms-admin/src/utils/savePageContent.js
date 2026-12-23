@@ -1,5 +1,6 @@
 import { github, LIVE_BRANCH } from "../config.js";
 import { appendChangelogEntry } from "./logChange.js";
+import { formatJson } from "./formatJson.js";
 
 // A "content path" is always relative to the content root, e.g.
 // "pages/home.json" or "siteSettings.json" — never a full repo path.
@@ -21,7 +22,9 @@ function livePath(contentPath) {
 }
 function rethrowConflict(err) {
 	if (err?.message?.includes("409") || err?.message?.toLowerCase().includes("conflict")) {
-		const e = new Error("Another editor saved this file while you were editing. Refresh the page to get the latest version, then re-apply your changes.");
+		const e = new Error(
+			"Another editor saved this file while you were editing. Refresh the page to get the latest version, then re-apply your changes."
+		);
 		e.isConflict = true;
 		throw e;
 	}
@@ -40,23 +43,27 @@ function rethrowConflict(err) {
  */
 export async function savePageContent({ token, contentPath, before, after, page, section, userEmail }) {
 	const message = `CMS: update ${page}${section ? ` / ${section}` : ""}`;
-	const json = JSON.stringify(after, null, 2);
+	const json = await formatJson(after, sourcePath(contentPath));
 
 	const mainSha = await github.getFileSha(sourcePath(contentPath), { branch: "main", token });
-	await github.writeFile(sourcePath(contentPath), json, {
-		message: `${message} [skip ci]`,
-		sha: mainSha,
-		branch: "main",
-		token,
-	}).catch(rethrowConflict);
+	await github
+		.writeFile(sourcePath(contentPath), json, {
+			message: `${message} [skip ci]`,
+			sha: mainSha,
+			branch: "main",
+			token,
+		})
+		.catch(rethrowConflict);
 
 	const liveSha = await github.getFileSha(livePath(contentPath), { branch: LIVE_BRANCH, token });
-	await github.writeFile(livePath(contentPath), json, {
-		message,
-		sha: liveSha,
-		branch: LIVE_BRANCH,
-		token,
-	}).catch(rethrowConflict);
+	await github
+		.writeFile(livePath(contentPath), json, {
+			message,
+			sha: liveSha,
+			branch: LIVE_BRANCH,
+			token,
+		})
+		.catch(rethrowConflict);
 
 	try {
 		await appendChangelogEntry(github, token, { page, section, before, after, userEmail });
@@ -82,19 +89,22 @@ export async function uploadImage(imagePath, base64, { token, message }) {
 	const liveFullPath = imagePath;
 
 	const mainSha = await github.getFileSha(mainFullPath, { branch: "main", token });
-	await github.writeFileBase64(mainFullPath, base64, {
-		message: `${message} [skip ci]`,
-		sha: mainSha,
-		branch: "main",
-		token,
-	}).catch(rethrowConflict);
+	await github
+		.writeFileBase64(mainFullPath, base64, {
+			message: `${message} [skip ci]`,
+			sha: mainSha,
+			branch: "main",
+			token,
+		})
+		.catch(rethrowConflict);
 
 	const liveSha = await github.getFileSha(liveFullPath, { branch: LIVE_BRANCH, token });
-	await github.writeFileBase64(liveFullPath, base64, {
-		message,
-		sha: liveSha,
-		branch: LIVE_BRANCH,
-		token,
-	}).catch(rethrowConflict);
-
+	await github
+		.writeFileBase64(liveFullPath, base64, {
+			message,
+			sha: liveSha,
+			branch: LIVE_BRANCH,
+			token,
+		})
+		.catch(rethrowConflict);
 }
