@@ -1,5 +1,19 @@
 [
 	{
+		"timestamp": "2026-12-28T04:08:22.880Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RXSXX",
+		"changes": [
+			{
+				"section": "RXSXX",
+				"field": "datasheet",
+				"before": null,
+				"after": "/assets/datasheets/products/rxsxx/RXSXX.pdf"
+			}
+		]
+	},
+	{
 		"timestamp": "2026-12-22T06:27:50.494Z",
 		"userEmail": "darshan.kr@invendis.com",
 		"page": "Product Selector",
