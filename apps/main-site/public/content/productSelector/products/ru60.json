@@ -26,7 +26,7 @@
 		"Retail & Commercial Space Networking",
 		"Industrial Wireless Network Extension"
 	],
-	"datasheet": null,
+	"datasheet": "/assets/datasheets/products/ru60/RU60.pdf",
 	"part_datasheets": {
 		"RU60": "/assets/datasheets/products/ru60/ru60_Datasheet.pdf"
 	},
