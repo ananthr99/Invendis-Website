@@ -23,7 +23,7 @@
 	"op_temp": "0~ 50 ˚C",
 	"images": ["/images/product-selector/rxsxx/RXS04.webp"],
 	"use_cases": ["Industrial Automation & Machine Connectivity", "Smart Utility & Field Operations Connectivity"],
-	"datasheet": null,
+	"datasheet": "/assets/datasheets/products/rxsxx/RXSXX.pdf",
 	"part_datasheets": {
 		"RXS04-2": "/assets/datasheets/products/rxsxx/RXS04-2.pdf"
 	},
