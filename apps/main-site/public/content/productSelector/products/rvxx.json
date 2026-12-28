@@ -26,7 +26,7 @@
 		"Transportation & Fleet Connectivity",
 		"Backup Connectivity for Small Industrial Remote Sites"
 	],
-	"datasheet": null,
+	"datasheet": "/assets/datasheets/products/rvxx/RVXX.pdf",
 	"part_datasheets": {
 		"RV04-1": "/assets/datasheets/products/rvxx/rv04-1_Datasheet.pdf",
 		"RV04-2": "/assets/datasheets/products/rvxx/rv04-2_Datasheet.pdf",
