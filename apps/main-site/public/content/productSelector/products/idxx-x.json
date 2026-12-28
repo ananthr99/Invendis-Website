@@ -26,7 +26,7 @@
 		"Multi-Site Enterprise Network Extension",
 		"Smart Energy & Utility Field Automation"
 	],
-	"datasheet": null,
+	"datasheet": "/assets/datasheets/products/idxx-x/IDXX.pdf",
 	"part_datasheets": {
 		"ID55-B (4 GB eMMC)": "/assets/datasheets/products/idxx-x/ID55-B_Datasheet.pdf",
 		"ID55": "/assets/datasheets/products/idxx-x/ID55_Datasheet.pdf",
