@@ -22,7 +22,7 @@
 	"op_temp": "0°C-50°C",
 	"images": ["/images/product-selector/roxx/roxx.webp"],
 	"use_cases": ["Telecom Backhaul & Site Connectivity", "Enterprise Edge Network with Dual Active for Load Balancing"],
-	"datasheet": null,
+	"datasheet": "/assets/datasheets/products/roxx/ROXX.pdf",
 	"part_datasheets": {
 		"RO65-2": "/assets/datasheets/products/roxx/ro65-2_Datasheet.pdf",
 		"RO65-1": "/assets/datasheets/products/roxx/ro65-1_Datasheet.pdf",
