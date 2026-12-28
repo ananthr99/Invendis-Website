@@ -1,5 +1,19 @@
 [
 	{
+		"timestamp": "2026-12-28T04:09:20.748Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RU60",
+		"changes": [
+			{
+				"section": "RU60",
+				"field": "datasheet",
+				"before": null,
+				"after": "/assets/datasheets/products/ru60/RU60.pdf"
+			}
+		]
+	},
+	{
 		"timestamp": "2026-12-28T04:08:22.880Z",
 		"userEmail": "darshan.kr@invendis.com",
 		"page": "Product Selector",
