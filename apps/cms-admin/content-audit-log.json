@@ -1,5 +1,19 @@
 [
 	{
+		"timestamp": "2026-12-28T04:24:17.303Z",
+		"userEmail": "darshan.kr@invendis.com",
+		"page": "Product Selector",
+		"section": "RVGXX-XX",
+		"changes": [
+			{
+				"section": "RVGXX-XX",
+				"field": "datasheet",
+				"before": null,
+				"after": "/assets/datasheets/products/rvgxx-x/RVGXX.pdf"
+			}
+		]
+	},
+	{
 		"timestamp": "2026-12-28T04:21:53.124Z",
 		"userEmail": "darshan.kr@invendis.com",
 		"page": "Product Selector",
