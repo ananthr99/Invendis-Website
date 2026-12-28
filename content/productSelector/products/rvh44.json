@@ -26,7 +26,7 @@
 		"Remote Substation & Utility Monitoring",
 		"Secure Smart Edge Gateway for Transportation / Fleet Management"
 	],
-	"datasheet": null,
+	"datasheet": "/assets/datasheets/products/rvh44/RVHXX.pdf",
 	"part_datasheets": {
 		"RVH 44": "/assets/datasheets/products/rvh44/RVH44_Datasheet.pdf"
 	},
