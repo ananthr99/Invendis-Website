@@ -1,5 +1,21 @@
 [
 	{
+		"timestamp": "2026-12-30T15:33:49.884Z",
+		"userEmail": "ananth.r@invendis.com",
+		"page": "Product Selector",
+		"section": "RVXX",
+		"changes": [
+			{
+				"section": "RVXX",
+				"field": "images",
+				"action": "changed",
+				"label": "#1",
+				"before": "/images/product-selector/rvxx/rvxx_2.webp",
+				"after": "/images/product-selector/rvxx/RVXX.webp"
+			}
+		]
+	},
+	{
 		"timestamp": "2026-12-28T04:25:57.625Z",
 		"userEmail": "darshan.kr@invendis.com",
 		"page": "Product Selector",
